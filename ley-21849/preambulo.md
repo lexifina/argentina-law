@@ -1,0 +1,7 @@
+Ley 21.849
+APROBACION DE LAS ACTAS DEL XI CONGRESO DE LA UNION POSTAL DE LAS AMERICAS Y ESPAÑA DE 1976
+BUENOS AIRES, 4 de agost0 de 1978
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
