@@ -1,0 +1,7 @@
+Ley 21.353
+CONVENIO INTERNACIONAL PARA PREVENIR LA CONTAMINACION DE LAS AGUAS DE MAR POR HIDROCARBUROS.
+BUENOS AIRES, 8 de julio de 1976
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
