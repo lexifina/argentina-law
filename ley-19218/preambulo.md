@@ -1,0 +1,6 @@
+Ley 19.218
+SALUD PUBLICA-ENFERMEDADES-VACUNACION ANTIPOLIOMIELITICA- INTERES NACIONAL.
+BUENOS AIRES, 7 de septiembre de 1971
+En uso de las atribuciones conferidas por el Artículo 5 del
+Estatuto de la Revolución Argentina, EL PRESIDENTE DE LA NACION
+ARGENTINA SANCIONA CON FUERZA DE LEY:
