@@ -1,0 +1,11 @@
+# Ley 20.559: CARGO DE MERITORIO - CREASE
+
+CREASE UN CARGO DE MERITORIO EN CADA UNA DE LAS SECRETARIAS DE: CORTE SUPREMA DE JUSTICIA DE LA NACION, CÁMARAS NACIONALES DE APELACIONES, JUZGADOS NACIONALES DE PRIMERA INSTANCIA, FISCALIAS, DEFENSORIAS Y ASESORIAS DE CUALQUIER INSTANCIA. EN LOS JUZGADOS DONDE FUNCIONA UNA SOLA SECRETARIA SE ASIGNARAN DOS MERITORIOS.
+
+Sancionada: 1973-11-09 · Boletín Oficial: 1973-12-13 (N° 22810) · InfoLEG id 231229
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1973-12-22 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/230000-234999/231229/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
