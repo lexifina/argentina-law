@@ -1,0 +1,11 @@
+# Ley 12.206: CONVENCION Y CODIGO SANITARIO - RATIFICACION
+
+RATIFICASE LA CONVENCION Y CODIGO SANITARIO SUSCRITO EL 14 DE NOVIEMBRE DE 1924, EN LA VII CONFERENCIA SANITARIA PANAMERICANA, CELEBRADA EN LA CIUDAD DE LA HABANA, Y LA ADICION AL CODIGO SANITARIO PANAMERICANO, SUSCRITA EL 20 DE OCTUBRE DE 1927, EN LA VIII CONFERENCIA SANITARIA PANAMERICANA, REUNIDA EN LA CIUDAD DE LIMA.
+
+Sancionada: 1935-09-23 · Boletín Oficial: 1935-10-07 (N° 12386) · InfoLEG id 204358
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1935-10-08 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/200000-204999/204358/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
