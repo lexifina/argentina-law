@@ -1,0 +1,5 @@
+Ley 20.675
+BENEFICIOS PROMOCIONALES A EMPRESAS DEL PAIS QUE PARTICIPEN EN OBRAS MULTINACIONALES.
+BUENOS AIRES, 5 de junio de 1974
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc. SANCIONAN CON FUERZA DE LEY
