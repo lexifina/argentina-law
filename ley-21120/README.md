@@ -1,0 +1,11 @@
+# Ley 21.120: JUBILACIONES Y PENSIONES-REGIMENES JUBILATORIOS ESPECIALES-CARGOS ELECTIVOS-REINGRESO LABORAL
+
+LEY SIN EFICACIA POR NUEVO REGIMEN-SEGURIDAD SOCIAL-JUBILACIONES Y PENSIONES-REGIMENES ESPECIALES-PERSONAS QUE EJERCIERON CARGOS ELECTIVOS. ESTADO-ADMINISTRACION PUBLICA NACIONAL-FUNCIONARIOS Y EMPLEADOS PUBLICOS-OPCION.
+
+Sancionada: 1975-09-30 · Boletín Oficial: 1975-10-20 (N° 23265) · InfoLEG id 303411
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1975-10-29 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/300000-304999/303411/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
