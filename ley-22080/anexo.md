@@ -1,0 +1,10 @@
+ANEXO IV POLITICA PORTUARIA NACIONAL SECTOR PATAGONICO
+OBJETIVO
+1.- Además de dar cumplimiento a las Políticas Portuarias Generales se deben establecer las bases para lograr el desarrollo de una infraestructura portuaria patagónica que provea el acceso seguro y económico a las zonas de influencia de los puertos, mediante su adecuada ubicación.-
+POLITICAS PARTICULARES
+2.1.- Clasificar los puertos existentes en puertos de ultramar, de cabotaje, o pesquero, para definir sus necesidades de mejoras. 2.2.- Incrementar las facilidades de apoyo a buques pesqueros, ya sea mejorando las instalaciones portuarias existentes o desarrollándolas donde sea conveniente, de modo de permitir la explotación del mar argentino por medio de buques adecuados de moderna tecnología. Las facilidades pesqueras deberán prever servicios que permitan la implantación de instalaciones de industrialización del producto y prever las Zonas donde se puedan efectuar las reparaciones de las unidades.
+ANEXO V - POLITICA PORTUARIA NACIONAL - SECTOR TERRITORIO NACIONAL DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR
+OBJETIVO
+1.- A fin de dar cumplimiento a las Políticas Portuarias Generales, se deben establecer las bases para lograr el desarrollo de una infraestructura portuaria antártica, fueguina e insular creando adecuadas condiciones de accesibilidad y equipamiento que permitan la integración de este sector con el sistema nacional de transporte.
+POLITICAS PARTICULARES
+2.1.- Concretar la construcción de puertos que sirvan de apoyo a las actividades pesqueras y de otro tipo, donde sea conveniente, de modo de facilitar la explotación del mar argentino por medio de buques adecuados de moderna tecnología. Las facilidades pesqueras no deberán incluir instalaciones de industrialización del producto al sur del paralelo 60 de latitud sur. 2.2.- El desarrollo de las facilidades de apoyo a pesqueros deberá preverse con criterio sectorial y de defensa nacional de modo que la combinación de facilidades de apoyo permitan una utilización plena y racional de toda el área marítima.
