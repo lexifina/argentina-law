@@ -1,0 +1,6 @@
+Ley 12.153
+APROBACION DE CONVENCION SOBRE CIRCULACION INTERNACIONAL DE AUTOMOVILES.
+BUENOS AIRES, 9 de enero de 1935
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
