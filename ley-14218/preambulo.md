@@ -1,0 +1,6 @@
+Ley 14.218
+DEROGACION DE EXENCIONES AL PAGO DE TASAS POR SERVICIOS DE CORREO Y TELECOMUNICACIONES.
+BUENOS AIRES, 19 de agost0 de 1953
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
