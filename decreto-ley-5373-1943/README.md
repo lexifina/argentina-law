@@ -1,0 +1,11 @@
+# Decreto-Ley 5.373/1943: DIRECCION NACIONAL DE CONSTRUCCION DE ELEVADORES DE GRANOS
+
+LEY SIN EFICACIA POR OBJETO CUMPLIDO-AGRICULTURA-COMISION NACIONAL DE GRANOS Y ELEVADORES-ESTADO-PODER EJECUTIVO NACIONAL-MINISTERIOS-MINISTERIO DE AGRICULTURA-ELEVADORES DE GRANOS-FACULTADES-MINISTERIO DE OBRAS Y SERVICIOS PUBLICOS: FACULTADES-PERSONAL:DEPENDENCIA-
+
+Sancionada: 1943-08-13 · Boletín Oficial: 1943-08-19 (N° 14682) · InfoLEG id 294779
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1943-08-20 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/290000-294999/294779/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
