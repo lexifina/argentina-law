@@ -1,0 +1,7 @@
+HOMENAJES
+LEY Nº 23.524
+Créase la comisión de homenaje a Manuel Dorrego.
+Sancionada: Julio 1º de 1987.
+Promulgada: Julio 21 de1987.
+EL SENADO Y CÁMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE
+LEY:
