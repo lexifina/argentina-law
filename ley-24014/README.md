@@ -1,0 +1,11 @@
+# Ley 24.014: ZONA DE DESASTRE - PROVINCIA DE SANTA CRUZ
+
+SE DECLARA AL TERRITORIO DE LA PCIA. DE SANTA CRUZ, COMPRENDIDO ENTRE LAS LOCA LIDADES DE LOS ANTIGUOS, PERITO MORENO, PTO.DESEADO Y PTO.SAN JULIAN, INCLUYENDO DETERMINADAS POBLACIONES, DEBIDO A LA CATASTROFE OCURRIDA EN DICHA ZONA A PARTIR DE LAS ERUPCIONDEL VOLCAN HUDSON.DECLARASE ZONA DE DESASTRE. PROMULGADA POR DEC.2781 DEL 30-12-91.
+
+Sancionada: 1991-11-13 · Boletín Oficial: 1992-01-28 (N° 27314) · InfoLEG id 413
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1992-02-06 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/413/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
