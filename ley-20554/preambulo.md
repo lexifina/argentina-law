@@ -1,0 +1,7 @@
+TRABAJO
+Se sustituyen varios artículos de la llamada ley 18.695
+Sancionada: Octubre 31 de 1973.
+Promulgada: Noviembre 19 de 1973.
+POR CUANTO:
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA
+REUNIDOS EN CONGRESO, ETC., SANCIONADA CON FUERZA DE LEY:
