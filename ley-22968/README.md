@@ -1,0 +1,11 @@
+# Ley 22.968: PODER EJECUTIVO NACIONAL - FACULTASE
+
+FACULTASE AL PODER EJECUTIVO NACIONAL A TRANSFERIR A TITULO GRATUITO A LA PROVINCIA FRANCISCANA DE LA ASUNCION DE LA SANTISIMA VIRGEN DEL RIO DE LA PLATA (ORDEN FRANCISCANA) EL DOMINIO DE CUATRO FRACCIONES DE TERRENO UBICADAS EN LA CIUDAD GENERAL MARTIN MIGUEL DE GÜEMES, PARTIDO DE LA MATANZA, PROVINCIA DE BUENOS AIRES.
+
+Sancionada: 1983-11-07 · Boletín Oficial: 1983-11-11 (N° 25298) · InfoLEG id 251437
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1983-11-20 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/250000-254999/251437/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
