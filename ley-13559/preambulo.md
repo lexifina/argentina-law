@@ -1,0 +1,7 @@
+ORGANIZACION INTERNACIONAL DELTRABAJO
+APRUEBASE INSTRUMENTOS DE ENMIENDA DE SU CONTITUCIONY EL CONVENIO DE REVISION DE ARTICULOS FINALES DE LOS CONVENIOS, 1946
+Ley N° 13.559
+Sancionada: setiembre 9-1949.
+Promulgada: setiembre 27-1949.
+POR CUANTO
+El Sendo y Cámara de Diputados de la Nación Argentina reunidos en Congreso, sancionan con fuerza de LEY:
