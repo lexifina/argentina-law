@@ -1,0 +1,25 @@
+FISCALIZACION DE MEDICAMENTOS VETERINARIOS
+LEY NÂ° 13.636
+En todo el Territorio de la Republica estarÃ¡ a cargo del Poder Ejecutivo por intermedio del Ministerio de Agricultura y GanaderÃ­a.
+POR CUANTO:
+El Senado y la CÃ¡mara de Diputados de la NaciÃ³n Argentina reunidos en Congreso sancionan con fuerza de
+LEY:
+ARTICULO 1Â°â€“ La importaciÃ³n, exportaciÃ³n, elaboraciÃ³n, tenencia, distribuciÃ³n y/o expendio de los productos destinados al diagnÃ³stico, prevenciÃ³n y tratamiento de las enfermedades de los animales quedan sometidos en todo el territorio de la RepÃºblica, al contralor del Poder Ejecutivo, por intermedio del Ministerio de Agricultura y GanaderÃ­a.
+ARTICULO 2Â°â€“ La importaciÃ³n, exportaciÃ³n, elaboraciÃ³n, tenencia, distribuciÃ³n y/o expendio de los productos enumerados en el artÃ­culo 1Â° quedan sujetos a permiso provisional o definitivo, que acordarÃ¡n las autoridades que determine la reglamentaciÃ³n, previa realizaciÃ³n de las investigaciones, ensayos, experiencias y el cumplimiento de los demÃ¡s requisitos que la misma exija.
+ARTICULO 3Â°â€“ Los productos enumerados en el artÃ­culo 1Â° que se importen, deberÃ¡n elaborarse real y efectivamente en el territorio de la RepÃºblica dentro del plazo de cuatro aÃ±os, computados desde la fecha del permiso provisional o definitivo a menos que se probara fehacientemente la imposibilidad de su industrializaciÃ³n en el paÃ­s. Respecto de los productos importados con anterioridad a la presente ley, el plazo de cuatro aÃ±os se computarÃ¡ desde la fecha de su publicaciÃ³n.
+ARTICULO 4Â°â€“ FacÃºltase al Poder Ejecutivo, por intermedio del Ministerio de Agricultura y GanaderÃ­a, para someter a inspecciÃ³n y habilitar la instalaciÃ³n y funcionamiento de establecimientos de elaboraciÃ³n, depÃ³sito o fraccionamiento de los productos enumerados en el artÃ­culo 1Â°.
+Las personas fÃ­sicas o jurÃ­dicas que desarrollen cualesquiera de las actividades previstas en el artÃ­culo citado, deberÃ¡n inscribirse de acuerdo con las condiciones que fijen los reglamentos.
+ARTICULO 5Â°â€“ ProhÃ­bese la importaciÃ³n, exportaciÃ³n, elaboraciÃ³n, tenencia, distribuciÃ³n y/o expendio de productos con fÃ³rmulas secretas o de componentes indefinidos. Toda persona que gestione autorizaciones o permisos, deberÃ¡ informar con carÃ¡cter de declaraciÃ³n jurada la fÃ³rmula del producto y su composiciÃ³n quÃ­mica o biolÃ³gica.
+ARTICULO 6Â°â€“ Cualquier modificaciÃ³n o variaciÃ³n de la fÃ³rmula y mÃ©todos de preparaciÃ³n, o alteraciÃ³n del producto o sus componentes que exceda de las tolerancias tÃ©cnicamente aceptadas por la reglamentaciÃ³n, determinarÃ¡ la cancelaciÃ³n de los permisos acordados. A tal efecto, podrÃ¡n tomarse muestras de los productos sin cargo, y disponerse la intervenciÃ³n de la partida, designando depositario a su tenedor cuando existan elementos que permitan â€œprima facieâ€�, considerar acreditada una infracciÃ³n que revista gravedad.
+ARTICULO 7Â°â€“ Los productos deberÃ¡n venderse envasados y rotulados, llevarÃ¡n escrito en castellano y lugar visible la autorizaciÃ³n oficial, precio, fÃ³rmula y composiciÃ³n quÃ­mica o biolÃ³gica, instrucciones para su empleo, fecha de vencimiento de su eficacia si el producto fuere alterable y precauciones y antÃ­dotos si fuere tÃ³xico.
+ARTICULO 8Â°â€“ Las infracciones a la presente ley o sus reglamentos serÃ¡n reprimidas con multas de cincuenta a cinco mil pesos moneda nacional, sin perjuicio del comiso de los productos. En caso de reincidencia, los lÃ­mites mÃ­nimos y mÃ¡ximos de la multa serÃ¡n de cien y diez mil pesos moneda nacional, pudiendo disponerse con carÃ¡cter de penalidad accesoria la cancelaciÃ³n de la autorizaciÃ³n o permiso y de la habilitaciÃ³n y la clausura del establecimiento.
+ARTICULO 9Â°â€“ Las penas serÃ¡n aplicadas por el Poder Ejecutivo, por intermedio del Ministerio de Agricultura y GanaderÃ­a. La resoluciÃ³n condenatoria podrÃ¡ apelarse ante el juez federal o letrado respectivo, dentro de los diez dÃ­as de la notificaciÃ³n.
+ARTICULO 10â€“ El plazo de prescripciÃ³n de las acciones penales y de las penas previstas en la presente ley es de cinco aÃ±os.
+ARTICULO 11â€“ Las solicitudes de autorizaciÃ³n o permiso provisional o definitivo, habilitaciÃ³n, inspecciÃ³n o inscripciÃ³n quedan sujetas al pago de un arancel anual que serÃ¡ fijado de acuerdo con la escala, monto, condiciones y demÃ¡s modalidades que establezca la reglamentaciÃ³n.
+ARTICULO 12â€“ El producto de los aranceles y de las multas que se recauden, serÃ¡ destinado exclusiva y totalmente a sufragar los gastos que demande la fiscalizaciÃ³n tÃ©cnica administrativa permanente, dispuesta por esta ley.
+ARTICULO 13â€“ El Poder Ejecutivo reglamentarÃ¡ la presente ley, dentro de los seis meses contados a partir de la fecha de su promulgaciÃ³n.
+ARTICULOÂ 14â€“ ComunÃ­quese al Poder Ejecutivo.
+Dada en la Sala de Sesiones del Congreso Argentino, en Buenos Aires, a los treinta dÃ­as del mes de setiembre del aÃ±o mil novecientos cuarenta y nueve.
+J.H. QUIJANO H.J.CAMPORA
+Alberto H. Reales L. Zavalla CarbÃ³
+- Registrada bajo el NÂ° 13.636-
