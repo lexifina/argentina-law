@@ -1,0 +1,11 @@
+# Ley 13.201: CONVENIO INTERAMERICANO DE LUCHA CONTRA LA LAGOSTA - APROBACION
+
+APRUEBASE EL CONVENIO INTERAMERICANO DE LUCHA CONTRA LA LAGOSTA SUSCRIPTO EN LA CIUDAD DE MONTEVIDEO EL 10 DE SEPTIEMBRE DE 1946, ENTRE LOS GOBIERNOS DE LAS REPUBLICAS DE ARGENTINA, BOLIVIA, EL SALVADOR, GUATEMALA, MEJICO, PARAGUAY, PANAMA, ORIENTAL DEL URUGUAY Y DE LOS ESTADOS UNIDOS DE BRASIL.
+
+Sancionada: 1948-05-20 · Boletín Oficial: 1948-06-02 (N° 16071) · InfoLEG id 232480
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1948-06-03 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/230000-234999/232480/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
