@@ -1,0 +1,11 @@
+# Ley 21.152: APROVECHAMIENTO HIDROELECTRICO DEL RIO MANSO
+
+LA EMPRESA DEL ESTADO AGUA Y ENERGIA ELECTRICA PROCEDERA A COMPLETAR EN EL MAS BREVE PLAZO LOS ESTUDIOS Y PROYECTOS DEL ARPOVECHAMIENTO HIDROELECTRICO DE LAS AGUAS DEL RIO MANSO, PARA RESOLVER EL INICIO DE LAS OBRAS QUE RESULTEN NECESARIAS PARA CONCRETAR EL APROVECHAMIENTO MENCIONADO, DURANTE EL AÑO 1976.
+
+Sancionada: 1975-08-30 · Boletín Oficial: 1975-11-17 (N° 23284) · InfoLEG id 231106
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1975-11-26 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/230000-234999/231106/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
