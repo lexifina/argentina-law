@@ -1,0 +1,8 @@
+CONMEMORACIONES
+Ley N° 20.827
+Institúyese el Día de la Antártida Argetnina.
+Sancionada: Septiembre 27 de 1974.
+Promulgada: Octubre 21 de 1974.
+POR CUANTO:
+EL SENADO Y CÁMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE
+LEY:
