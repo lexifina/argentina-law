@@ -1,0 +1,7 @@
+CONVENIO DE NACIONALIDAD
+LEY N° 20.588
+Apruébase el suscripto con la República Italiana el 29/10/71.
+Sancionada: Noviembre 29 de 1973.
+Promulgada: De hecho.
+El SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE
+LEY:
