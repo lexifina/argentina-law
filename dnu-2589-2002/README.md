@@ -1,0 +1,11 @@
+# DNU 2589/2002: TRANSACCIONES - AUTORIZACION AL P.E.N.
+
+ESTABLECESE QUE EL PODER EJECUTIVO NACIONAL PODRA ACORDAR TRANSACCIONES EN LOS TERMINOS DEL ARTICULO 832 Y SIGUIENTES DEL CODIGO CIVIL, TANTO EN LOS RECLAMOS ADMINISTRATIVOS COMO EN LAS CAUSAS JUDICIALES QUE TENGAN LUGAR RESPECTO DE LOS CONTRATOS CELEBRADOS BAJO NORMAS DE DERECHO PUBLICO.
+
+Sancionada: 2002-12-12 · Boletín Oficial: 2002-12-16 (N° 30048) · InfoLEG id 80526
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2002-12-25 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/80000-84999/80526/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
