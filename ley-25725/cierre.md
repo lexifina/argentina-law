@@ -1,0 +1,6 @@
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINTISIETE DIAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL DOS.
+— REGISTRADA BAJO EL N° 25.725 —
+EDUARDO O. CAMAÑO. — JOSE L. GIOJA. — Eduardo D. Rollano. — Juan C. Oyarzún.
+–––––––––––
+NOTA: Los textos en negrita fueron observados.
+Confirmación
