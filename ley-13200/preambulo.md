@@ -1,0 +1,6 @@
+Ley 13.200
+CREACION DE LA DIRECCION GENERAL DE LUCHA CONTRA LAS ENFERMEDADES CARDIOVASCULARES.
+BUENOS AIRES, 19 de mayo de 1948
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
