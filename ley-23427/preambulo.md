@@ -1,0 +1,7 @@
+COOPERATIVAS
+Creación del Fondo para Educación y Promoción Cooperativa.
+LEY Nº 23.427
+Sancionada: Octubre 15 de 1986.
+Promulgada: Noviembre 4 de 1986.
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE LEY:
+TITULO I
