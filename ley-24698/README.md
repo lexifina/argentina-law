@@ -1,0 +1,11 @@
+# Ley 24.698: GANANCIAS. COMBUSTIBLES. GAS NATURAL. INTERNOS
+
+I. MODIFICACIONES AL REGIMEN TRIBUTARIO: IMPUESTO A LAS GANANCIAS LOS ARTICULOS SIGUIENTES: 18 - INC G) -; 20 - INC J)-; 45 - INC G); 49 - INC B)-; 50; 71; 73 - SEGUNDO PARRAFO DEL INC. E)-; TASAS DEL ART 37 Y 69; 93 - INC C) -; 90; 91 - 1ER PARRAFO-; TASAS DEL 91 Y 92 >>> IMPUESTO A LOS COMBUSTIBLES: 2 - 2DO PARRAFO-; 3 - 3ER PARRAFO-; 4; INCORPORANSE LOS ARTICULOS 9; 10; 11; 12; 13 Y A CONTINUACION DEL ART. 14 >>> IMPUESTOS INTERNOS: ARTS 1, 2, 8, 17, 19 Y 26. INCORPORANSE LOS ARTICULOS 27, 28 Y 29. >>> REFORMULACION DEL PRESUPUESTO >>> ADUANAS: MODIFICASE EL ART 5 DE LA LEY 22.091.-
+
+Sancionada: 1996-09-25 · Boletín Oficial: 1996-09-27 (N° 28488) · InfoLEG id 39525
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1996-10-06 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/35000-39999/39525/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
