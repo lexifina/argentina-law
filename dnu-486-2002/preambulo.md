@@ -31,3 +31,4 @@ SANITARIA
 TITULO I
 DECLARACION DE EMERGENCIA
 SANITARIA
+(Nota Infoleg: por art. 85 de la Ley N° 27.541 B.O. 23/12/2019 se prorroga lo dispuesto por el decreto 486/02, sus disposiciones complementarias y modificatorias, con excepción de las que se opongan a la norma de referencia . Vigencia: a partir del día de su publicación en el Boletín Oficial de la República Argentina.)
