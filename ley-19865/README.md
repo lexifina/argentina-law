@@ -1,0 +1,11 @@
+# Ley 19.865: CONVENCION DE VIENA SOBRE EL DERECHO DE LOS TRATADOS - APROBACION
+
+APRUEBASE LA 'CONVENCION DE VIENA SOBRE EL DERECHO DE LOS TRATADOS', CUYO TEXTO FORMA PARTE DE LA PRESENTE LEY, QUE HA SIDO ADOPTADA POR LA CONFERENCIA DE LAS NACIONES UNIDAS SOBRE EL DERECHO DE LOS TRATADOS Y ABIERTA A LA FIRMA EL 23 DE MAYO DE 1969, FECHA EN QUE FUE SUSCRIPTA POR LA REPUBLICA ARGENTINA.
+
+Sancionada: 1972-10-03 · Boletín Oficial: 1973-01-11 (N° 22583) · InfoLEG id 217116
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1973-01-20 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/217116/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
