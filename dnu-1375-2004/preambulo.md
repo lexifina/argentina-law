@@ -1,4 +1,3 @@
-Ir al texto actualizado.
 SISTEMA INTEGRADO DE JUBILACIONES Y PENSIONES
 Decreto 1375/2004
 Régimen de capitalización. Créase el "Programa de Financiamiento del Sector Público no Financiero con recursos del Régimen de Capitalización", destinado a las administradoras de fondos de jubilaciones y pensiones respecto de dichos fondos y del encaje correspondiente a los mismos. Requisitos para participar del programa. Emisión de "Bonos del Gobierno Nacional en Pesos 2% 2014", por hasta las sumas necesarias para cubrir la cancelación de las Letras del Tesoro emitidas en virtud de lo dispuesto por los Decretos Nros. 1572/2001 y 1582/2001 y normas complementarias. Suspensión por noventa días del derecho de traspaso previsto en el Artículo 44 de la Ley Nº 24.241 y sus modificaciones.
