@@ -1,0 +1,6 @@
+Ley 14.766
+CREACION DE CARGOS DE JUEZ EN LA CAMARA NACIONAL DE APELACIONES DE TRABAJO DE LA CAPITAL FEDERAL.
+BUENOS AIRES, 30 de septiembre de 1958
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
