@@ -1,4 +1,3 @@
-Ir al texto actualizado.
 PREVENCION DE LA EVASION FISCAL
 Decreto 363/2002
 Limitación a las transacciones en dinero en efectivo. Modificación del primer párrafo del artículo 1º de la Ley Nº 25.345 y sus modificaciones. Sustitúyense en el artículo 2º de la Ley Nº 24.760 y sus modificaciones, los artículos 1º y 2º de la Sección I "De la creación y la forma de la factura de crédito". Deróganse el artículo 41 del Decreto Nº 1387/2001 y sus modificatorios y los Decretos Nros. 376/97 y 377/97.
