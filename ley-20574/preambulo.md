@@ -1,0 +1,8 @@
+ENTIDADES FINANCIERAS
+LEY 20.574
+Modificación parcial del Decreto-Ley 18061 y complementarios.
+Sanción: Noviembre 28 de 1973
+Promulgación: Diciembre 18 de 1973
+POR CUANTO:
+EL SENADO Y LA CÁMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA REUNIDOS EN CONGRESO
+SANCIONAN CON FUERZA DE LEY:
