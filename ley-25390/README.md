@@ -1,0 +1,11 @@
+# Ley 25.390: ESTATUTO DE ROMA - SU APROBACION
+
+APRUEBASE EL ESTATUTO DE ROMA, ADOPTADO EL 17 DE JULIO DE 1998. INSTITUCION DE UNA CORTE PENAL INTERNACIONAL, PERMANENTE.COMPETENCIA. DERECHO APLICABLE. COMPOSICION Y ADMINISTRACION. INVESTIGACION Y ENJUICIAMIENTO . JUICIO. PENAS. APELACION Y REVISION. COOPERACION INTERNACIONAL Y ASISTENCIA JUDICIAL. FINANCIACION. CLAUSULAS FINALES.
+
+Sancionada: 2000-11-30 · Boletín Oficial: 2001-01-23 (N° 29572) · InfoLEG id 65899
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2001-02-01 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/65899/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
