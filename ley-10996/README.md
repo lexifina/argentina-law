@@ -7,5 +7,6 @@ Sancionada: 1919-09-30 · Boletín Oficial: 1919-11-14 (N° 7725) · InfoLEG id 
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1919-11-15 | <https://www.argentina.gob.ar/normativa/nacional/195485/texto> |
+| texto actualizado (InfoLEG) | 1999-04-01 | <https://www.argentina.gob.ar/normativa/nacional/195485/actualizacion> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
