@@ -1,3 +1,4 @@
+(Nota Infoleg: La actualización de la presente norma tiene como fundamento su valor histórico. Cada una de sus disposiciones fue reemplazada por regímenes posteriores en un todo de acuerdo con el carácter autónomo que adquiriera la Ciudad de Buenos Aires a partir de la reforma constitucional de 1994.)
 MUNICIPALIDAD DE LA CIUDAD DE BUENOS AIRES
 Ley Orgánica.
 LEY N° 19.987
