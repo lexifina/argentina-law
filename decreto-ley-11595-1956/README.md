@@ -1,0 +1,11 @@
+# Decreto-Ley 11.595/1956: RATIFICANSE DIVERSOS CONVENIOS INTERNACIONALES DEL TRABAJO
+
+APRUEBASE EL CONVENIO Nº 100 RELATIVO A LA IGUALDAD DE REMUNERACION ENTRE LA MANO DE OBRA MASCULINA Y LA MANO DE OBRA FEMENINA POR UN TRABAJO DE IGUAL VALOR, ADOPTADO POR LA TRIGESIMA CUARTA REUNION DE LA CONFERENCIA GENERAL DE LA ORGANIZACIÓN INTERNACIONAL DEL TRABAJO, CELEBRADO EN GINEBRA EN 1951.
+
+Sancionada: 1956-07-02 · Boletín Oficial: 1956-07-12 (N° 18189) · InfoLEG id 201571
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1956-07-13 | <https://www.argentina.gob.ar/normativa/nacional/201571/texto> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
