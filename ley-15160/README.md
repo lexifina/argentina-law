@@ -1,0 +1,11 @@
+# Ley 15.160: BENEFICIOS PREVISIONALES-PENSIONES GRACIABLES
+
+PENSIONES-PENSION A MARIA MUÑOZ DE COLOMBO
+
+Sancionada: 1959-11-15 · Boletín Oficial: 1960-01-20 (N° 19139) · InfoLEG id 298393
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto publicado (OCR del Boletín Oficial escaneado, Internet Archive; sin corregir) | 1960-01-21 | <https://archive.org/details/Boletin_Oficial_Republica_Argentina_1ra_seccion_1960-01-20> |
+
+Texto: lectura OCR (sin corregir) del Boletín Oficial escaneado en el Internet Archive; puede contener errores de lectura. Metadatos: InfoLEG (Ministerio de Justicia), CC BY 4.0. Para todo lo que importe, lea el original.
