@@ -1,0 +1,7 @@
+MONUMENTOS CONMEMORATIVOS
+LEY Nº 22.664
+Autorízase a la Municipalidad de la Ciudad de Buenos Aires el emplazamiento de la estatua de San Vicente de Paul, en la plazoleta homónima.
+Buenos Aires, 28 de octubre de 1982.
+EN uso de las atribuciones conferidas por el artículo 5º del Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA DE
+LEY:
