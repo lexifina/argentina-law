@@ -1,0 +1,7 @@
+Ley 19.080
+SUPLEMENTO POR ANTIGUEDAD PARA EL PODER JUDICIAL DE LA NACION.
+BUENOS AIRES, 16 de junio de 1971
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
