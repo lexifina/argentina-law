@@ -1,0 +1,6 @@
+Ley 12.749
+APROBACION DE UN CONVENIO DE COOPERACION COMERCIAL ENTRE LOS PAISES DEL PLATA.
+BUENOS AIRES, 18 de agost0 de 1942
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
