@@ -1,0 +1,11 @@
+# Ley 21.816: CONVENIO TRANSP. FLUVIAL TRANSV. FRONT. PASAJEROS, VEHÍCULOS Y CARGAS CON PARAGUAY - APROBACION
+
+APRUEBASE EL 'CONVENIO SOBRE TRANSPORTE FLUVIAL TRANSVERSAL FRONTERIZO DE PASAJEROS, VEHÍCULOS Y CARGAS ENTRE EL GOBIERNO DE LA REPUBLICA ARGENTINA Y EL GOBIERNO DE LA REPUBLICA DEL PARAGUAY', SUSCRIPTO EN BUENOS AIRES EL 31 DE JULIO DE 1972, CUYO TEXTO FORMA PARTE DE LA PRESENTE LEY.
+
+Sancionada: 1978-06-09 · Boletín Oficial: 1978-06-14 (N° 23934) · InfoLEG id 213976
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1978-06-23 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/210000-214999/213976/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
