@@ -1,0 +1,7 @@
+Ley 18.909
+CREACION DEL FONDO DE AHORRO PARA LA PARTICIPACION EN EL DESARROLLO NACIONAL.
+BUENOS AIRES, 31 de diciembre de 1970
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
