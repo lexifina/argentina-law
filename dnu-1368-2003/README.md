@@ -1,0 +1,11 @@
+# DNU 1368/2003: MODIFICACION EJERCICIO 2003
+
+MODIFICANSE EL PRESUPUESTO DE LA ADMINISTRACION NACIONAL PARA EL EJERCICIO 2003 Y LAS CUOTAS DE COMPROMISO DEL CUARTO TRIMESTRE Y DE DEVENGADO PRESUPUESTARIO PARA EL MES DE DICIEMBRE DE 2003. DANSE POR APROBADOS LOS ANTICIPOS FINANCIEROS OTORGADOS A LAS PROVINCIAS DE CORDOBA, CORRIENTES, FORMOSA, SAN JUAN Y TUCUMAN.
+
+Sancionada: 2003-12-30 · Boletín Oficial: 2004-01-14 (N° 30317) · InfoLEG id 91784
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2004-01-23 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/91784/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
