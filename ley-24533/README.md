@@ -1,0 +1,11 @@
+# Ley 24.533: OTORGAMIENTO - CONDICIONES
+
+SUSTITUYENSE LOS ARTICULOS 10 Y 11 DE LA LEY Nº 346, MODIFICADA POR LAS LEYES NROS. 16.801 Y 20.835, REFERIDOS AL OTORGAMIENTO DE LA CARTA DE CUIDADANIA.
+
+Sancionada: 1995-08-09 · Boletín Oficial: 1995-09-14 (N° 28228) · InfoLEG id 27097
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1995-09-23 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/27097/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
