@@ -1,0 +1,9 @@
+Se Agrega un Inciso al ArtÃ­culo 6Âº de la Ley NÃºmero 11.287
+DECRETO-LEY NÂº 4.831 - Buenos Aires, 15/4/58.
+VISTO el presente Expediente nÃºmero 49.055/58, por el cual la Academia Nacional de la Historia solicita, respecto de la transmisiÃ³n de libros, revistas, diarios y periÃ³dicos, que dicho acto sea liberado del pago del impuesto a la transmisiÃ³n gratuita de bienes; y
+CONSIDERANDO: Que el pago del gravamen de que se trata, por el monto a que en algunos casos asciende, a la vez que puede hacer peligrar la conservaciÃ³n de numerosas y destacadas bibliotecas de nuestro paÃ­s, constituye un factor negativo para la creaciÃ³n de muchas otras, elemento indispensable en el desarrollo de la cultura general de un pueblo; Que el acrecentamiento del patrimonio cultural de la NaciÃ³n debe constituir, sin duda alguna, uno de los objetivos fundamentales dentro de los planes de realizaciÃ³n de todo buen gobierno; Que, por lo tanto, corresponde adoptar las medidas necesarias tendientes a obviar los inconvenientes que, en algunos casos, se oponen a aquella finalidad; Por ello,
+El Presidente Provisional de la NaciÃ³n Argentina, en Ejercicio del Poder Legislativo, Decreta con Fuerza de Ley:
+ArtÃ­culo 1Âº. - AgrÃ©gase al artÃ­culo 6Âº de la Ley nÃºmero11.287, texto ordenado en 1956 y sus disposiciones modificatorias, el siguiente inciso: La transmisiÃ³n de libros, revistas, diarios y periÃ³dicos.
+Art. 2Âº. - La exenciÃ³n establecida en el artÃ­culo precedente beneficiarÃ¡ a las transmisiones que a la fecha de este decreto-ley no hubiesen abonado el gravamen sobre el monto de los referidos bienes.
+Art. 3Âº. - El presente decreto-ley serÃ¡ refrendado por el seÃ±or Vicepresidente Provisional de la NaciÃ³n y por los seÃ±ores Ministros Secretarios de Estado en los Departamentos de Hacienda, interino de Guerra, de Marina y de AeronÃ¡utica.
+Art. 4Âº. - ComunÃ­quese, publÃ­quese, dÃ©se a la DirecciÃ³n General del BoletÃ­n Oficial e Imprentas y archÃ­vese.
