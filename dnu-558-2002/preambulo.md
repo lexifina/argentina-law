@@ -1,0 +1,16 @@
+ENTIDADES ASEGURADORAS
+Decreto 558/2002
+Modificación de la Ley Nº 20.091, y modificatorias, con el fin de permitir a la Superintendencia de Seguros de la Nación, organismo de contralor de la actividad, manejar alternativas de regularización y saneamiento del mercado, resguardando los intereses de los asegurados. Intervención en los procesos de reestructuración de entidades de seguros.
+Bs. As., 27/3/2002
+VISTO el Expediente Nº 42721/2002 del Registro de la SUPERINTENDENCIA DE SEGUROS DE LA NACION dependiente de la SUBSECRETARIA DE SERVICIOS FINANCIEROS de la SECRETARIA DE FINANZAS del MINISTERIO DE ECONOMIA, la Ley Nº 20.091 y modificatorias y la Ley Nº 25.561 por la cual se declaró la emergencia pública en materia social, económica, administrativa, financiera y cambiaria, introduciendo entre otras, modificaciones a la Ley de Convertibilidad y la reestructuración de obligaciones originadas en los contratos entre los particulares no vinculadas al sistema financiero, y
+CONSIDERANDO:
+Que dicha norma ha introducido un cambio sustancial en el escenario económico del país, que incluye al mercado del seguro, de gran implicancia en las economías individuales, de la producción, de las personas y de la seguridad social.
+ue atento a que las medidas dispuestas han afectado significativamente a la operatoria que desarrollan las entidades aseguradoras, resulta perentorio e impostergable dictar normas que permitan a la SUPERINTENDENCIA DE SEGUROS DE LA NACION dependiente de la SUBSECRETARIA DE SERVICIOS FINANCIEROS de la SECRETARIA DE FINANZAS del MINISTERIO DE ECONOMIA como organismo de contralor de la actividad, manejar distintas alternativas de regularización y saneamiento del mercado, en resguardo de los intereses de los asegurados.
+Que en ese sentido, y teniendo en cuenta el impacto de las últimas medidas económicas dictadas, resulta procedente habilitar a las compañías para que puedan recurrir al crédito en situaciones de iliquidez, como así también se las autorice bajo determinadas condiciones a recurrir al crédito subordinado a los privilegios de los asegurados.
+Que concurrentemente y a los efectos de preservar el adecuado funcionamiento de la operatoria aseguradora en el país, resulta necesario reforzar las facultades y atribuciones de la SUPERINTENDENCIA DE SEGUROS DE LA NACION dependiente de la SUBSECRETARIA DE SERVICIOS FINANCIEROS de la SECRETARIA DE FINANZAS del MINISTERIO DE ECONOMIA, de forma tal de posibilitar su eficaz y oportuna intervención en los procesos de reestructuración de entidades de seguros.
+Que la crítica situación de emergencia económica y financiera por la que atraviesa el país, en la que se desenvuelve el mercado asegurador, configura una circunstancia excepcional que hace imposible seguir los trámites ordinarios previstos por la CONSTITUCION NACIONAL para la sanción de las leyes, resultando de toda urgencia y necesidad el dictado del presente decreto.
+Que ha tomado la intervención que le compete la DIRECCION GENERAL DE ASUNTOS JURIDICOS del MINISTERIO DE ECONOMIA.
+Que el presente se dicta en uso de las atribuciones conferidas por el Artículo 99, inciso 3 de la CONSTITUCION NACIONAL.
+Por ello,
+EL PRESIDENTE DE LA NACION ARGENTINA EN ACUERDO GENERAL DE MINISTROS
+DECRETA:
