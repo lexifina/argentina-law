@@ -1,0 +1,1 @@
+Dada en la Sala de Sesiones del Congreso Argentino, en Buenos Aires, a los veintinueve días del mes de junio del año mil novecientos ochenta y ocho. Juan Carlos Pugliese.-Víctor H. Martínez.-Carlos A. Bravo.-Antonio J. Macris.
