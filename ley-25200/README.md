@@ -1,0 +1,11 @@
+# Ley 25.200: DESTINATARIOS DE INFORMACION
+
+INFORMACION QUE DEBERA SUMINISTRARSE A DOCENTES, INVESTIGADORES, BECARIOS Y PERSONAL TECNICO DE APOYO DE INSTITUCIONES PUBLICAS DE EDUCACION SUPERIOR Y DE ORGANISMOS DEL SISTEMA NACIONAL DE CIENCIA Y TECNOLOGIA, PROVENIENTE DE CONCURSOS O INSTANCIAS DE EVALUACION QUE LOS AFECTEN. (PROMULGADA DE HECHO: 12/12/99).-
+
+Sancionada: 1999-11-10 · Boletín Oficial: 1999-12-21 (N° 29297) · InfoLEG id 61620
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1999-12-30 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/61620/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
