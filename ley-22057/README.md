@@ -1,0 +1,11 @@
+# Ley 22.057: CONVENIO DE ASISTENCIA MUTUA ADMINISTRATIVA CON ESPAÑA - APROBACION
+
+APRUEBASE EL 'CONVENIO DE ASISTENCIA MUTUA ADMINISTRATIVA ENTRE LA REPUBLICA ARGENTINA Y EL REINO DE ESPAÑA CON EL FIN DE PREVENIR, INVESTIGAR Y REPRIMIR LAS INFRACCIONES ADUANERAS', FIRMADO EN LA CIUDAD DE BUENOS AIRES EL 30 DE NOVIEMBRE DE 1978, CUYO TEXTO FORMA PARTE DE LA PRESENTE LEY.
+
+Sancionada: 1979-08-23 · Boletín Oficial: 1979-08-31 (N° 24239) · InfoLEG id 216285
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1979-09-09 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/216285/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
