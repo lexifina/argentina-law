@@ -1,0 +1,11 @@
+DECRETO-LEY NÂº 11.401
+ES RATIFICADO EL CONVENIO DE INTERCAMBIO CULTURAL SUSCRIPTO CON EL ESTADO DE ISRAEL
+Buenos Aires, 23/9/57
+VISTO: El convenio de intercambio cultural suscripto en Buenos Aires con el Gobierno del Estado de Israel, el dÃ­a 23 de mayo del corriente aÃ±o; y CONSIDERANDO: Que es deseo comÃºn de ambos gobiernos imponer la pronta vigencia de lo acordado por el instrumento signado y pueda alcanzarse, mediante su ratificaciÃ³n, el ideal de acercamiento espiritual de los pueblos argentino e israelÃ­ que inspirÃ³ la firma del convenio; Que el artÃ­culo 7Âº el convenio establece que serÃ¡ ratificado conforme a la legislaciÃ³n vigente en cada paÃ­s; Que por el artÃ­culo 67, inciso 19 de la ConstituciÃ³n vigente corresponde al Congreso de la NaciÃ³n aprobar o desechar los tratados concluÃ­dos con las demÃ¡s naciones; Que por Decreto NÂº 42 del 25 de septiembre de 1955 el Presidente Provisional de la NaciÃ³n ejerce las facultades legislativas que la ConstituciÃ³n acuerda al Congreso; Que esta concentraciÃ³n de poderes en el Ejecutivo Nacional autoriza a Ã©ste para aprobar el convenio de intercambio cultural suscripto con el Gobierno del Estado de Israel; Por ello,
+El Presidente Provisional de la NaciÃ³n Argentina, en Ejercicio del Poder Legislativo, Decreta con fuerza de
+LEY:
+ArtÃ­culo 1Âº - RatifÃ­case el Convenio de Intercambio Cultural entre la RepÃºblica Argentina y el Estado de Israel firmado en la ciudad de Buenos Aires el dÃ­a veintitrÃ©s de mayo de mil novecientos cincuenta y siete.
+Art. 2Âº - Por el Ministerio de Relaciones Exteriores y Culto se adoptarÃ¡n las medidas necesarias para imponer al Gobierno del Estado de Israel de lo dispuesto por el presente decreto y convenir el canje de los instrumentos de ratificaciÃ³n de acuerdo con el artÃ­culo 7Âº del convenio.
+Art. 3Âº - El presente decreto serÃ¡ refrendado por el seÃ±or Vicepresidente Provisional de la NaciÃ³n y los seÃ±ores Ministros Secretarios de Estado en los Departamentos de Relaciones Exteriores y Culto, de EducaciÃ³n y Justicia, de AeronÃ¡utica, de Guerra y de Marina.
+Art. 4Âº - DÃ©se cuenta oportunamente al Memorable Congreso de la NaciÃ³n, comunÃ­quese, publÃ­quese, dÃ©se a la DirecciÃ³n General del BoletÃ­n Oficial y archÃ­vese.
+ARAMBURU - Isaac Rojas - Alfonso de LaferrÃ©re - Acdel E. Salas - Victor J. MajÃ³ - Teodoro Hartung - Jorge H. Landaburu
