@@ -1,0 +1,11 @@
+# Ley 24.948: PRINCIPIOS FUNDAMENTALES
+
+ESTABLECENSE LAS BASES POLITICAS, ORGANICAS Y FUNCIONALES FUNDAMENTALES, PARA SU REESTRUCTURACION. PRINCIPIOS FUNDAMENTALES. DISPOSICIONES GENERALES PARA SU REESTRUCTURACION. DISPOSICIONES RELATIVAS AL PERSONAL. DEL EQUIPAMIENTO PARA LA DEFENSA NACIONAL. FINANCIAMIENTO. DISPOSICIONES TRANSITORIAS.
+
+Sancionada: 1998-03-18 · Boletín Oficial: 1998-04-08 (N° 28874) · InfoLEG id 50229
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1998-04-17 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/50000-54999/50229/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
