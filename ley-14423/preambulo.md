@@ -1,0 +1,5 @@
+Ley 14.423
+APROBACION DE PROTOCOLO COMERCIAL Y CONVENIO SOBRE REGIMEN DE PAGOS CON AUSTRIA.
+BUENOS AIRES, 12 de agost0 de 1955
+El Senado y la Cámara de Diputados de la Nación Argentina, Reunidos
+en Congreso, etc. SANCIONAN CON FUERZA DE LEY
