@@ -1,0 +1,11 @@
+# DNU 1579/2002: REGIMEN DE CONVERSION
+
+REGIMEN DE CONVERSION DE LA DEUDA PUBLICA PROVINCIAL. INSTRUYESE AL FONDO FIDUCIARIO PARA EL DESARROLLO PROVINCIAL A FIN DE QUE ASUMA LAS DEUDAS PROVINCIALES INSTRUMENTADAS EN LA FORMA DE TITULOS PUBLICOS, BONOS, LETRAS DEL TESORO O PRESTAMOS. IMPLEMENTACION DE LA OPERATORIA. AUTORIDAD DE APLICACION. VIGENCIA.
+
+Sancionada: 2002-08-27 · Boletín Oficial: 2002-08-28 (N° 29971) · InfoLEG id 77266
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2002-08-29 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/75000-79999/77266/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
