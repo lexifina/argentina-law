@@ -1,0 +1,26 @@
+Ir al texto actualizado.
+OBRAS PUBLICAS
+Decreto 1295/2002
+Metodología de redeterminación de precios de contratos de obra pública. Ambito de aplicación. Alcance. Criterios generales. Cálculo de la Variación de referencia. Adecuación provisoria de precios. Precios de los insumos principales de las categorías de obras. Acta de adhesión. Readecuación del plan de inversiones. Renuncia del contratista. Licitaciones alcanzadas. Licitaciones a realizarse. Contratos sin principio de ejecución. Estructura de Insumos y Ponderaciones. Derógase el Decreto N° 1312/93.
+Bs. As., 19/7/2002
+VISTO la Ley N° 13.064 y modificatorias y el Decreto N° 1312 de fecha 24 de junio de 1993, y
+CONSIDERANDO:
+Que la Ley N° 13.064 y modificatorias es la norma rectora del régimen de las obras públicas en general.
+Que dicha ley fue reglamentada por el Decreto N° 1312/93, el que tuvo por objeto establecer un sistema tendiente a permitir la redeterminación periódica de precios en las contrataciones de obras públicas a largo plazo.
+Que la reglamentación referida dispuso, para los precios de los contratos de obras públicas cuya duración sea superior a UN (1) año, la posibilidad de que sean redeterminados anualmente.
+Que la sanción de la Ley N° 21.561 de Emergencia Pública y de Reforma del Régimen Cambiario y sus modificatorias y reglamentarias y el Decreto N° 214 de fecha 3 de febrero de 2002 de Reordenamiento del Sistema Financiero y sus modificatorios, han producido significativas modificaciones en el escenario económico de la REPUBLICA ARGENTINA.
+Que la precitada Ley en su Artículo 4° del Título III —De las modificaciones a la Ley de Convertibilidad— mantiene derogadas con efecto al 1° de abril de 1991, todas las normas legales o reglamentarias que establecen o autorizan la indexación de precios, actualización monetaria, variación de costos o cualquier otra forma de repotenciación de las deudas, impuestos, precios o tarifas de los bienes, obras o servicios, aún para los efectos de las relaciones y situaciones jurídicas existentes al momento del dictado de la norma.
+Que el Artículo 5° del Decreto N° 214/02 y sus modificatorios, ratifica lo legislado en el sentido de que las obligaciones de cualquier naturaleza u origen que se generen con posterioridad a la sanción de la norma precedentemente mencionada, no podrán contener ni ser alcanzadas por cláusulas de ajuste.
+Que no obstante ello y dadas las características de la emergencia pública declarada por la Ley N° 25.561 y sus modificatorias y reglamentarias, se hace necesario proceder a la adecuación de determinadas disposiciones vigentes en la materia, por lo que resulta conveniente disponer la derogación del Decreto N° 1312/93, a fin de permitir el restablecimiento del equilibrio económico-financiero de los contratos en ejecución y otorgando, además, un marco de certidumbre a las licitaciones en curso y a las que se efectúen en el futuro.
+Que resulta de vital importancia proceder a la reactivación del sector de la construcción, lo que traerá aparejado un significativo aumento de la demanda de mano de obra requerida a tal efecto, lo cual redundará en la efectiva recuperación de las fuentes de trabajo de dicho sector.
+Que asimismo, debe tenerse en cuenta que el sector de la construcción posee, como es sabido, un efecto multiplicador en la economía, con lo que la presente medida provocará, además, la movilización de otros aspectos de la actividad económica en general.
+Que los cambios producidos han establecido nuevas reglas económicas, que difícilmente pudieron ser previstas por los contratistas de obras públicas al hacer las ofertas con anterioridad al 6 de enero de 2002.
+Que en las actuales circunstancias económicas se han producido significativos incrementos de precios en el rubro de la construcción, materiales y equipos, que provocaron desajustes en los costos previamente pactados y, por lo tanto, desequilibrios en los contratos.
+Que en el marco del reordenamiento de la economía como consecuencia de los cambios señalados más arriba, es necesario restablecer el equilibrio de la ecuación económico-financiera de los contratos de obra pública, regidos por la Ley N° 13.064 y sus modificatorias permitiendo una excepcional redeterminación del precio de los contratos en ejecución celebrados con anterioridad al 6 de enero de 2002.
+Que en este marco, corresponde aprobar una metodología de redeterminación de precios que, con carácter general, resulte de aplicación para los contratos alcanzados por el presente, a través de los organismos que actúen como comitentes.
+Que atento la urgencia en resolver la situación de emergencia por la que atraviesa específicamente el sector de la construcción, resulta necesario proceder a la adopción de las medidas proyectadas, configurando una circunstancia excepcional que torna imposible seguir los trámites ordinarios previstos en la Constitución Nacional para la sanción de las Leyes
+Que la DIRECCION GENERAL DE ASUNTOS JURIDICOS del MINISTERIO DE ECONOMIA ha tomado la intervención que le compete.
+Que la presente medida se dicta en virtud de las facultades conferidas por la Ley N° 25.561 y el artículo 99, incisos 2 y 3 de la CONSTITUCION NACIONAL.
+Por ello,
+EL PRESIDENTE DE LA NACION ARGENTINA EN ACUERDO GENERAL DE MINISTROS
+DECRETA:
