@@ -1,0 +1,1 @@
+Artículo 1° bis: Anualmente la Administración Federal de Ingresos Públicos, por intermedio de la Dirección General de Aduanas, elaborará y anunciará por UN (1) día en el Boletín Oficial un informe sobre la totalidad de los cigarrillos comisados y posteriormente destruidos o incinerados.
