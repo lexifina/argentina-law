@@ -1,0 +1,11 @@
+# Ley 20.243: REGLAMENTACION A ARANCELES DE LOS CALIGRAFOS PUBLICOS DE LA CAPITAL FEDERAL
+
+EL EJERCICIO DE LA PROFESION DE CALIGRAFO PUBLICO, EN LA CAPITAL DE LA REPUBLICA, SE REGIRA POR LAS DISPOSICIONES DE LA PRESENTE LEY. SOLO SE CONSIDERA EJERCICIO DE LA PROFESION DE CALIGRAFO PUBLICO, A LOS EFECTOS DE ESTA LEY, EL QUE SE REALIZA EN FORMA INDIVIDUAL SIN RELACION DE DEPENDENCIA.
+
+Sancionada: 1973-04-06 · Boletín Oficial: 1973-04-06 (N° 22642) · InfoLEG id 194131
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1973-04-15 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/190000-194999/194131/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
