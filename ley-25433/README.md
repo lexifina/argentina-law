@@ -1,0 +1,11 @@
+# Ley 25.433: EXPEDICIONARIO AL DESIERTO BLANCO
+
+AUTORIZACION AL PERSONAL SUPERIOR, SUBALTERNO Y CIVIL DE LAS FUERZAS ARMADAS Y CIVIL DEPENDIENTE DE LA DIRECCION NACIONAL DEL ANTARTICO INSTITUTO ANTARTICO ARGENTINO, QUE HAYA REALIZADO CAMPAÑAS INVERNALES EN LAS BASES ANTARTICAS, A AGREGAR AL GRADO Y/O TITULO QUE REVISTEN LA EXPRESION 'EXPEDICIONARIO AL DESIERTO BLANCO'.
+
+Sancionada: 2001-06-13 · Boletín Oficial: 2001-07-16 (N° 29689) · InfoLEG id 67835
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2001-07-25 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/67835/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
