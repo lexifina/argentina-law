@@ -1,0 +1,1 @@
+Artículo 10 ter: Invítase a los Estados Provinciales a sancionar las leyes pertinentes para eximir del pago de la tasa de Justicia y tasa administrativa a los trámites judiciales y/o administrativos y publicaciones de rigor, necesarios para la percepción del beneficio.
