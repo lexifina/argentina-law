@@ -1,0 +1,2 @@
+ARTICULO 13 bis. – Será reprimido con multa de uno a tres de sus sueldos el funcionario público que, en violación al deber de informar establecido en el artículo precedente, no proporcione la información estadística requerida o lo haga de modo inexacto, incorrecto o tardío, siempre que no cumpla correctamente con el deber de informar dentro de los cinco días de haber sido interpelado de la falta por la Dirección Nacional de Política Criminal a través de cualquier forma documentada de comunicación.
+(Artículo incorporado por artículo 3° de la Ley N° 25.266 B.O. 21/7/2000).
