@@ -1,0 +1,7 @@
+Ley 22.003
+SUPRESION DE TRIBUNAL BANCARIO Y TRIBUNAL SEGUROS, REASEGUROS, CAPITALIZACION Y AHORRO
+BUENOS AIRES, 22 de mayo de 1979
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
