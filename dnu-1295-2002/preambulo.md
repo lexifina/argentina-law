@@ -1,4 +1,3 @@
-Ir al texto actualizado.
 OBRAS PUBLICAS
 Decreto 1295/2002
 Metodología de redeterminación de precios de contratos de obra pública. Ambito de aplicación. Alcance. Criterios generales. Cálculo de la Variación de referencia. Adecuación provisoria de precios. Precios de los insumos principales de las categorías de obras. Acta de adhesión. Readecuación del plan de inversiones. Renuncia del contratista. Licitaciones alcanzadas. Licitaciones a realizarse. Contratos sin principio de ejecución. Estructura de Insumos y Ponderaciones. Derógase el Decreto N° 1312/93.
