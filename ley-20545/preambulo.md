@@ -1,0 +1,7 @@
+IMPORTACION Y EXPORTACION
+LEY Nº 20.545
+Ley de protección al trabajo y a la producción nacional.
+Sancionada: Octubre 24 de 1973.
+Promulgada: Noviembre 11 de 1973.
+POR CUANTO:
+EL SENADO Y LA CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE LEY:
