@@ -1,0 +1,11 @@
+# Ley 22.613: REGIMEN DE APORTES PREVISIONALES
+
+REGLAMENTASE LA CUANTIFICACION DE LOS APORTES PERSONALES A APLICARSE SOBRE LOS HABERES MENSUALES Y SUPLEMENTOS GENERALES QUE PERCIBE EL PERSONAL CON ESTADO POLICIAL, EN ACTIVIDAD, COMO ASI TAMBIEN, SOBRE LAS PRESTACIONES QUE SE ATIENDEN POR EL SISTEMA DEL REGIMEN ESPECIAL DE PASIVIDADES A SU CARGO.
+
+Sancionada: 1982-06-18 · Boletín Oficial: 1982-06-24 (N° 24948) · InfoLEG id 197740
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1982-07-03 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/195000-199999/197740/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
