@@ -1,4 +1,3 @@
-Ir al texto actualizado.
 SISTEMA INTEGRADO DE PROTECCION A LA FAMILIA
 Decreto Nº 1382/2001
 Creación. Prestaciones. Requisitos. Haber. Reglamentación y Vigencia.
