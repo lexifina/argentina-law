@@ -1,0 +1,9 @@
+Ley 22.211
+PROMOCION AGROPECUARIA PARA TIERRAS RURALES DE BAJA PRODUCTIVIDAD.
+BUENOS AIRES, 23 de abril de 1980
+En uso de las atribuciones conferidas por el Artículo 5 del
+Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA
+DE LEY:
+AMBITO DE APLICACION
