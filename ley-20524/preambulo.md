@@ -1,0 +1,8 @@
+LEY DE MINISTERIOS
+LEY Nº 20.524
+Denominación de los Ministerios del Poder Ejecutivo
+Sancionada: 10 de agosto de 1973.
+Promulgada: 14 de agosto de 1973.
+POR CUANTO:
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC.,
+SANCIONAN CON FUERZA DE LEY:
