@@ -1,0 +1,11 @@
+# DNU 108/2003: DECRETO NRO. 23/2001 - PRORROGA VIGENCIA
+
+PRORROGASE LA VIGENCIA DEL DECRETO NRO. 23/2001, MEDIANTE EL CUAL SE ESTABLECIO QUE LA RETRIBUCION QUE POR TODO CONCEPTO PERCIBAN LOS FUNCIONARIOS QUE DESEMPEÑEN UN CARGO POLITICO EN LA ADMINISTRACION PUBLICA CENTRALIZADA Y DESCENTRALIZADA, O EN CUALQUIER OTRO ENTE PUBLICO, NO PODRA SUPERAR UNA DETERMINADA SUMA.
+
+Sancionada: 2003-05-30 · Boletín Oficial: 2003-06-02 (N° 30162) · InfoLEG id 85850
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2003-06-11 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/85000-89999/85850/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
