@@ -1,0 +1,7 @@
+BANCO HIPOTECARIO NACIONAL
+Introdúcense modificaciones a su Carta Orgánica
+Derógase la Ley N° 22.813
+LEY N° 23.090
+Sancionada: Setiembre 19 de 1984.
+Promulgada: Octubre 9 de 1984.
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE LEY:
