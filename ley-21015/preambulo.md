@@ -1,0 +1,8 @@
+COMERCIO EXTERIOR
+LEY 21.015
+Amplíanse las modificaciones introducidas a la Ley N° 20.545
+Sancionada: Agosto 28 de 1975.
+Promulgada de Hecho: Setiembre 16 de 1975.
+POR CUANTO:
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO. ETC,.
+SANCIONAN CON FUERZA DE LEY:
