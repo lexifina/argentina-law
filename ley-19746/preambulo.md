@@ -1,0 +1,7 @@
+Ley 19.746
+FACULTADES DEL MINISTRO DE BIENESTAR SOCIAL EN CUANTO A DESIGNACIONES DOCENTES.
+BUENOS AIRES, 25 de julio de 1972
+En ejercicio de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA
+DE LEY:
