@@ -1,0 +1,6 @@
+Ley 10.927
+CONSTRUCCION E INSTALACION DE EMBARCADEROS FLOTANTES, DESTINADOS AL SERVICIO DE CABOTAJE NACIONAL.
+BUENOS AIRES, 30 de septiembre de 1919
+El Senado y la CÃ¡mara de Diputados de la NaciÃ³n Argentina, reunido
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
