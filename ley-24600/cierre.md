@@ -1,0 +1,2 @@
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINTIDOS DIAS DEL MES DE NOVIEMBRE DEL AÑO MIL NOVECIENTOS NOVENTA Y CINCO.
+(Nota Infoleg: La presente norma fue observada en su totalidad por el Decreto Nº 895/95 B.O. 18/12/1995. Posteriormente, por art. 1º del Decreto Nº 929/95 B.O. 18/12/19985, se modificaron los alcances de dicho veto manteniéndose únicamente para los artículos 6º, 8º inciso m), 9º apartado segundo, 15, 27 y 54 apartado segundo.)
