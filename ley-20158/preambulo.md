@@ -1,0 +1,7 @@
+Ley 20.158
+REMUNERACIONES DEL PERSONAL DOCENTE CIVIL DE LAS FUERZAS ARMADAS.
+BUENOS AIRES, 14 de febrero de 1973
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
