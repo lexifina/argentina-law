@@ -1,4 +1,4 @@
-SE EFECTUARA EL CATASTRO GEOMÃ‰TRICO PARCELARIO EN TODO EL TERRITORIO DE JURISDICCION NACIONAL
+SE EFECTUARAÃ¡EL CATASTRO GEOMÃ‰TRICO PARCELARIO EN TODO EL TERRITORIO DE JURISDICCION NACIONAL
 EstarÃ¡ a cargo de la DirecciÃ³n Nacional del catastro y comprende el aspecto fÃ­sico y jurÃ­dico.
 LEY NÂ° 14.159
 El Senado y la CÃ¡mara de Diputados de la NaciÃ³n Argentina, reunidos en Congreso, etc.
@@ -53,13 +53,14 @@ ARTICULO 22.- Paralelamente con lo establecido en el precedente artÃ­culo, el 
 ARTICULO 23.- En los casos de subdivisiÃ³n o fraccionamiento de tierras, los propietarios -con la firma del profesional debidamente autorizado- presentarÃ¡n los planos respectivos a la DirecciÃ³n Nacional del Catastro, la que le asignarÃ¡ la nomenclatura correspondiente, como requisito previo a cualquier acto de transferencia o enajenaciÃ³n.
 TITULO VI
 La prescripciÃ³n adquisitiva de inmuebles
-ARTICULO 24.- En el juicio de adquisiciÃ³n del dominio de inmuebles por la posesiÃ³n continuada de los mismos (art. 4015 y concordantes del CÃ³d. Civil), se observarÃ¡n las siguientes reglas:
-a) El juicio serÃ¡ de carÃ¡cter contencioso y deberÃ¡ entenderse con quien resulte titular del dominio de acuerdo con las constancias del Catastro, Registro de la propiedad o cualquier otro registro oficial del lugar del inmueble, cuya certificaciÃ³n sobre el particular deberÃ¡ acompaÃ±arse con la demanda. Si no se pudiera establecer con precisiÃ³n quiÃ©n figura como titular al tiempo de promoverse la demanda, se procederÃ¡ en la forma que los cÃ³digos de Procedimientos seÃ±alan para la citaciÃ³n de personas desconocidas;
-b) Con la demanda se acompaÃ±arÃ¡ plano de mensura, suscripto por profesional autorizado y aprobado por la oficina tÃ©cnica respectiva, si la hubiere en la jurisdicciÃ³n;
-c) Se admitirÃ¡ toda clase de pruebas, pero el fallo no podrÃ¡ basarse exclusivamente en la testimonial. SerÃ¡ especialmente considerado el pago, por parte del poseedor, de impuestos o tasas que graven el inmueble, aunque los recibos no figuren a nombre de quien invoca la posesiÃ³n;
-d) En caso de haber interÃ©s fiscal comprometido, el juicio se entenderÃ¡ con el representante legal de la NaciÃ³n, de la provincia o de la Municipalidad a quien afecte la demanda.
+ARTICULO 24.- En el juicio de adquisiciÃ³n del dominio de inmuebles por la posesiÃ³n continuada de los mismos (artÃ­culo 4015 y concordantes del CÃ³digo Civil), se observarÃ¡n las siguientes reglas:
+a) El juicio serÃ¡ de carÃ¡cter contencioso y deberÃ¡ entenderse con quien resulte titular del dominio de acuerdo con las constancias del Catastro, Registro de la Propiedad o cualquier otro registro oficial del lugar del inmueble, cuya certificaciÃ³n sobre el particular deberÃ¡ acompaÃ±arse con la demanda. Si no se pudiera establecer con precisiÃ³n quiÃ©n figura como titular al tiempo de promoverse la demanda, se procederÃ¡ en la forma que los CÃ³digos de Procedimientos seÃ±alan para la citaciÃ³n de personas desconocidas.
+b) Con la demanda se acompaÃ±arÃ¡ plano de mensura, suscripto por profesional autorizado y aprobado por la oficina tÃ©cnica respectiva, si la hubiere en la jurisdicciÃ³n.
+c) Se admitirÃ¡ toda clase de pruebas, pero el fallo no podrÃ¡ basarse exclusivamente en la testimonial. SerÃ¡ especialmente considerado el pago, por parte del poseedor, de impuestos o tasas que graven el inmueble, aunque los recibos no figuren a nombre de quien invoca la posesiÃ³n.
+d) En caso de haber interÃ©s fiscal comprometido el juicio se entenderÃ¡ con el representante legal de la NaciÃ³n, de la Provincia o de la Municipalidad a quien afecte la demanda.
 Las disposiciones precedentes no regirÃ¡n cuando la adquisiciÃ³n del dominio por posesiÃ³n treintaÃ±al no se plantea en juicio como acciÃ³n, sino como defensa.
-SerÃ¡n asimismo subsidiarias del rÃ©gimen especial a que puede someterse por leyes locales, la adquisiciÃ³n por posesiÃ³n de inmuebles del dominio privado de la NaciÃ³n, provincias o municipios.
+SerÃ¡n asimismo subsidiarias del rÃ©gimen especial a que puede someterse por leyes locales, la adquisiciÃ³n por posesiÃ³n de inmuebles del dominio privado de la NaciÃ³n, Provincias o Municipios.
+(ArtÃ­culo sustituido por art. 1Â° del Decreto Ley NÂ° 5756/1958 B.O. 20/05/1958)
 ARTICULO 25.- El precedente artÃ­culo se tendrÃ¡ por incorporado al CÃ³digo Civil y se aplicarÃ¡ de inmediato a todos los juicios de adquisiciÃ³n de inmuebles por prescripciÃ³n, en los que aun no se haya dictado sentencia con autoridad de cosa juzgada.
 TITULO VII
 Disposiciones generales
