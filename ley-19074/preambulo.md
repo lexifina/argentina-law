@@ -1,0 +1,7 @@
+Ley 19.074
+SISTEMA COORDINADOR PARA OBRAS EN LA VIA PUBLICA DE LA CIUDAD DE BUENOS AIRES.
+BUENOS AIRES, 7 de junio de 1971
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
