@@ -1,0 +1,11 @@
+# Decreto-Ley 23.849/1944: JUZGADO DE SENTENCIA EN LO CRIMINAL DE LA CAPITAL - CREACION
+
+EL JUZGADO EN LO CORRECCIONAL DE LA CAPITAL, CREADO POR EL ARTICULO 1º DE LA LEY 12.327 FUNCIONARA EN LO SUCESIVO COMO JUZGADO EN LO CRIMINAL, CON LA DOTACION DE PERSONAL QUE LE ASIGNA LA LEY DE PRESUPUESTO EN VIGOR. CREASE LA OFICINA PARA LOS DEFENSORES DE POBRES, INCAPACES Y AUSENTES DE LA JURISDICCION CRIMINAL Y CORRECCIONAL
+
+Sancionada: 1944-08-25 · Boletín Oficial: 1944-09-12 (N° 14993) · InfoLEG id 196023
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1944-09-13 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/195000-199999/196023/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
