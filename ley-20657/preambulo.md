@@ -1,0 +1,8 @@
+PROMOCION COMERCIAL
+LEY Nº 20.657
+Régimen para la actividad comercial de supermercados.
+Sancionada: marzo 28 de 1974.
+Promulgada: abril 16 de 1974.
+POR CUANTO:
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO ETC., SANCIONAN CON FUERZA DE
+LEY:
