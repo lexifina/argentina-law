@@ -1,0 +1,10 @@
+CODIGO PENAL
+Modificación. Derogación de leyes de facto.
+Disposiciones penales y normas procesales.
+LEY Nº 23.077
+Sancionada: Agosto 9 de 1984.
+Promulgada: Agosto 22 de 1984.
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC.,
+SANCIONAN CON FUERZA DE LEY:
+TITULO I
+NORMA DEROGATORIA Y DISPOSICIONES PENALES
