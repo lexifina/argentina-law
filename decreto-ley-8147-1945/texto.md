@@ -1,0 +1,15 @@
+MINISTERIO DEL INTERIOR
+Decreto Ley 8.147/45
+Se aprueba el convenio celebrado el 3 de Agosto de 1943, por el que se fijan los lÃ­mites definitivos entre la Capital Federal y la Provincia de Buenos Aires.
+Buenos Aires, 24 de Abril de 1945
+Visto el proyecto de convenio formulado con fecha 3 de Agosto de 1943 por el entonces Director General de Estudios y Obras del Riachuelo, Ing. D. JosÃ© MarÃ­a Paez, en ejercicio de la representaciÃ³n del Gobierno de la NaciÃ³n que se le otorgÃ³ por Decreto de Octubre 16 de 1930, por una parte, y los seÃ±ores Dr. Gregorio P. Escudero e Ingeniero JosÃ© Luis BurgueÃ±o, secretario general letrado de la FiscalÃ­a de Estado y Director General de Geodesia, Catastro y Tierras de la Provincia de Buenos Aires, en ejercicio de las funciones que el Poder Ejecutivo provincial les encomendÃ³ por Decreto de Julio 30 de 1942, por la otra; y
+CONSIDERANDO:
+Que dicho acuerdo tiende a solucionar las cuestiones relativas al deslinde geogrÃ¡fico, polÃ­tico y jurisdiccional en tre la Capital Federal y el Gobierno de la Provincia de Buenos Aires, ocasionadas por el cambio del curso del Riachuelo, y ha sido uchas veces reclamado por las autoridades de una y ora jurisdicciÃ³n, por los vecindarios afectados e incluso por la CÃ¡mara de Diputados de la NaciÃ³n;
+Que no media inconveniente alguno para que el Poder Ejecutivo Nacional, ad referÃ©ndum del Hon. Congreso, preste su aprobaciÃ³n a dicho proyecto de convenio, que cuenta con la conformidad de la Municipalidad de la Capital y de las oficinas tÃ©cnicas y jurÃ­dicas del Ministerio de Obras PÃºblicas;
+Que el hecho de que un delegado del Poder Ejecutivo Nacional ejerza circunstancialmente el gobierno de la Provincia, no es Ã³bice para que Ã©ste examine con amplia libertad de criterio el proyecto de convenio formulado y le preste o niegue su aprobaciÃ³n segÃºn entienda convenir a los intereses de la Provincia, mÃ¡xime si se tiene en cuenta que en caso de decidirse por la aprobaciÃ³n, Ã©sta quedarÃ­a en definitiva supeditada a lo que oportunamente resolviera la Hon. Legislatura;
+Por ello, oÃ­do al seÃ±or Procurador General de la NaciÃ³n, atento las informaciones producidas y lo dictaminado por el seÃ±or Procurador del Tesoro,
+El Presidente de la NaciÃ³n Argentina, en Acuerdo General de Ministros
+DECRETA:
+ArtÃ­culo 1.Âº - ApruÃ©base, ad referÃ©ndum del Honorable Congreso de la NaciÃ³n, el convenio celebrado con fecha 3 de agosto de 1943 (fs. 11), por el cual se fijan lÃ­mites definitivos entre la Provincia de Buenos Aires y la Capital Federal, con la aclaraciÃ³n indicada a fs. 32 por la Intendencia Municipal de la Ciudad de Buenos Aires, debiendo oportunamente protocolizarse el plano NÂº 1488 a que se refiere la misma.
+Art. 2.Âº - ComunÃ­quese, publÃ­quese, dÃ©se al Registro Nacional y remÃ­tanse estas actuaciones a la intervenciÃ³n Federal en la Provincia de Buenos Aires, a los fines que estime pertinentes.
+FARRELL. - Alberto Teisaire. - CÃ©sar Ameghino. - Juan PerÃ³n. - Juan Pistarini. - Amaro Avalos.
