@@ -1,0 +1,8 @@
+OBRA DE PROTECCION A LA JOVEN
+LEY Nº 16.872
+Prorrógase por diez años, la vigencia del Decreto-Ley 6.065/58.
+Sancionada: Octubre 30 de 1965.
+Promulgada: Noviembre 22 de 1965.
+POR CUANTO:
+EL SENADO Y CÁMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE
+LEY:
