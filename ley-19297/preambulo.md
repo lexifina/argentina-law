@@ -1,0 +1,7 @@
+Ley 19.297
+PLAZO PARA LA OPCION DE LA LEY 19146 DE SUSCRIPCION E INTEGRACION DE BONOS EXTERNOS.
+BUENOS AIRES, 11 de octubre de 1971
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA
+DE LEY:
