@@ -1,0 +1,2 @@
+Artículo 5º bis. — Será reprimido con prisión de un mes a dos años e inhabilitación especial de tres a diez años para actuar ante los organismos de previsión, el abogado o procurador de la matrícula que percibiere honorarios superiores a los establecidos en el artículo 5º y los restantes representantes y gestores administrativos que percibieren de los interesados cualquier emolumento en dinero o en especie por su intervención en los trámites.
+(Artículo incorporado por art. 1º de la Ley Nº 21389, B.O. 20/08/1976)
