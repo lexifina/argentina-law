@@ -1,0 +1,7 @@
+TRATADO
+DECRETO-LEY Nº 7.771
+RATIFICANSE VARIOS TRATADOS SUSCRIPTOS EN LA CIUDAD DE MONTEVIDEO
+Buenos Aires, 27 de abril de 1956.
+CONSIDERANDO: Que los Tratados sobre Derecho Internacional Privado suscriptos en la ciudad de Montevideo en el año 1889, al dar solución razonable a los conflictos de leyes causados por disparidades existentes en los textos legales de los Estados respectivos, previnieron y eliminaron inconvenientes que afectaban las relaciones de derecho civil, comercial y procesal entre los habitantes; Que el noble objetivo de armonizar la legislación ha sido logrado satisfactoriamente, según lo demuestra la práctica judicial durante el medio siglo transcurrido desde que los referidos Tratados fueron ratificados; Que al conmemorarse el cincuentenario del Congreso de 1880 se concertaron otros nuevos Tratados sobre Derecho Internacional Privado que ajustándose a los principios fundamentales de los anteriores, mejoran considerablemente sus estipulaciones, puesto que, a la vez que se inspiran en la evolución operada en el Derecho, perfeccionan los textos a la luz de la experiencia y amplían el contenido con disposiciones exigidas por el moderno desarrollo de los medios de comunicación; Que es propósito del Gobierno Provisional de la Nación consolidar cuanto propenda a estrechar los vínculos internacionales y en particular los existentes con los países hermanos; Por ello,
+El Presidente Provisional de la Nación Argentina en Ejercicio del Poder Legislativo, Decreta con Fuerza de
+Ley:
