@@ -1,0 +1,11 @@
+# DNU 2236/2002: FONDOS FIDUCIARIOS - ANTICIPOS REINTEGRABLES
+
+FONDOS FIDUCIARIOS DE INFRAESTRUCTURA. ESTABLECESE QUE LAS OBRAS PUBLICAS FINANCIADAS POR MEDIO DE DICHOS FONDOS PODRAN GENERAR ANTICIPOS REINTEGRABLES EN CONCEPTO DE REMOVILIZACION DE OBRA, ANTICIPO FINANCIERO U OTROS RUBROS QUE PERMITAN LA CANCELACION POR AVANCE DE LAS MISMAS.
+
+Sancionada: 2002-11-05 · Boletín Oficial: 2002-11-06 (N° 30020) · InfoLEG id 79310
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2002-11-15 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/75000-79999/79310/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
