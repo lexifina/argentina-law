@@ -1,0 +1,11 @@
+# DNU 1218/2004: INTERES NACIONAL
+
+DISPONESE LA REALIZACION DEL CENSO NACIONAL ECONOMICO EN TODO EL PAIS DURANTE EL AÑO 2004, A CARGO DEL INSTITUTO NACIONAL DE ESTADISTICA Y CENSOS, DECLARANDOSELO DE INTERES NACIONAL. CONSTITUCION DEL COMITE DEL CENSO NACIONAL ECONOMICO. CREACION DE COMITES CENSALES EN LAS PROVINCIAS Y EN LA CIUDAD AUTONOMA DE BUENOS AIRES.
+
+Sancionada: 2004-09-14 · Boletín Oficial: 2004-09-16 (N° 30486) · InfoLEG id 98676
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2004-09-25 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/95000-99999/98676/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
