@@ -1,0 +1,7 @@
+Ley 22.045
+APROBACION DE UN CONVENIO DE COOPERACION CIENTIFICA Y TECNICA CON YUGOSLAVIA.
+BUENOS AIRES, 31 de julio de 1979
+En uso de las atribuciones conferidas por el articulo 5 del
+Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
