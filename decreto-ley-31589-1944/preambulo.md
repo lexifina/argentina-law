@@ -1,0 +1,5 @@
+Decreto Ley 31.589/44
+ATRIBUCIONES Y DEBERES DE LA DIRECCION NACIONAL DE SALUD PUBLICA
+BUENOS AIRES, 30 de noviembre de 1944
+El Presidente de la NaciÃ³n Argentina,
+DECRETA:
