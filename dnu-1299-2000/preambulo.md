@@ -1,4 +1,3 @@
-Ir al texto actualizado
 REGIMEN PARA LA PROMOCION DE LA PARTICIPACION PRIVADA EN EL DESARROLLO DE INFRAESTRUCTURA
 Decreto 1299/2000
 Objeto y alcance. Definiciones. Fondo Fiduciario de Desarrollo de Infraestructura. Previsiones presupuestarias. Contratos. Bienes Inmuebles. Pagos a cargo del Ente Contratante. Garantías a favor de las entidades que financian los proyectos. Jurisdicción Arbitral. Regímenes Alternativos. Adhesión de las provincias y la Ciudad Autónoma de Buenos Aires. Publicidad. Cláusulas Transitorias.
