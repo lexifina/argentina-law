@@ -1,4 +1,3 @@
-Ir al texto actualizado
 OBRAS SOCIALES
 Decreto 446/2000
 Establécese que los beneficiarios del Sistema Nacional del Seguro de Salud podrán, a partir del 1º de enero de 2001, ejercer el derecho de opción entre las siguientes entidades, cualquiera de las Obras Sociales indicadas en el artículo 1º de la Ley Nº 23.660, las que se hubieran adherido al sistema de la Ley Nº 23.661 y su modificatoria y las entidades que tengan por objeto específico la prestación de servicios de salud y se ajusten a la normativa que determinará la Superintendencia de Servicios de Salud.
