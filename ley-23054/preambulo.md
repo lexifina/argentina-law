@@ -1,0 +1,7 @@
+CONVENCION AMERICANA SOBRE DERECHOS HUMANOS
+LEY N° 23.054
+Aprobación de la citada Convención, llamada Pacto de San José de Costa Rica.
+Sancionada: Marzo 1° de 1984.
+Promulgada: Marzo 19 de 1984.
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE
+LEY:
