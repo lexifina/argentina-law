@@ -1,0 +1,11 @@
+# DNU 1248/2000: FONDO ANTICLICO FISCAL - DEJASE SIN EFECTO -
+
+DEJASE SIN EFECTO LA INTEGRACION DEL FONDO ANTICICLICO FISCAL, CREADO POR EL ARTICULO 9RO. DE LA LEY NRO. 25.152, CORRESPONDIENTE AL EJERCICIO 2000. MODIFICANSE EL PRESUPUESTO DE LA ADMINISTRACION NACIONAL DEL MENCIONADO EJERCICIO Y LAS CUOTAS DE COMPROMISO Y DEVENGADO PARA EL CUARTO TRIMESTRE DE 2000.
+
+Sancionada: 2000-12-28 · Boletín Oficial: 2001-01-04 (N° 29559) · InfoLEG id 65631
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2001-01-13 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/65631/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
