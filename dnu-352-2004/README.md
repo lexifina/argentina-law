@@ -1,0 +1,11 @@
+# DNU 352/2004: LEY 25798 - ULTIMO PARRAFO ART. 6 - PRORROGA
+
+PRORROGASE EL PLAZO ESTABLECIDO EN EL ULTIMO PARRAFO DEL ARTICULO 6RO. DE LA LEY NRO. 25.798, MEDIANTE LA CUAL SE INSTITUYO EL MENCIONADO SISTEMA, CON EL OBJETO DE IMPLEMENTAR MECANISMOS PREVISTOS EN LA NORMA PARA RESOLVER LA SITUACION PLANTEADA EN TORNO DE LAS EJECUCIONES HIPOTECARIAS SOBRE VIVIENDA UNICA Y FAMILIAR.
+
+Sancionada: 2004-03-23 · Boletín Oficial: 2004-03-24 (N° 30367) · InfoLEG id 93723
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2004-03-23 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/93723/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
