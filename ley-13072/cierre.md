@@ -1,0 +1,1 @@
+Dada en la Sala de Sesiones del Congreso Argentino, en Buenos Aires; a treinta de septiembre de mil novecientos cuarenta y siete. — J. H. Quijano. — Alberto H. Reales. — Ricardo C. Guardo. — Leónidas Zavalla Carbó.
