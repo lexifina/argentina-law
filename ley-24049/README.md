@@ -1,0 +1,11 @@
+# Ley 24.049: TRANSFERENCIAS DE ESCUELAS
+
+FACULTASE AL P.E.N. A TRANSFERIR A LAS PROVINCIAS Y A LA MUNICIPALIDAD DE LA CIUDAD DE BUENOS AIRES, LOS SERVICIOS EDUCATIVOS ADMINISTRADOS EN FORMA DIRECTA POR EL MINISTERIO DE CULTURA Y EDUCACION Y POR EL CONSEJO NACIONAL DE EDUCACION TECNICA Y LAS FACULTADES Y FUNCIONES SOBREESTABLECIMIENTOS PRIVADOS RECONOCIDOS-EXCEPCIONES.
+
+Sancionada: 1991-12-06 · Boletín Oficial: 1992-01-07 (N° 27299) · InfoLEG id 448
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1992-01-16 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/448/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
