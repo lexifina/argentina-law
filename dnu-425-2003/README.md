@@ -1,0 +1,11 @@
+# DNU 425/2003: LICITACION PUBLICA. REF: DTO. 2039/90
+
+ESTABLECESE QUE SERAN LICITADOS LOS CORREDORES VIALES ENUMERADOS EN EL ANEXO I DEL DECRETO N° 2039/90 Y SUS MODIFICATORIOS, A FIN DE OTORGAR LA CONCESION POR PEAJE BAJO EL REGIMEN DE LAS LEYES NROS. 17.520 Y 23.696. DELEGASE EN EL MINISTERIO DE PLANIFICACIÓN FEDERAL, INVERSION PUBLICA Y SERVICIOS LA FACULTAD DE LLAMAR A LICITACION PUBLICA NACIONAL.
+
+Sancionada: 2003-07-25 · Boletín Oficial: 2003-07-30 (N° 30202) · InfoLEG id 87118
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2003-08-08 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/85000-89999/87118/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
