@@ -1,0 +1,5 @@
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS CINCO DIAS DEL MES DE NOVIEMBRE DE DOS MIL TRES.
+— REGISTRADO BAJO EL Nº 25.812 —
+EDUARDO O. CAMAÑO. — JOSE L. GIOJA. — Eduardo D. Rollano. — Juan Estrada.
+––––––––––––––––––
+NOTA: Los textos en negrita fueron observados.
