@@ -1,0 +1,6 @@
+JUBILACIONES Y PENSIONES
+Dispónese la liquidación de un haber anual complementario.
+LEY Nº 23.069
+Sancionada: Junio 21 de 1984.
+Promulgada: Julio 10 de 1984.
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC. SANCIONAN CON FUERZA DE LEY:
