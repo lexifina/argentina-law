@@ -1,0 +1,7 @@
+IMPUESTO AL VALOR AGREGADO
+Ley N° 23.621
+Modifícase la planilla anexa al artículo 6° de la Ley N° 23.349.
+Sancionada: Setiembre 28 de 1988
+Promulgada: Octubre 21 de 1988
+EL SENADO Y CÁMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA REUNIDOS EN CONGRESO, ETC. SANCIONAN CON FUERZA DE
+LEY:
