@@ -1,0 +1,6 @@
+LEY N° 12.870
+Elevan a Embajada la respresentación en Santo Domingo.
+Buenos Aires, 23 de Octubre de 1946.
+POR CUANTO:
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC. SANCIONAN CON FUERZA DE
+LEY:
