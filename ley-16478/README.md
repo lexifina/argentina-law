@@ -1,0 +1,11 @@
+# Ley 16.478: DECRETOS LEYES - VIGENCIA CON FUERZA DE LEY-
+
+CONTINUAN EN VIGENCIA LOS DECRETOS DICTADOS CON FUERZA DE LEY POR EL GOBIERNO DE FACTO, ENTRE EL 29/3/1962 Y 12/10/1963, QUE NO HUBIERAN SIDO EXPRESAMENTE DEROGADOS O DECLARADOS SIN EFECTO O SUSPENDIDOS EN SU VIGENCIA. LOS SUSPENDIDOS CONTINUARAN EN ESA CONDICION MIENTRAS NO MEDIE PRONUNCIAMIENTO POSTERIOR ACERCA DE LOS MISMOS.
+
+Sancionada: 1964-09-17 · Boletín Oficial: 1964-09-30 (N° 20531) · InfoLEG id 62867
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1964-10-01 | <https://www.argentina.gob.ar/normativa/nacional/62867/texto> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
