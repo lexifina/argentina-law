@@ -1,0 +1,11 @@
+# Ley 22.061: SERVICIO PUBLICO DE ELECTRICIDAD- APLIQUENSE NORMAS DE LA LEY N° 20.705 PARA SU GESTION
+
+PARA LA GESTION DEL SERVICIO PUBLICO TRANSITORIAMENTE PRESTADO POR LA 'ADMINISTRACION SERVICIOS ELECTRICOS EX - CIAE', Y PARA LA ADMINISTRACION DEL PATRIMONIO AFECTADO AL MISMO SE APLICARAN LAS NOMAS QUE RIGEN PARA LAS SOCIEDADES CREADAS EN VIRTUD DE LA LEY N° 20.705.
+
+Sancionada: 1979-08-28 · Boletín Oficial: 1979-09-03 (N° 24240) · InfoLEG id 226517
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1979-09-12 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/225000-229999/226517/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
