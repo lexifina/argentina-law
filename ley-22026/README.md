@@ -1,0 +1,11 @@
+# Ley 22.026: CONVENIO BASICO DE COOPERACION ECONOMICA Y TECNOLOGICA CON VENEZUELA - APROBACION
+
+APRUEBASE EL 'CONVENIO BASICO ENTRE EL GOBIERNO DE LA REPUBLICA ARGENTINA Y EL GOBIERNO DE LA REPUBLICA DE VENEZUELA SOBRE COOPERACION ECONOMICA, INDUSTRIAL, TECNOLOGICA Y COMERCIAL', SUSCRIPTO EN LA CIUDAD DE CARACAS EL DÍA 13 DE MAYO DE 1977, CUYO TEXTO FORMA PARTE DE LA PRESENTE LEY.
+
+Sancionada: 1979-07-03 · Boletín Oficial: 1979-07-11 (N° 24203) · InfoLEG id 216113
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1979-07-20 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/216113/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
