@@ -7,5 +7,6 @@ Sancionada: 1935-09-25 · Boletín Oficial: 1935-10-07 (N° 12386) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1935-10-08 | <https://www.argentina.gob.ar/normativa/nacional/233691/texto> |
+| texto actualizado (InfoLEG) | 1944-12-30 | <https://www.argentina.gob.ar/normativa/nacional/233691/actualizacion> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
