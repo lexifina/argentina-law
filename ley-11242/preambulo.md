@@ -1,0 +1,5 @@
+Ley 11.242
+IMPUESTO ESPECIAL SOBRE LOS BOLETOS DE ENTRADA A HIPODROMOS DE CAPITAL FEDERAL Y GRAN BUENOS AIRES.
+BUENOS AIRES, 19 de octubre de 1923
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
