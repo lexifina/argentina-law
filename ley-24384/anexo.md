@@ -1,0 +1,2 @@
+ANEXO I
+SALA V DE LA CAMARA NACIONAL DE APELACIONES EN LO CONTENCIOSO ADMINSTRATIVO FEDERAL DE LA CAPITAL FEDERAL MAGISTRADOS Juez de Cámara 3 Subtotal 3 FUNCIONARIOS Secretario de Cámara 2 Prosecretario de Cámara 1 Prosecretario Administrativo 2 Subtotal 5 EMPLEADOS Oficial 1 Oficial (Relator) 6 Escribiente 2 Escribiente auxiliar 4 Auxiliar 1 Auxiliar Administrativo 1 Subtotal 15 PERSONAL OBRERO Y DE MAESTRANZA Auxiliar de Servicio 3 Subtotal 3 TOTAL 26
