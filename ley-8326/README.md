@@ -1,0 +1,11 @@
+# Ley 8.326: CONVENCION SOBRE ASISTENCIA HOSPITALARIA RECIPROCA CON LOS PAISES BAJOS - APROBACION
+
+APRUEBASE LA CONVENCION Y PROTOCOLO SOBRE ASISTENCIA HOSPITALARIA RECIPROCA ENTRE LA REPUBLICA ARGENTINA Y LOS PAISES BAJOS, FIRMADA EN LA HAYA EL 29 DE SEPTIEMBRE DE MIL NOVECIENTOS DIEZ, POR LOS PLENIPOTENCIARIOS DE UNA Y OTRA PARTE, DEBIDAMENTE AUTORIZADOS AL EFECTO.
+
+Sancionada: 1911-10-02 · Boletín Oficial: 1911-10-13 (N° 5342) · InfoLEG id 202700
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1911-10-14 | <https://www.argentina.gob.ar/normativa/nacional/202700/texto> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
