@@ -7,5 +7,6 @@ Sancionada: 1956-02-09 · Boletín Oficial: 1956-02-20 (N° 18093) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1956-02-21 | <https://www.argentina.gob.ar/normativa/nacional/161122/texto> |
+| texto actualizado (InfoLEG) | 1976-06-23 | <https://www.argentina.gob.ar/normativa/nacional/161122/actualizacion> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
