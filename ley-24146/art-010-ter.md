@@ -1,0 +1,3 @@
+ARTICULO 10 Ter. — La Autoridad de Aplicación podrá autorizar a las Provincias, Municipios y Comunas a celebrar con entidades de bien público sin fines de lucro toda clase de contratos que, aun implicando la transmisión temporaria del inmueble a favor de éstos, resulten necesarios para el cumplimiento del cargo al que se afecta el inmueble transferido.
+La Autoridad de Aplicación podrá también autorizar a las Provincias, Municipios y Comunas a contratar con terceros la prestación de servicios comerciales complementarios del destino al que se afecta el inmueble, fijando a ese efecto un factor de ocupación que asegure el pleno e íntegro cumplimiento de dicho destino.
+(Artículo incorporado por art. 6º de la Ley N° 24.383 B.O. 16/11/1994)
