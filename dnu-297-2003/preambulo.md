@@ -1,4 +1,3 @@
-Ir al texto actualizado.
 PROGRAMA DE FINANCIAMIENTO ORDENADO DE LAS FINANZAS PROVINCIALES
 Decreto 297/2003
 Establécese para el citado Programa, creado por el Decreto Nº 2263/2002, una determinada asignación para el Ejercicio 2003, la que provendrá del financiamiento externo y/o de la asignación de recursos del Estado Nacional.
