@@ -1,0 +1,11 @@
+# Ley 22.715: INHABILITACIONES - ESTABLECENSE
+
+ESTABLECENSE, CON CARACTER EXCEPCIONAL, INHABILITACIONES A LOS FUNCIONARIOS PUBLICOS PARA SER CANDIDATOS A CARGOS ELECTIVOS Y PARA EJERCER CARGOS POLÍTICOS PARTIDARIOS CON MOTIVO DE LAS ELECCIONES GENERALES A REALIZARSE EN EL AÑO 1983. FIJASE LA FECHA LIMITE EN LA QUE DEBERAN DEJAR LAS FUNCIONES QUE ACTUALMENTE DESEMPEÑAN.
+
+Sancionada: 1983-01-20 · Boletín Oficial: 1983-01-24 (N° 25096) · InfoLEG id 260060
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1983-02-02 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/260000-264999/260060/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
