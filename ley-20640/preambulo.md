@@ -1,0 +1,10 @@
+PREVISION SOCIAL
+Prorrógase hasta el 31/12/74 la vigencia del decreto ley 19.563/72.
+LEY N° 20.640
+Sancionada: Enero 11 de 1974.
+Promulgada: Enero 30 de 1974.
+POR CUANTO:
+EL SENADO Y CÁMARA DE DIPUTADOS
+DE LA NACIÓN ARGENTINA
+REUNIDOS EN CONGRESO, ETC.,
+SANCIONAN CON FUERZA DE LEY:
