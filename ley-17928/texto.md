@@ -1,0 +1,44 @@
+JUSTICIA NACIONAL
+LEY NÂ° 17.928
+Se introducen diversas reformas en la justicia nacional de la Capital Federal, reajustando y redistribuyendo el personal y tareas de ciertos tribunales a organismos auxiliares.
+En uso de las atribuciones conferidas por el artÃ­culo 5Â° del Estatuto de la RevoluciÃ³n Argentina,
+El Presidente de la NaciÃ³n Argentina, Sancionan y Promulga con fuerza de
+LEY:
+ArtÃ­culo 1Â°- SuprÃ­mense, a partir de la fecha que se determinarÃ¡ de acuerdo con lo prescripto en el artÃ­culo 27, pÃ¡rrafo 2 de esta ley, las DefensorÃ­as de Pobres, Incapaces y Ausentes ante la Corte Suprema y tribunales en lo civil y comercial federal, criminal y correccional y contencioso administrativo nÃºmeros 1 y 3.
+ArtÃ­culo 2Â°- CrÃ©anse dos nuevas salas en la CÃ¡mara Nacional de Apelaciones en lo Federal y Contencioso administrativo. Una tendrÃ¡ competencia en lo civil y comercial y otra en lo contencioso administrativo.
+ArtÃ­culo 3Â°- La Corte Suprema dispondrÃ¡, en la medida que sea necesaria, la transferencia de bienes y elementos de las DefensorÃ­as que se suprimen, a las salas a que se refiere el artÃ­culo anterior.
+ArtÃ­culo 4Â°- CrÃ©anse seis cargos de juez, dos de secretario y dos de prosecretario de la CÃ¡mara Nacional de Apelaciones en lo Federal y Contencioso administrativo.
+ArtÃ­culo 5Â°- La dotaciÃ³n de personal auxiliar de las salas creadas por el artÃ­culo 2Â° se cubrirÃ¡ mediante el procedimiento previsto en el artÃ­culo 23 de esta ley y la incorporaciÃ³n del correspondiente a las defensorÃ­as suprimidas, con excepciÃ³n de uno de los secretarios de Ã©stas, que pasarÃ¡ a desempeÃ±arse en la defensorÃ­a subsistente.
+ArtÃ­culo 6Â°- CrÃ©anse tres juzgados nacionales en lo civil y comercial federal que funcionarÃ¡n con los nÃºmeros 5, 6 y 7 y dos juzgados nacionales en lo contencioso -administrativo, que funcionarÃ¡n con los nÃºmeros 4 y 5.
+ArtÃ­culo 7Â°- CrÃ©ase una nueva secretarÃ­a en el fuero civil y comercial federal, con la dotaciÃ³n establecida en el artÃ­culo 14 .
+ArtÃ­culo 8Â°- Los juzgados en lo civil y comercial federal que se crean por el artÃ­culo 6Â° y los existentes en la actualidad, contarÃ¡n con tres secretarÃ­as cada uno.
+La CÃ¡mara Nacional de Apelaciones en lo Federal y Contencioso administrativo efectuarÃ¡ la distribuciÃ³n de las secretarÃ­as existentes, y de la creada por el artÃ­culo anterior, de acuerdo con el nuevo nÃºmero de juzgados.
+ArtÃ­culo 9Â°- Los juzgados nacionales en lo contencioso administrativo que se crean por el artÃ­culo 6Â°, y los existentes en la actualidad, contarÃ¡n con tres secretarÃ­as cada uno.
+ArtÃ­culo 10- CrÃ©anse nueve secretarÃ­as en el fuero contencioso administrativo, con la dotaciÃ³n establecida en el artÃ­culo 14.
+ArtÃ­culo 11- En cada uno de los juzgados nacionales en lo civil y comercial federal y en lo contencioso administrativo se destinarÃ¡n una o mÃ¡s secretarÃ­as a la radicaciÃ³n de los juicios a que se refiere el artÃ­culo 604 del CÃ³digo Procesal Civil y Comercial de la NaciÃ³n, cualquiera fuere el monto de los crÃ©ditos que se ejecuten, salvo que los titulares de Ã©stos revistieren en el caso, el carÃ¡cter de organismos locales para la Capital Federal.
+ArtÃ­culo 12.- El juez titular de cada juzgado determinarÃ¡, entre las secretarÃ­as actualmente existentes, y las que se crean por los artÃ­culos 7 y 10 de esta ley, cuÃ¡l o cuÃ¡les intervendrÃ¡n en los asuntos a que se refiere el artÃ­culo anterior.
+ArtÃ­culo 13.- CrÃ©anse, en cada una de las secretarÃ­as de los juzgados nacionales en lo civil y comercial federal y en lo contencioso administrativo, un cargo de auxiliar mayor de 7a.
+ArtÃ­culo 14.- Sin perjuicio de lo dispuesto en el artÃ­culo anterior, las secretarÃ­as creadas por los artÃ­culos 7Â° y 10 contarÃ¡n con la misma dotaciÃ³n de personal que las existentes en la actualidad.
+ArtÃ­culo 15.- CrÃ©anse cinco cargos de oficiales (secretarios privados) y diez cargos de auxiliares mayores de 7a (ordenanzas), para los juzgados a que se refiere el artÃ­culo 6Â°.
+ArtÃ­culo 16.- La Corte Suprema, si asÃ­ fuese necesario, aumentarÃ¡ los cargos de oficiales de justicia y notificadores de la Oficina de Mandamientos y Notificaciones en la medida que la experiencia seÃ±ale como conveniente para el expedito trÃ¡mite de las diligencias a realizarse en los juicios a que se refiere el artÃ­culo 11.
+En el caso de operarse ese aumento de personal la mayor erogaciÃ³n se imputarÃ¡ a rentas generales hasta tanto se incorpore el crÃ©dito respectivo en el presupuesto general de la NaciÃ³n.
+ArtÃ­culo 17- DerÃ³gase el Ãºltimo pÃ¡rrafo del artÃ­culo 51 de la Ley de Sellos, texto ordenado en 1968.
+ArtÃ­culo 18.- CrÃ©anse diez juzgados nacionales de primera instancia en lo criminal de instrucciÃ³n con jurisdicciÃ³n en la Capital Federal, que funcionarÃ¡n con los nÃºmeros 22 a 31 en orden sucesivo.
+ArtÃ­culo 19.- Los dieciocho juzgados de instrucciÃ³n que funcionan en la Capital Federal exclusivamente para procesados mayores, y nueve de los juzgados que se crean por el artÃ­culo anterior, que tendrÃ¡n la misma competencia, contarÃ¡n con dos secretarÃ­as cada uno.
+Uno de los nuevos juzgados tendrÃ¡ a su cargo, juntamente con los tres actuales, la aplicaciÃ³n de las leyes de menores 10.903 y 14 394, y cada uno de ellos funcionarÃ¡ con tres secretarÃ­as.
+ArtÃ­culo 20.- FormarÃ¡n parte de los nuevos juzgados una de las tres secretarÃ­as con su respectivo personal de cada uno de los dieciocho juzgados de instrucciÃ³n para procesados mayores y una de las cuatro secretarÃ­as con su personal de cada uno de los tres juzgados de instrucciÃ³n para menores.
+ArtÃ­culo 21.- La CÃ¡mara Nacional de Apelaciones en lo Criminal y Correccional efectuarÃ¡ la distribuciÃ³n de las secretarÃ­as existentes de acuerdo con el nuevo nÃºmero de juzgados y, de conformidad con lo dispuesto por el artÃ­culo 20 de la ley 10.903, determinarÃ¡ cuÃ¡l de los juzgados que se crean por la presente ley actuarÃ¡ como tribunal de menores.
+ArtÃ­culo 22.- CrÃ©anse diez cargos de jueces nacionales de primera instancia en lo criminal de instrucciÃ³n; diez de oficiales (secretarios privados) y veinte de auxiliares mayores de sÃ©ptima.
+ArtÃ­culo 23.- AutorÃ­zase a la Corte Suprema de Justicia para cubrir los cargos de secretarios y de personal auxiliar de los tribunales nacionales mediante la redistribuciÃ³n o traslado de los agentes que se desempeÃ±an en cualquiera de los fueros y circunscripciones de la justicia nacional.
+Esta atribuciÃ³n tendrÃ¡ carÃ¡cter permanente.
+ArtÃ­culo 24.- SuspÃ©ndese hasta el 31 de diciembre de 1968 , con relaciÃ³n a los jueces de las cÃ¡maras nacionales de apelaciones, la vigencia del artÃ­culo 167 del CÃ³digo Procesal Civil y Comercial de la NaciÃ³n.
+ArtÃ­culo 25.- En los casos de excusaciÃ³n, ausencia o impedimento del defensor de pobres y ausentes ante la Corte Suprema y tribunales federales inferiores, serÃ¡ reemplazado por el defensor de pobres y ausentes o el asesor de menores o incapaces ante los juzgados de la Capital Federal que en cada caso determine la Corte Suprema. El mismo procedimiento se observarÃ¡ cuando el funcionario mencionado en primer tÃ©rmino solicite su reemplazo, en una o mÃ¡s causas determinadas, en razÃ³n de recargo de tareas debidamente acreditado.
+ArtÃ­culo 26.- Hasta tanto se provea a la designaciÃ³n de los jueces que integrarÃ¡n las salas que se crean por el artÃ­culo 2Â° de esta ley, los titulares de las defensorÃ­as suprimidas conservarÃ¡n su condiciÃ³n de tales, asÃ­ como los derechos inherentes a tal condiciÃ³n.
+ArtÃ­culo 27.- La provisiÃ³n de los cargos a que se refieren los artÃ­culos 4, 6 y 22 de la presente ley se efectuarÃ¡ una vez que se encuentren habilitados los locales correspondientes a los nuevos tribunales. La fecha respectiva serÃ¡ determinada mediante acordada de la Corte Suprema que se publicarÃ¡ en el BoletÃ­n Oficial.
+ArtÃ­culo 28.- SustitÃºyese el artÃ­culo 2Â° de la Ley 935 por el siguiente:
+'Todos los aÃ±os, antes del 20 de diciembre, las CÃ¡maras Federales de Apelaciones con asiento en las provincias formarÃ¡n una lista de abogados -no menor de tres ni mayor de diez- inscriptos en las matrÃ­culas respectivas, quienes durante el aÃ±o siguiente, y por turno, suplirÃ¡n a los jueces federales de los respectivos asientos en los casos indicados en el artÃ­culo 1Â°'.
+ArtÃ­culo 29- La presente ley queda incorporada, en lo pertinente, al Decreto Ley 1.285/58.
+ArtÃ­culo 30- Los gastos que demande el cumplimiento de la presente ley se imputarÃ¡n a rentas generales hasta tanto sean incluidos en el presupuesto general de la NaciÃ³n.
+AutorÃ­zase a la Corte Suprema para efectuar en su presupuesto los reajustes necesarios para el cumplimiento de esta ley.
+ArtÃ­culo 31- ComunÃ­quese, publÃ­quese, dÃ©se a la DirecciÃ³n Nacional del Registro Oficial y archÃ­vese.
+OnganÃ­a - Guillermo A. Borda.
