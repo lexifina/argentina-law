@@ -1,4 +1,3 @@
-Ir al texto actualizado.
 PROGRAMA DE UNIFICACION MONETARIA
 Decreto 743/2003
 Créase el citado Programa con el objeto de retirar los títulos provinciales que reúnan las características enunciadas en el Artículo 12 de la Ley Nº 25.561 y reemplazarlos por moneda nacional de curso legal, en los Estados Provinciales de Buenos Aires, Catamarca, Córdoba, Corrientes, Chaco, Entre Ríos, Formosa, La Rioja, Mendoza y Tucumán.
