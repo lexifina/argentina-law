@@ -1,0 +1,9 @@
+Ley 22.555
+TRANSFERENCIA DEL INSTITUTO NACIONAL DE CINEMATOGRAFIA A LA SECRETARIA DE CULTURA.
+BUENOS AIRES, 26 de marzo de 1982
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto para el Proceso de Reorganización Nacional
+EL PRESIDENTE
+DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA
+CON FUERZA DE LEY:
