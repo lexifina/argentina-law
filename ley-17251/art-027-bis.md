@@ -1,0 +1,2 @@
+ARTICULO 27 bis
+Cualquier conflicto entre dos o mÃ¡s paÃ­ses de la UniÃ³n, relativo a la interpretaciÃ³n o aplicaciÃ³n de la presente ConvenciÃ³n, que no fuera solucionado por vÃ­a de negociaciÃ³n, serÃ¡ llevado ante la Corte Internacional de Justicia para que Ã©sta lo decida, a menos que los paÃ­ses en cuestiÃ³n no convengan otra forma de soluciÃ³n. La Oficina Internacional deberÃ¡ ser informada del conflicto que se ha llevado a la Corte por el paÃ­s requirente: la oficina lo comunicarÃ¡ a los demÃ¡s paÃ­ses de la UniÃ³n.
