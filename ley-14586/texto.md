@@ -74,11 +74,10 @@ ARTICULO 37. - El reconocimiento de hijos efectuado antes del matrimonio, en el 
 ARTICULO 38. - Si el nacimiento no estuviera asentado, el funcionario correspondiente comunicarÃ¡ el reconocimiento, dentro de los cinco dÃ­as hÃ¡biles, a la DirecciÃ³n del Registro Civil.
 ARTICULO 39. - Los jueces ante quienes se hiciere el reconocimiento de hijos extramatrimoniales y los escribanos que extendiesen escrituras de esta clase remitirÃ¡n, dentro del tÃ©rmino fijado por el artÃ­culo anterior y a sus efectos, copia de tales documentos a la DirecciÃ³n del Registro Civil, entendiÃ©ndose lo propio respecto de sentencias ejecutoriadas sobre filiaciÃ³n.
 DEL APELLIDO DEL NACIDO
-ARTICULO 40. - En los asientos de nacimientos de hijos matrimoniales se consignarÃ¡. como apellido del nacido el primero del padre. Si Ã©ste fuere compuesto o si quisiese agregar el de la madre, el declarante lo deberÃ¡ manifestar expresamente ante el funcionario correspondiente, quien dejarÃ¡ la debida constancia en el asiento. De este derecho podrÃ¡ usar el interesado desde los 18 aÃ±os.
-ARTICULO 41. - Los hijos extramatrimoniales llevarÃ¡n el apellido del progenitor que lo reconociera.
-Cuando lo fuere por ambos, separada o simultÃ¡neamente, se impondrÃ¡ al nacido el primer apellido del padre, pudiendo procederse en la forma indicada en el artÃ­culo anaterior, a los fines seÃ±alados en el mismo.
-ARTICULO 42. - En los casos de hijos extramatrimoniales, que no fueren reconocidos por ninguno de sus padres o tratÃ¡ndose de expÃ³sitos, el funcionario correspondiente impondrÃ¡ al nacido un nombre, y un apellido comÃºn. Cuando medie un reconocimiento posterior al apellido podrÃ¡ modificarlo, a requerimiento del interesado o de su representante legal, por resoluciÃ³n de la DirecciÃ³n del Registro Civil. En caso de que esta fuese denegatoria podrÃ¡ recurrir ante los tribunales.
-ARTICULO 43. - El jefe del Registro Civil no podrÃ¡ asentar en las actas de nacimiento nombres que a su juicio sean extravagantes, ridÃ­culos o impropios de personas, debiendo oponerse, asÃ­mismo a que se convierta en nombres los apellidos o que se dÃ© nombres de varÃ³n, a una mujer o viceversa. La resoluciÃ³pn denegatoria podrÃ¡ ser recurrida ante los tribunales.
+ARTICULO 40. - (ArtÃ­culo derogado por art. 24 de la Ley NÂ° 18.248 B.O. 24/06/1969)
+ARTICULO 41. - (ArtÃ­culo derogado por art. 24 de la Ley NÂ° 18.248 B.O. 24/06/1969)
+ARTICULO 42. - (ArtÃ­culo derogado por art. 24 de la Ley NÂ° 18.248 B.O. 24/06/1969)
+ARTICULO 43. - (ArtÃ­culo derogado por art. 24 de la Ley NÂ° 18.248 B.O. 24/06/1969)
 CAPITULO III
 MATRIMONIOS
 De los asientos en los libros de matrimonios
