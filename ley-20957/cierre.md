@@ -1,0 +1,1 @@
+Dada en la Sala de Sesiones del Congreso Argentino, en Buenos Aires, a los veintidós días del mes de mayo del año mil novecientos setenta y cinco. CARLOS H. EVANS – RAUL A. LASTIRI – Aldo H.N. Cantoni – Ludovico Lavia.
