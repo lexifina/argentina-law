@@ -1,0 +1,7 @@
+Ley 19.323
+SE RESTABLECEN DERECHOS DE EXPORTACION A LOS ALIMENTOS PARA ANIMALES.
+BUENOS AIRES, 27 de octubre de 1971
+En uso de las atribuciones conferidas por el articulo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
