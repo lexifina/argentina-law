@@ -1,0 +1,1 @@
+- Registrada bajo el N° 14.125 -
