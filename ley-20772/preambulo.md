@@ -1,0 +1,8 @@
+ARRENDAMIENTOS RURALES
+LEY N° 20.772
+Prórroga de plazos por desalojo y de boletos de compraventa.
+Sancionada: Setiembre 26 de 1974.
+Promulgada: Octubre 29 de 1974.
+POR CUANTO:
+EL SENADO Y LA CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO
+SANCIONAN CON FUERZA DE LEY:
