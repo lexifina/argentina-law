@@ -1,0 +1,11 @@
+# Ley 19.126: TRANSFERENCIA DE FONDOS DEL ESTADO-PROVINCIAS-TIERRA DEL FUEGO-ISLAS DEL ATLANTICO SUD
+
+OBJETO CUMPLIDO PRESUPUESTO. PODER EJECUTIVO NACIONAL AYUDARA A LASPROVINCIAS Y TERRITORIO NACIONAL FINANCIANDO SIN CARGO DE REINTEGRO LOS DEFICITS PRESUPUESTARIOS E INVERSIONES NO COMPRENDIDAS EN EL PROCEDIMIENTO DE LA LEY 17678
+
+Sancionada: 1971-07-16 · Boletín Oficial: 1971-07-26 (N° 22223) · InfoLEG id 301873
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1971-08-04 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/300000-304999/301873/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
