@@ -7,5 +7,6 @@ Sancionada: 1965-10-30 · Boletín Oficial: 1966-01-28 (N° 20871) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1966-02-06 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/46365/norma.htm> |
+| texto actualizado (InfoLEG) | 1972-07-05 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/46365/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
