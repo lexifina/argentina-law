@@ -1,0 +1,11 @@
+# Ley 25.509: DERECHO REAL DE SUPERFICIE FORESTAL
+
+CREASE EL DERECHO REAL DE SUPERFICIE FORESTAL, CONSTITUIDO A FAVOR DE TERCEROS, POR LOS TITULARES DE DOMINIO O CONDOMINIO SOBRE UN INMUEBLE SUSCEPTIBLE DE FORESTACION O SILVICULTURA. MODIFICACION DEL CODIGO CIVIL.- (NOTA: ESTA NORMA NO SE RELACIONA CON UNO DE SUS ANTECEDENTES - CODIGO CIVIL- POR DEFECTOS DEL SISTEMA INFORMATICO).-
+
+Sancionada: 2001-11-14 · Boletín Oficial: 2001-12-17 (N° 29797) · InfoLEG id 70786
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2001-12-26 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/70000-74999/70786/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
