@@ -1,0 +1,22 @@
+POLICIA FEDERAL
+Ley NÂ° 16.979
+Pasa a ser composiciÃ³n exclusiva de ka PolicÃ­a Federal, la funciÃ³n de ordenar y dirigir el trÃ¡nsitoÂ urbano en la Ciudad de Buenos Aires, sctuando esta instituciÃ³n como autoridad de aplicaciÃ³n, fiscalizaciÃ³n y comprobaciÃ³n de infraciÃ³nes a las ordenanzas municipales y normas vigentes a a esta materia.
+Buneos Aires, 14 de octubre de 1966.
+En ejercicio de las facultades legislativas que confiere el artÃ­culo 5Â° del Estatuto de la RevoluciÃ³n Argentina.
+El Presidente de la NaciÃ³n Argentina Sanciona y Promulga con fuerza de
+ley:
+ArtÃ­culo 1Â° - La funciÃ³n de ordenar y dirigir el trÃ¡nsito urbano en la Ciudad de Buenos Aires serÃ¡ de competencia exclusiva de la PolicÃ­a Federal, la que actuarÃ¡ ademÃ¡s como autoridad de aplicaciÃ³n, fiscalizaciÃ³n y comprobaciÃ³n de infracciones a las ordenanzas municipales y normas vigentes que se refieran a esta materia, todo ello sin perjuicio de las facultades que le confiere el artÃ­culo 2 de la ley 13893.
+ArtÃ­culo 2Â° - La Municipalidad de la Ciudad de Buenos Aires conservarÃ¡ toda otra facultad inherente al poder de policÃ­a municipal que no sean las fijadas en el artÃ­culo 1.
+ArtÃ­culo 3Â° - Compete tambiÃ©n a la PolicÃ­a Federal:
+a) Estudiar y proponer normas y disposiciones que se relacionen con el trÃ¡nsito urbano en todos sus aspectos;
+b) Colaborar en los estudios previos a la colocaciÃ³n de dispositivos de regulaciÃ³n, seÃ±alamiento y demÃ¡s instalaciones vinculadas con el trÃ¡nsito pÃºblico;
+c) Adoptar regulaciones transitorias y suspender circunstancialmente el uso de los dispositivos e instalaciones, cuando razones de orden y seguridad pÃºblica debidamente justificadas asÃ­ lo impongan;
+d) Colaborar con la Municipalidad de la Ciudad de Buenos Aires para la obtenciÃ³n de datos estadÃ­sticos y realizaciÃ³n de operativos de ensayo en la vÃ­a pÃºblica; y
+e) Establecer servicios especiales de ordenamiento de trÃ¡nsito cuando obras a realizarse en la vÃ­a pÃºblica asÃ­ lo requieran.
+ArtÃ­culo 4Â° - El personal que se desempeÃ±a en el Cuerpo de PolicÃ­a Municipal de TrÃ¡nsito y que revista en las categorÃ­as presupuestarias de Inspector de la 1a, 2a y 3a, pasarÃ¡ a depender en su totalidad de la Jefatura de la PolicÃ­a Federal. En cuanto al personal superior de ese Cuerpo, sÃ³lo serÃ¡ incorporado aquel que a juicio de la PolicÃ­a Federal se considere imprescindible para ser afectado a la ejecuciÃ³n de tareas tÃ©cnicas relacionadas con el trÃ¡nsito. El personal Municipal incorporado a la PolicÃ­a Federal serÃ¡ ubicado en los cuadros y grados que por vÃ­a reglamentaria determine,Â con retribuciÃ³n no menor a la que percibieron en el momento del traslado. Sus servicios municipales serÃ¡n reconocidos, a los efectos previsionales, en los tÃ©rminos vigentes de la Ley OrgÃ¡nica de la PolicÃ­a Federal, a los efectos del rÃ©gimen de retiros, jubilaciones y pensiones. La Municipalidad de la Ciudad de Buenos Aires, a la transferencia de los aportes correspondientes a la Caja de Retiros, Jubilaciones y Pensiones de la PolicÃ­a Federal.
+ArtÃ­culo 5Â° - A los fines del presente ordenamiento se faculta a la Intendencia Municipal a ceder en uso a la PolicÃ­a Federal, previo acuerdo, las playas de depÃ³sito de vehÃ­culos que estimare necesario, para el mejor cumplimiento de esta Ley. Los vehÃ­culos que allÃ­ se encontraren y los que en el futuro se depositen que no sean retirados por sus dueÃ±os en el plazo que determinen las ordenanzas respectivas, serÃ¡n remitidos a dependencias de la Municipalidad de la Ciudad de Buenos Aires la que fijarÃ¡ su ulterior destino.
+ArtÃ­culo 6Â°Â - Pasan del patrimonio Municipal al Nacional, con afectaciÃ³n a la PolicÃ­a Federal, los bienes del Cuerpo de PolicÃ­a Municipal de TrÃ¡nsito, detallado en al anexo 2.
+ArtÃ­culo 7Â° - las erogaciones que demande el cumplimiento de la prsente Ley, serÃ¡n atendidas durante el aÃ±o 1966, con fondos del presupuesto de la Municipalidad de la Ciudad de Buenos Aires, los que serÃ¡n transferidos oportunamente a la PolicÃ­a Federal para esos efectos. A partir del 1Â° de enero de 1967, lo serÃ¡n con imputaciÃ³n al presupuesto de la InstituciÃ³n mencionada en Ãºltimo tÃ©rmino.
+Para los fines dispuestos precedentemente y atendiendo a las necesidades que resulten del servicio que se le incorpora, se incrementarÃ¡n los crÃ©ditos del presupuesto de la PolicÃ­a Federal.
+ArtÃ­culo 8Â° - ComunÃ­quese, publÃ­quese, dÃ©se a la DirecciÃ³n Nacional del Registro Oficial y archÃ­vese.
+OnganÃ­a. - EnrÃ­que MartÃ­nez Paz.
