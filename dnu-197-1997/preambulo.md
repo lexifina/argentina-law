@@ -1,4 +1,3 @@
-Ir al texto actualizado
 INSTITUTO NACIONAL DE SERVICIOS SOCIALES PARA JUBILADOS Y PENSIONADOS
 Decreto 197/97
 Cese de la Intervención dispuesta por el Decreto N° 535/94, procediéndose al restablecimiento de los órganos de administración y control, según las disposiciones de la Ley N. 19.032 y sus modificatorias, con el fin de su normalización institucional.
@@ -24,7 +23,6 @@ Que la reasignación de aportes patronales que se propone, multa de mantener la 
 Que en las actuales circunstancias, signadas por la impostergable necesidad de proceder al efectivo traspaso del Instituto Nacional de Servicios Sociales para Jubilados y Pensionados a sus legítimos titulares, a efectos de que los mismos en el corto plazo puedan hacerse cargo de las prestaciones médicas y sociales, introduciendo criterios de excelencia y de equilibrio presupuestario, no es posible esperar que las modificaciones normativas que resultan indispensables sancionar, así como la instrumentación de aquellas medidas conducentes a los objetivos anteriormente señalados, se hicieran siguiendo los trámites ordinarios previstos por la Constitución Nacional para la sanción de las Leyes.
 Que la presente medida se dicta en Acuerdo General de Ministros siguiendo el procedimiento dispuesto en el inciso 31 del artículo 99 de la Constitución Nacional.
 Por ello
-EL PRESIDENTE
-DE LA NACION ARGENTINA
+EL PRESIDENTE DE LA NACION ARGENTINA
 EN ACUERDO GENERAL DE MINISTROS
 DECRETA:
