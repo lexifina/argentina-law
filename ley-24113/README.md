@@ -1,0 +1,11 @@
+# Ley 24.113: ACUERDO Y PROTOCOLO CON BRASIL - CONTROL DE MATERIALES NUCLEARES
+
+SE APRUEBA EL ACUERDO Y PROTOCOLO ENTRE LA REP. ARGENTINA Y LA REP. FED. DEL BRASIL, LA AGENCIA BRASILERA - ARGENTINA DE CONTABILIDAD Y CONTROL DE MATERIALES NUCLEARES Y EL ORGANISMO INTERNACIONAL DE ENERGIA ATOMICA PARA LA APLICACION DE SALVA GUARDIAS,SUSCRIPTO EN VIENA (AUSTRIA) EL 13/12/91. PROMULGADA DE HECHO EL 27/8/92.
+
+Sancionada: 1992-08-05 · Boletín Oficial: 1992-09-07 (N° 27466) · InfoLEG id 512
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1992-09-16 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/512/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
