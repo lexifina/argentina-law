@@ -1,0 +1,6 @@
+Ley 13.514
+EXENCIONES IMPOSITIVAS PARA TRAMITES EN REGISTRO NACIONAL DE LAS PERSONAS.
+BUENOS AIRES, 19 de mayo de 1949
+EL Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc.
+SANCINAN CON FUERZA DE LEY
