@@ -1,0 +1,3 @@
+ARTICULO 5 bis. — La Comisión Nacional de Vigilancia teniendo en consideración el interés general, las circunstancias del caso y los fines cautelares de la presente ley, podrá disponer que se suspenda la aplicación de las disposiciones de esta última en relación con personas, empresas o entidades determinadas, o para casos singulares, en particular dejando sin efecto la indisponibilidad de bienes y otras medidas cautelares o sustituyéndolas según conceptúe más conveniente.
+En cualquier oportunidad, de estimarlo razonablemente necesario, podrá restablecer la eficacia plena de las disposiciones legales.
+(Artículo incorporado por art. 1° de la Ley N° 22.820 B.O. 06/06/1983)
