@@ -1,0 +1,11 @@
+# Ley 17.990: CONVENIO SOBRE INVERSIONES Y COMPLEMENTACION INDUSTRIAL CON PARAGUAY - APROBACION
+
+APRUEBASE EN TODAS SUS PARTES EL TEXTO DEL 'CONVENIO SOBRE INVERSIONES Y COMPLEMENTACION INDUSTRIAL ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DEL PARAGUAY', SUSCRIPTO EN LA CIUDAD DE BUENOS AIRES A LOS VEINTE DIAS DEL MES DE JULIO DEL AÑO MIL NOVECIENTOS SESENTA Y SIETE.
+
+Sancionada: 1968-12-04 · Boletín Oficial: 1968-12-12 (N° 21581) · InfoLEG id 208693
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1968-12-21 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/205000-209999/208693/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
