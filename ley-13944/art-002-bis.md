@@ -1,0 +1,2 @@
+ARTICULO 2º bis.- Será reprimido con la pena de uno a seis años de prisión, el que con la finalidad de eludir el cumplimiento de sus obligaciones alimentarias, maliciosamente destruyere, inutilizare, dañare, ocultare, o hiciere desaparecer bienes de su patrimonio o fraudulentamente disminuyere su valor, y de esta manera frustrare, en todo o en parte el cumplimiento de dichas obligaciones.
+(Artículo incorporado por art. 1º de la Ley Nº 24.029 B.O. 18/12/1991)
