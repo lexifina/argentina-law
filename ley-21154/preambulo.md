@@ -1,0 +1,8 @@
+FIESTAS NACIONALES
+Ley N° 21.154
+Declárase Día de la Tradición y Ciudad de la Tradición.
+Sancionada: Setiembre 30 de 1975
+Promulgada: Octubre 22 de 1975
+POR CUANTO:
+EL SENADO Y LA CÁMARA DE DIUTADOS DE LA NACIÓN ARGENTINA, REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE
+LEY:
