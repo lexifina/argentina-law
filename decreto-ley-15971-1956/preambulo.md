@@ -1,0 +1,7 @@
+TRATADO
+DECRETO-LEY Nº 15.971
+Adhiérese el País a una Convención de la UN
+Bs. As. 31/8/56
+CONSIDERANDO: Que con fecha 13 de febrero de 1946 la Asamblea General de las Naciones Unidas aprobó una Convención sobre Prerrogativa e Inmunidades de la Organización y de sus representantes y funcionarios para la necesaria realización de sus fines. Que hasta la fecha se han adherido a dicha Convención 47 Estados; Que la República Argentina votó favorablemente en la Asamblea General la Resolución 22 A, por la que se aprobó el texto de la Convención; Que si bien hasta ahora el Gobierno argentino no ha adherido a la Convención de referencia, en la práctica ha aplicado los principios fundamentales de la misma, que son los consagrados por los principios consuetudinarios y de cortesía admitidos por el Derecho Internacional Público. En este sentido puede señalarse las disposiciones del decreto Nº 3.437 de 22 de noviembre de 1955 relativo a privilegios diplomáticos y consulares de caracter aduanero correspondientes a las oficinas de organismos internacionales y sus funcionarios; Que es conveniente que el país perfeccione jurídicamente su posición a fin de solucionar una serie de dificultades y situaciones que se presentan en la actuación de los organismos y representantes de las Naciones Unidas; Que el régimen jurídico consagrado por la Convención es el que etá acordado para otros organismos e instituciones de carácter internacionales; Por tanto:
+El Presidente Provisional de la Nación Argentina, en Ejercicio del Poder Legislativo, Decreta con fuerza de
+LEY:
