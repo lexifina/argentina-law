@@ -1,0 +1,1 @@
+Dada en la sala de sesiones del Congreso Argentino, en Buenos Aires, a treinta de Septiembre de mil novecientos diez. — P. L. OLAECHEA Y ALCORTA. — B. Ocampo. Secretario del Senado. — E. CANTÓN. — Alejandro Sorondo. Secretario de la Cámara de Diputados.
