@@ -1,0 +1,7 @@
+Ley 19.052
+REGIMEN DE ACCIDENTES DE TRABAJO PARA BOMBEROS VOLUNTARIOS.
+BUENOS AIRES, 28 de mayo de 1971
+En uso de las facultades conferidas por el artículo 5 del Estatuto
+de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
