@@ -1,0 +1,11 @@
+# Ley 25.881: PROVINCIA DE SANTIAGO DEL ESTERO
+
+PROVINCIA DE SANTIAGO DEL ESTERO. DECLARASE INTERVENIDA EN SUS PODERES CONSTITUIDOS, PARA GARANTIZAR LA FORMA REPUBLICANA DE GOBIERNO. DISPONESE LA INMEDIATA CADUCIDAD DE LOS MANDATOS DEL PODER EJECUTIVO Y DE LOS MIEMBROS DEL PODER LEGISLATIVO Y DECLARASE EN COMISION A LOS MIEMBROS DEL PODER JUDICIAL. SANCIONADA: ABRIL 1 DE 2004.
+
+Sancionada: 2004-04-01 · Boletín Oficial: 2004-04-02 (N° 30374) · InfoLEG id 93969
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2004-04-11 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/93969/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
