@@ -1,4 +1,3 @@
-Ir al texto actualizado.
 ENTIDADES FINANCIERAS
 Decreto 1606/2001
 Exclúyense del ámbito de aplicación del Decreto Nº 1570/2001, a ciertas operaciones que sólo pueden efectuarse en efectivo y autorizar al B.C.R.A. a disponer lo propio para otros casos que puedan presentarse. Increméntase el monto de exportación de billetes y monedas extranjeras y metales preciosos amonedados. Declárase servicios públicos sujetos a regulación los sistemas de pago por medios electrónicos.
