@@ -1,0 +1,11 @@
+# Ley 22.635: HABERES DEL PERSONAL
+
+OTORGASE AL PERSONAL DEPENDIENTE DEL GOBIERNO NACIONAL, NO COMPRENDIDO EN CONVENCIONES COLECTIVAS DE TRABAJO, POR UNICA VEZ, UNA SUMA FIJA EN EL MES DE AGOSTO DE 1982. LIQUIDACION DE HABERES AL PERSONAL CUYA PRESTACION DE SERVICIO SEA INFERIOR A 35 HORAS SEMANALES. AJUSTE DE LAS REMUNERACIONES CORRESPONDIENTES AL MES DE OCTUBRE DE 1982.
+
+Sancionada: 1982-09-03 · Boletín Oficial: 1982-09-07 (N° 24999) · InfoLEG id 232544
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1982-09-16 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/230000-234999/232544/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
