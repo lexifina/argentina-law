@@ -1,0 +1,11 @@
+# Ley 12.748: CONVENIO SOBRE CONSTRUCCION DE OLEODUCTOS - APRUEBASE
+
+APRUEBASE EL CONVENIO SOBRE CONSTRUCCION DE OLEODUCTOS, SUSCRIPTO EL 6 DE FEBRERO DE 1941 EN LA CIUDAD DE MONTEVIDEO, POR LAS REPUBLICAS ARGENTINA, DE BOLIVIA, DE LOS ESTADOS UNIDOS DE BRASIL, DEL PARAGUAY Y ORIENTAL DEL URUGUAY, EN OCASION DE REALIZARSE LA CONFERENCIA REGIONAL DE LOS PAISES DEL PLATA.
+
+Sancionada: 1942-08-18 · Boletín Oficial: 1942-09-01 (N° 14400) · InfoLEG id 215836
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1942-09-02 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/215836/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
