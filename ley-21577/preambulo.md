@@ -1,0 +1,7 @@
+Ley 21.577
+FACULTAD DEL MINISTERIO DE DEFENSA Y LAS FUERZAS ARMADAS PARA OTORGAR CONDECORACIONES.
+BUENOS AIRES, 6 de mayo de 1977
+En uso de las atribuciones conferidas por el Artículo 5 del
+Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
