@@ -1,0 +1,11 @@
+# Ley 21.676: CONVENCION PARA LA CONSERVACION DE FOCAS ANTARTICAS - APROBACION
+
+APRUEBASE LA 'CONVENCION PARA LA CONSERVACION DE FOCAS ANTARTICAS', ADOPTADA POR LA CONFERENCIA SOBRE LA CONSERVACION DE FOCAS ANTARTICAS REUNIDA EN LONDRES ENTRE LOS DIAS 3 Y 11 DE FEBRERO DE 1972 Y SUSCRIPTA POR LA REPUBLICA ARGENTINA EL DIA 9 DE JUNIO DE 1972, CUYO TEXTO FORMA PARTE DE LA PRESENTE LEY.
+
+Sancionada: 1977-10-31 · Boletín Oficial: 1977-11-04 (N° 23781) · InfoLEG id 212534
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1977-11-13 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/210000-214999/212534/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
