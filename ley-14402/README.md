@@ -1,0 +1,11 @@
+# Ley 14.402: REPRESENTACIONES DIPLOMATICAS - ELEVANSE A CATEGORIA DE EMBAJADAS
+
+RATIFICASE DESDE LA FECHA DE SU DICTADO EL DECRETO DEL PODER EJECUTIVO NACIONAL NUMERO 18.335 DEL 28 DE OCTUBRE DE 1954, POR EL QUE SE DISPUSO LA ELEVACION A EMBAJADA DE LA CATEGORIA DE LA REPRESENTACION DIPLOMATICA PERMANENTE DE LA REPUBLICA EN LA REPUBLICA DEL LIBANO, A TITULO DE RECIPROCIDAD.
+
+Sancionada: 1955-05-18 · Boletín Oficial: 1955-06-10 (N° 17916) · InfoLEG id 231839
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1955-06-11 | <https://www.argentina.gob.ar/normativa/nacional/231839/texto> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
