@@ -1,0 +1,11 @@
+# Ley 25.375: LEY 24924 - MODIFICACION -
+
+MODIFICASE LA LEY 24.924, EN RELACION CON EL BENEFICIO ACORDADO A HIJOS DE CIVILES Y MILITARES MUERTOS EN ACCION O COMO CONSECUENCIA DE HERIDAS, ACCIDENTES O ENFERMEDADES DERIVADAS DEL CONFLICTO MALVINAS, ASI COMO TAMBIEN A LOS HIJOS DE CIUDADANOS QUE SUFRIERON INCAPACIDADES PERMANENTES POR SU PARTICIPACION EN DICHO CONFLICTO.
+
+Sancionada: 2000-11-29 · Boletín Oficial: 2001-01-03 (N° 29558) · InfoLEG id 65616
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2001-01-12 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/65616/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
