@@ -1,0 +1,7 @@
+Ley 19.526
+CREACION DE LA COMISION DE EDIFICIOS JUDICIALES PARA LA JUSTICIA NACIONAL
+BUENOS AIRES, 16 de marzo de 1972
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
