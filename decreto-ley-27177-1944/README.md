@@ -1,0 +1,11 @@
+# Decreto-Ley 27.177/1944: TRATADO COMPLEMENTARIO DE LIMITES CON EL PARAGUAY - APROBACION
+
+APRUEBASE, A LOS EFECTOS ESTABLECIDOS EN EL ARTICULO 4.º, DEL TRATADO COMPLEMENTARIO DE LIMITES CON EL PARAGUAY, DE 5 DE JULIO DE 1939, Y DE LOS ARTICULOS 8.º Y 9.º DEL PROTOCOLO ESPECIAL ANEXO A DICHO TRATADO, EL INFORME FINAL DE LA COMISIÓN MIXTA DE LIMITES ARGENTINO-PARAGUAYA, SUBSCRITO EN ASUNCION EL 16 DE AGOSTO PASADO.
+
+Sancionada: 1944-10-09 · Boletín Oficial: 1949-12-15 (N° 16520) · InfoLEG id 205849
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1949-12-16 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/205000-209999/205849/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
