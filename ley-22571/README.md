@@ -1,0 +1,11 @@
+# Ley 22.571: DOBLE IMPOSICION - NAVEGACION MARITIMA Y AEREA
+
+APRUEBASE EL CONVENIO ENTRE EL GOBIERNO DE LA REPUBLICA ARGENTINA Y EL GOBIERNO DEL REINO DE ESPAÑA PARA EVITAR LA DOBLE IMPOSICION INTERNACIONAL EN RELACION CON EL EJERCICIO DE LA NAVEGACION MARITIMA Y AEREA Y EL PROTOCOLO ADICIONAL A DICHO CONVENIO SUSCRIPTOS AMBOS EL 30 DE NOVIEMBRE DE 1978.
+
+Sancionada: 1982-04-23 · Boletín Oficial: 1982-04-28 (N° 24909) · InfoLEG id 206681
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1982-05-07 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/205000-209999/206681/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
