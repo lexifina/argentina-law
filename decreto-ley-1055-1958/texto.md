@@ -1,0 +1,14 @@
+Decreto Ley 1.055/58
+EMPRESAS DEL ESTADO-SEGUROS-SEGURO AERONAUTICO EMPRESA DEL ESTADO CREACION
+BUENOS AIRES, 29 de enero de 1958
+El Presidente provisional de la NaciÃ³n Argentina, en ejercicio del
+Poder Legislativo, DECRETA CON FUERZA DE LEY:
+ArtÃ­culo 1.- DerÃ³gase la ley 13.004.
+ArtÃ­culo 2.- CrÃ©ase el Seguro AeronÃ¡utico - Empresa del Estado, de conformidad con el artÃ­culo 7 de la ley 13.653 (texto ordenado), que dependerÃ¡ del Ministerio de AeronÃ¡utica y la que se constituirÃ¡ con el personal y elementos patrimoniales activos y pasivos pertenecientes en la actualidad al Seguro AeronÃ¡utico Comercial.
+*ArtÃ­culo 3.- a) Las empresas de servicios aÃ©reos del Estado federal, las mixtas en las cuales el Estado federal sea parte y las privadas que reciban subvenciones del Estado federal, estÃ¡n obligadas a asegurar en el Seguro AeronÃ¡utico- Empresa del Estado, los riesgos y responsabilidades a su cargo emergente de la aeronavegaciÃ³n y el Seguro AeronÃ¡utico - Empresa del Estado, estÃ¡ obligado a aceptar y cubrir tales seguros cuando le sean solicitados, de acuerdo con las normas reglamentarias que apruebe la Superintendencia de Seguros de la NaciÃ³n. b) La contrataciÃ³n de seguros para la cobertura de los riesgos y responsabilidades emergentes de la aeronavegaciÃ³n del Estado nacional, de sus reparticiones descentralizadas, de las Empresas del Estado y de la Municipalidad de la Ciudad de Buenos Aires, deberÃ¡ efectuarse con el Seguro AeronÃ¡utico-Empresa del Estado.
+c) El Seguro AeronÃ¡utico-Empresa del Estado queda autorizado para contratar con las provincias, las municipalidades y las empresas de economÃ­a mixta los seguros para la cobertura de de los riesgos y responsabilidades emergentes de la aeronavegaciÃ³n.
+ArtÃ­culo 4.- Las entidades y personas que aseguren sus riesgos y responsabilidades emergentes de la aeronavegaciÃ³n en el Seguro AeronÃ¡utico - Empresa del Estado, participarÃ¡n de las utilidades de Ã©ste conforme con las normas que se establezcan en el estatuto de la empresa.
+ArtÃ­culo 5.- Dentro de los quince (15) dÃ­as a contar de la fecha del presente decreto ley, el Ministerio de AeronÃ¡utica elevarÃ¡ al Poder Ejecutivo para su aprobaciÃ³n, por intermedio del Ministerio de Hacienda de la NaciÃ³n, el estatuto que regirÃ¡ el funcionamiento de la empresa creada por el artÃ­culo 2.
+ArtÃ­culo 6.- El presente decreto ley serÃ¡ refrendado por el excelentÃ­simo seÃ±or vicepresidente provisional de la NaciÃ³n y por los seÃ±ores ministros secretarios de Estado en los departamentos de Hacienda, Guerra, Marina y AeronÃ¡utica.
+ArtÃ­culo 7.- ComunÃ­quese, publÃ­quese, dÃ©se a la DirecciÃ³n General del BoletÃ­n Oficial y archÃ­vese en el Ministerio de AeronÃ¡utica (DirecciÃ³n Nacional de AviaciÃ³n Civil)
+ARAMBURU-Rojas-MajÃ³-Hartung-Landaburu-Krieger Vasena
