@@ -1,4 +1,3 @@
-Ir al texto actualizado.
 TRANSPORTE AEROCOMERCIAL
 Decreto 1238/2003
 Creación de una empresa de transporte aéreo que se encontrará transitoriamente y hasta su privatización, en la órbita estatal, sujeta al régimen de la ley N° 19.550 de Sociedades Comerciales y que tendrá por objeto la explotación del servicio público de transporte aéreo de pasajeros, correo y carga en el orden interno e internacional, con actividades complementarias y subsidiarias que resulten convenientes a la actividad aerocomercial.
