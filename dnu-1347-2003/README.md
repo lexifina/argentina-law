@@ -1,0 +1,11 @@
+# DNU 1347/2003: ASIGNACION NO REMUNERATIVA - SECTOR PRIVADO
+
+ESTABLECESE A PARTIR DEL 1RO. DE ENERO DE 2004 UNA ASIGNACION NO REMUNERATIVA DE CINCUENTA PESOS MENSUALES PARA TODOS LOS TRABAJADORES DEL SECTOR PRIVADO, EN RELACION DE DEPENDENCIA, COMPRENDIDOS EN EL REGIMEN DE NEGOCIACION COLECTIVA EN LOS TERMINOS DE LA LEY NRO. 14.250 Y SUS MODIFICATORIOS. EXCEPCIONES.
+
+Sancionada: 2003-12-29 · Boletín Oficial: 2004-01-06 (N° 30311) · InfoLEG id 91517
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2004-01-15 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/91517/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
