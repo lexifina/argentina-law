@@ -1,0 +1,2 @@
+ARTICULO 7° BIS — Créanse los cargos de Juez, Secretarios de Juzgado, Fiscal, Fiscal Auxiliar de la PROCURACION GENERAL DE LA NACION, Defensor Público Oficial, Defensor Auxiliar de la DEFENSORIA GENERAL DE LA NACION, Secretario de la Defensoría Pública Oficial y de los funcionarios y empleados a que se refieren los Anexos I, II y III que forman parte de la presente ley y sustituyen el ANEXO de la Ley N° 25.012.
+(Artículo incorporado por art. 7º de la Ley Nº 25.340 B.O. 13/11/2000)
