@@ -7,5 +7,6 @@ Sancionada: 1989-06-01 · Boletín Oficial: 1989-06-12 (N° 26652) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1989-06-13 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/66/norma.htm> |
+| texto actualizado (InfoLEG) | 1989-10-04 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/66/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
