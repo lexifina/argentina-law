@@ -1,0 +1,4 @@
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS 28 AGO 2002
+— REGISTRADO BAJO EL Nº 25.649—
+EDUARDO O. CAMAÑO. — MARCELO E. LOPEZ ARIAS. — Eduardo D. Rollano. — Juan C. Oyarzún.
+NOTA: Los textos en negrita fueron observados.
