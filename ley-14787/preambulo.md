@@ -1,0 +1,6 @@
+Ley 14.787
+FUNCIONES DE LAS DELEGACIONES REGIONALES DEL INSTITUTO NACIONAL DE PREVISION SOCIAL.
+BUENOS AIRES, 22 de diciembre de 1958
+El Senado y la Cámara de Diputados de la Nacíon Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
