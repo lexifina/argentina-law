@@ -7,5 +7,6 @@ Sancionada: 1963-03-01 · Boletín Oficial: 1963-03-07 (N° 20066) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1963-03-08 | <https://www.argentina.gob.ar/normativa/nacional/174663/texto> |
+| texto actualizado (InfoLEG) | 1967-03-07 | <https://www.argentina.gob.ar/normativa/nacional/174663/actualizacion> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
