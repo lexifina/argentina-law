@@ -1,4 +1,3 @@
-Ir al texto actualizado
 DEUDA PUBLICA
 Decreto 1657/2002
 Suspéndense, el Régimen previsto por los Decretos Nros. 424/2001, 1615/2001, 979/2001, 1005/2001 y 1226/2001 para la cancelación de obligaciones tributarias nacionales con títulos de la deuda pública y la transferibilidad de los títulos públicos previstos en los mencionados Decretos.
