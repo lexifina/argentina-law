@@ -1,0 +1,7 @@
+Ley 21.727
+AUMENTO DE APORTE DE LA ARGENTINA AL CAPITAL DEL BANCO INTERAMERICANO DE DESARROLLO.
+BUENOS AIRES, 12 de enero de 1978
+En uso de las atribuciones conferidas por el Artículo 5 del
+Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
