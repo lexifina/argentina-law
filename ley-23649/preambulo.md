@@ -1,0 +1,6 @@
+ENERGIA ELECTRICA
+LEY Nº 23.649
+Prorróganse los efectos de la disposición de facto 22.938.
+Sancionada: Septiembre 29 de 1988.
+Promulgada: Octubre 21 de 1988.
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC. SANCIONAN CON FUERZA DE LEY:
