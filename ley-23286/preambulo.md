@@ -1,0 +1,7 @@
+IMPUESTOS
+LEY Nº 23.286
+Prorrógase la vigencia de tributos.
+Sancionada: Setiembre 30 de 1985.
+Promulgada: Octubre 23 de 1985.
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC.,
+SANCIONAN CON FUERZA DE LEY:
