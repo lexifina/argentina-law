@@ -1,0 +1,17 @@
+DEUDA PUBLICA
+Decreto 335/91
+Autorízase la consolidación de la deuda flotante y a corto plazo del Tesoro Nacional con el Banco Central de la República Argentina, emergente de la aplicación del Artículo 51 de la Carta Orgánica de dicha Institución
+Bs. As., 25/2/91
+VISTO la necesidad de disponer la consolidación de obligaciones contraídas por el GOBIERNO NACIONAL; emergentes de los anticipos de fondos otorgados por el BANCO CENTRAL DE LA REPUBLICA ARGENTINA al TESORO NACIONAL, por aplicación del Artículo 51 de la Carta Orgánica de dicha Institución, con la finalidad de permitirle a ese Banco otorgar financiamiento al TESORO NACIONAL, y
+CONSIDERANDO
+Que dentro de la deuda flotante y de corto plazo del Tesoro se registran las citadas obligaciones contraidas con el BANCO CENTRAL DE LA REPUBLICA ARGENTINA, cuya consolidación resulta conveniente realizar mediante la entrega a dicha Institución de un Bono nominativo a largo plazo.
+Que la emisión del referido Bono contribuirá al saneamiento de las cuentas del Balance del Tesoro y a facilitar la obtención de los medios transitorios de financiamiento a que pueda apelar la TESORERIA GENERAL DE LA NACION, a través del arbitrio instrumentado por el Artículo 51 de la Carta Orgánica del BANCO CENTRAL DE LA REPUBLICA ARGENTINA, en cuyo margen no será computado el Bono a emitirse conforme el presente.
+Que el BANCO CENTRAL DE LA REPUBLICA ARGENTINA y el MINISTERIO DE ECONOMIA se encuentran abocados a la compensación de deudas y créditos que mantienen ese Banco y el TESORO NACIONAL, entre los que se encuentra la deuda que por el presente se consolida, según los estados contables del BANCO CENTRAL DE LA REPUBLICA ARGENTINA a diciembre de 1989.
+Que el Bono que por esta norma se crea luego se aplicará, eventualmente, a los fines de esa compensación, la que de disponerse, se llevará a cabo con fecha 2 de enero de 1990, por lo que la consolidación debería realizarse con valor a esa misma fecha.
+Que el Decreto N° 435 del 4 de marzo de 1990 dispone en su Artículo 1° que "EL BANCO CENTRAL de la REPUBLICA ARGENTINA, no podrá directa ni indirectamente, financiar el déficit operativo del TESORO NACIONAL a partir de la entrada en vigencia del presente decreto".
+Que en las actuales circunstancias y frente a la necesidad de procurar solución inmediata a las dificultades financieras por las que atraviesa la TESORERIA GENERAL DE LA NACION, se hace imprescindible autorizar al BANCO CENTRAL DE LA REPUBLICA ARGENTINA a financiar el déficit operativo del TESORO NACIONAL a través de los arbitrios contenidos en su Carta Orgánica, cuyos márgenes de financiamiento serán habilitados por la operatoria de consolidación prevista en el presente.
+Que la operación de consolidación encuadra dentro de las autorizaciones contenidas en el Artículo 15 de la Ley N° 23.763, de Presupuesto General de la Administración Nacional para el ejercicio 1989, en vigencia, en virtud de las disposiciones del Artículo 13 de la Ley de Contabilidad (Decreto-Ley N. 23.354/56).
+Que el PODER EJECUTIVO NACIONAL además de las facultades que le confiere el Artículo 86 de la Constitución Nacional, puede ejercer atribuciones legislativas cuando la necesidad se hace presente y la urgencia lo justifica, contando para ello con el respaldo de la mejor doctrina constitucional y de la jurisprudencia de la CORTE SUPREMA DE JUSTICIA DE LA NACION.
+Por ello.
+EL PRESIDENTE DE LA NACION ARGENTINA
+DECRETA:
