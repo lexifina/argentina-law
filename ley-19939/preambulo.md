@@ -1,0 +1,7 @@
+Ley 19.939
+ESTADO-PODER JUDICIAL-ORGANIZACION JUDICIAL-CORTE SUPREMA DE JUSTICIA DE LA NACION-
+BUENOS AIRES, 9 de noviembre de 1972
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
