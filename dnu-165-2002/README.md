@@ -1,0 +1,11 @@
+# DNU 165/2002: PROGRAMAS JEFES DE HOGAR - CREACION
+
+DECLARASE HASTA EL 31 DE DICIEMBRE DE 2002. CREASE EL PROGRAMA JEFES DE HOGAR. OBJETIVO. DESCENTRALIZACION OPERATIVA PARA SU EJECUCION. ASIGNACION Y DISTRIBUCION DE FONDOS. AUTORIDAD DE APLICACION Y DE INSTRUMENTACION. REQUISITOS. CREACION DEL REGISTRO NACIONAL DE BENEFICIARIOS DE PLANES SOCIALES.
+
+Sancionada: 2002-01-22 · Boletín Oficial: 2002-01-23 (N° 29822) · InfoLEG id 71847
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2002-01-24 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/70000-74999/71847/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
