@@ -1,0 +1,7 @@
+Ley 19.298
+FISCALIZACION DE LOS SERVICIOS DE RADIODIFUSION Y TELEVISION.
+BUENOS AIRES, 11 de octubre de 1971
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA
+DE LEY:
