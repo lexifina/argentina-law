@@ -1,0 +1,1 @@
+- Registrada bajo el N° 23.512 -
