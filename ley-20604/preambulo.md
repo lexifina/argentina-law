@@ -1,0 +1,7 @@
+PREVISION SOCIAL
+Se modifica un artículo de la llamada ley 18.037.
+LEY Nº 20.604
+Sancionada: Noviembre 29 de 1973.
+Promulgada: Diciembre 31 de 1973.
+POR CUANTO:
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONA CON FUERZA DE LEY:
