@@ -1,0 +1,11 @@
+# Ley 25.069: ENABIEF
+
+NORMA QUE REGULA LA TRANSFERENCIA DE LOS INMUEBLES DE PROPIEDAD DEL ESTADO NACIONAL AFECTADOS AL ENTE NACIONAL DE ADMINISTRACION DE BIENES FERROVIARIOS - ENABIEF - A LOS ACOPIADORES Y PRODUCTORES DE CEREALES, OLEAGINOSAS Y CUALQUIER OTRA ESPECIE AGRICOLA DE CARACTERISTICAS SIMILARES, QUE SE HAYAN EJECUTADO SUS INVERSIONES DENTRO DEL MARCO DE LA LEY 19.076.
+
+Sancionada: 1998-12-09 · Boletín Oficial: 1999-01-15 (N° 29064) · InfoLEG id 55557
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1999-01-24 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/55000-59999/55557/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
