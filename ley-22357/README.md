@@ -1,0 +1,11 @@
+# Ley 22.357: CONVENIO ENTRE LA REP. ARG. Y LA REP. FRANCESA PARA EVITAR LA DOBLE IMPOSICION
+
+APRUEBASE EL 'CONVENIO ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA FRANCESA PARA EVITAR LA DOBLE IMPOSICION Y PREVENIR LA EVASION FISCAL EN MATERIA DE IMPUESTOS SOBRE LA RENTA Y EL PATRIMONIO', EL 'PROTOCOLO ANEXO' Y LA 'NOTA REVERSAL' MODIFICATORIA DEL ARTICULO 29 DEL CITADO CONVENIO.
+
+Sancionada: 1980-12-19 · Boletín Oficial: 1980-12-30 (N° 24575) · InfoLEG id 131126
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1981-01-08 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/130000-134999/131126/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
