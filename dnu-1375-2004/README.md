@@ -7,5 +7,6 @@ Sancionada: 2004-10-08 · Boletín Oficial: 2004-10-12 (N° 30503) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2004-10-12 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/95000-99999/99687/norma.htm> |
+| texto actualizado (InfoLEG) | 2004-12-19 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/95000-99999/99687/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
