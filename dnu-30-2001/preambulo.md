@@ -1,4 +1,3 @@
-Ir al texto actualizado
 ADMINISTRACION PUBLICA NACIONAL
 Decreto 30/2001
 Dispónese que quedarán desafectados del servicio, el parque automotor de propiedad del Estado Nacional asignado a funcionarios y empleados de las distintas dependencias.
