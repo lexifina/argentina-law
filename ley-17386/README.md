@@ -1,0 +1,11 @@
+# Ley 17.386: PROTOCOLO SUSCRIPTO EN LA HAYA SOBRE REGLAS DE TRANSPORTE AEREO INTERNACIONAL - ADHESION
+
+ADHIERESE LA REPUBLICA ARGENTINA AL PROTOCOLO SUBSCRITO EN LA HAYA EL 28 DE SEPTIEMBRE DE 1955, POR EL QUE SE MODIFICO EL CONVENIO PARA LA UNIFICACIÓN DE CIERTAS REGLAS RELATIVAS AL TRANSPORTE AEREO INTERNACIONAL FIRMADO EN VARSOVIA EL 12 DE OCTUBRE DE 1929, ANEXO A LA PRESENTE LEY.
+
+Sancionada: 1967-08-08 · Boletín Oficial: 1967-08-16 (N° 21252) · InfoLEG id 203146
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1967-08-25 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/200000-204999/203146/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
