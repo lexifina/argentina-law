@@ -1,4 +1,3 @@
-Ir al texto actualizado.
 DEUDA PUBLICA
 Decreto 2243/2002
 Suspéndese el Régimen previsto para la cancelación de obligaciones tributarias nacionales con títulos de la deuda pública y la transferibilidad de los mismos para la cancelación de dichas obligaciones por un determinado plazo. Modificación del Decreto Nº 1657/2002.
