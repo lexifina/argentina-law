@@ -1,0 +1,11 @@
+# DNU 1953/2002: DECRETO 1295/02 - INCLUSION
+
+INCLUYESE EN EL REGIMEN DEL DECRETO NRO. 1295/2002, LA POSIBILIDAD DE PROCEDER A LA REDETERMINACION DE PRECIOS DE LOS TRABAJOS CERTIFICADOS DE LOS CONTRATOS DE OBRA PUBLICA EN EL PERIODO QUE VA DESDE EL MES DE ENERO AL MES DE MAYO DE 2002, INCLUSIVE. PRECISASE EL ALCANCE DE LA INTERVENCION DE LA SINDICATURA GENERAL DE LA NACION.
+
+Sancionada: 2002-10-02 · Boletín Oficial: 2002-10-03 (N° 29997) · InfoLEG id 78335
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2002-10-12 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/75000-79999/78335/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
