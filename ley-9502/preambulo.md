@@ -1,0 +1,6 @@
+Ley 9.502
+AUMENTO DEL NUMERO DE JUZGADOS NACIONALES DE PRIMERA INSTANCIA EN LO COMERCIAL DE CAPITAL FEDERAL.
+BUENOS AIRES, 22 de septiembre de 1914
+El Senado y la CÃ¡mara de Diputados de la NaciÃ³n Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
