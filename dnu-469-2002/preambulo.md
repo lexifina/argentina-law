@@ -1,0 +1,19 @@
+REORDENAMIENTO DEL SISTEMA FINANCIERO
+Decreto 469/2002
+Adecuación del procedimiento para la cancelación de deudas con el sistema financiero dispuesta en el marco de los Artículos 30, inciso a) y 39 del Decreto Nº 1387/2001. Modificación de los Decretos Nros. 1524/2001 y 1570/2001. Plazo.
+Bs. As., 6/3/2002
+VISTO los Decretos Nros. 1387 del 1º de noviembre de 2001, 1524 del 25 de noviembre de 2001, 1570 del 1º de diciembre de 2001, 214 del 3 de febrero de 2002, 260 del 8 de febrero de 2002 y 320 del 15 de febrero de 2002, y
+CONSIDERANDO:
+Que la Ley Nº 25.561 ha declarado la emergencia pública en materia social, económica, administrativa, financiera y cambiaria, delegando facultades al PODER EJECUTIVO NACIONAL, hasta el 10 de diciembre de 2003, a los efectos de proceder al reordenamiento del sistema financiero, bancario y del mercado de cambios; de reactivar el funcionamiento de la economía y mejorar el nivel de empleo y de distribución de ingresos con acento en un programa de desarrollo de las economías regionales; de crear condiciones para el crecimiento económico sustentable y compatible con la reestructuración de la deuda pública y de reglar la reestructuración de las obligaciones, en curso de ejecución, afectadas por el nuevo régimen cambiario instituido por el Título II de la mencionada norma.
+Que el PODER EJECUTIVO NACIONAL, actuando dentro del marco de la emergencia pública en materia social, económica, administrativa, financiera y cambiaria, dictó el Decreto Nº 214/02, por el que se estableciera un conjunto de disposiciones, todas ellas comprendidas dentro de las facultades conferidas por el HONORABLE CONGRESO DE LA NACION.
+Que en consonancia con los cambios introducidos a resultas de la sanción de la Ley Nº 25.561 y del Decreto Nº 214/02, el PODER EJECUTIVO NACIONAL procedió a dictar los Decretos Nros. 260/02 y 320/02.
+Que por otra parte el Decreto Nº 1387/01, en sus Artículos 30, inciso a) y 39 prevé la posibilidad de cancelar con plenos efectos liberatorios sus deudas bancarias a los deudores del sistema financiero que se encuentren calificados en situación 3, 4, 5 ó 6 de conformidad a la normativa del BANCO CENTRAL DE LA REPUBLICA ARGENTINA, mediante la dación en pago de Títulos Públicos de la Deuda Pública Nacional a su valor técnico.
+Que corresponde adecuar el procedimiento que resulta aplicable para admitir dichas cancelaciones, dada la conversión a pesos de las obligaciones expresadas originariamente en dólares estadounidenses u otras monedas extranjeras dispuesta por la Ley Nº 25.561 y el Decreto Nº 214/02.
+Que el Artículo 6º del Decreto Nº 1570/01 establece que los deudores calificados en situación 1, 2 y 3 deben requerir la previa conformidad de la entidad acreedora para la realización de las operaciones de cancelación previstas en los artículos citados del Decreto Nº 1387/01.
+Que dada la gravedad de la situación económica que atraviesa el país deviene razonable esperar que los deudores calificados en situación 3 al mes de agosto de 2001, a la fecha hayan empeorado su situación.
+Que al haberse dispuesto en el Artículo 15 de la Ley Nº 25.563 un plazo de NOVENTA (90) días, contados a partir de la promulgación de la ley, para proceder a la reprogramación de las acreencias que mantengan las entidades financieras con los deudores, resulta congruente considerar el mismo plazo, para que los deudores de entidades financieras y de fideicomisos financieros comprendidos en los Artículos 30, inciso a) y 39 del Decreto Nº 1387/01 puedan cancelar total o parcialmente las deudas que registren.
+Que la DIRECCION GENERAL DE ASUNTOS JURIDICOS del MINISTERIO DE ECONOMIA E INFRAESTRUCTURA ha tomado la intervención que le compete.
+Que la presente medida se dicta en virtud de las facultades conferidas por el Artículo 99 incisos 1, 2 y 3 de la Constitución Nacional.
+Por ello,
+EL PRESIDENTE DE LA NACION ARGENTINA EN ACUERDO GENERAL DE MINISTROS
+DECRETA:
