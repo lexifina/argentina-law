@@ -1,0 +1,4 @@
+ARTICULO 6º quater
+[Marcas: Transferencia de la marca]
+1) Cuando, conforme a la legislación de un país de la Unión, la cesión de una marca no sea válida sino cuando haya tenido lugar al mismo tiempo que la transferencia de la empresa o del negocio al cual la marca pertenece, será suficiente para que esta validez sea admitida, que la parte de la empresa o del negocio situada en este país sea transmitida al cesionario con el derecho exclusivo de fabricar o de vender allí los productos que llevan la marca cedida.
+2) Esta disposición no impone a los países de la Unión la obligación de considerar como válida la transferencia de toda marca cuyo uso por el cesionario fuere, de hecho, de naturaleza tal que indujera al público a error, en particular en lo que se refiere a la procedencia, la naturaleza o las cualidades sustanciales de los productos a los que se aplica la marca.
