@@ -1,0 +1,11 @@
+# DNU 1097/2003: FONDO ESPECIAL RECONSTRUCCION Y ASISTENCIA-STA. FE
+
+DECLARASE EN DETERMINADOS DEPARTAMENTOS DE LA PROVINCIA DE SANTA FE. CREASE EN EL AMBITO DEL MINISTERIO DEL INTERIOR EL FONDO ESPECIAL PARA LA RECONSTRUCCION Y ASISTENCIA, QUEDANDO SU ADMINISTRACION Y DISPOSICION A CARGO DEL GOBIERNO PROVINCIAL. (NOTA ABROGADA POR DECRETO NRO. 1244/2003 - ART. 1 - BOLETIN OFICIAL 23/5/2003 - PAG. 5).
+
+Sancionada: 2003-05-07 · Boletín Oficial: 2003-05-09 (N° 30146) · InfoLEG id 84850
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2003-05-18 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/80000-84999/84850/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
