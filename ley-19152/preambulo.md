@@ -1,0 +1,4 @@
+Ley 19.152
+APROBACION DE LA LISTA DE MEDICAMENTOS BASICOS SOCIALES
+BUENOS AIRES, 30 de julio de 1971
+En uso de las atribuciones conferidas por el artículo 5 del Estatuto de la Revolución Argentina, EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA DE LEY:
