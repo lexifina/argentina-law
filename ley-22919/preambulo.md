@@ -1,0 +1,10 @@
+LEY N° 22.919
+Buenos Aires, 19 de setiembre de 1983
+En uso de las atribuciones conferidas por el artículo 5° del Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
+LEY PARA EL INSTITUTO DE AYUDA FINANCIERA PARA PAGO DE RETIROS Y PENSIONES MILITARES
+TITULO I
+INSTITUTO DE AYUDA FINANCIERA PARA PAGO DE RETIROS Y PENSIONES MILITARES
+CAPITULO I
+Su Creación – Naturaleza Jurídica – Misión
