@@ -1,0 +1,5 @@
+DECRETO LEY 9.505/1945
+REGIMEN JUBILATORIO APLICABLE AL PERSONAL DE TELEGRAFIA, CABLEGRAFIA Y RADIOTELEGRAFIA.
+BUENOS AIRES, 28 de abril de 1945
+El Presidente de la Nación Argentina, en Acuerdo General de
+Ministros, decreta:
