@@ -1,4 +1,3 @@
-Ir al texto actualizado
 REORDENAMIENTO DEL SISTEMA FINANCIERO
 Decreto 1836/2002
 Canje Directo de Títulos Públicos. Canje II de los Depósitos en el Sistema Financiero. Suscripción de Bonos. Recompra de Certificados de Depósitos Reprogramados y otras disposiciones. Disposiciones Generales.
