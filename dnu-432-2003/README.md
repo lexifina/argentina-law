@@ -1,0 +1,11 @@
+# DNU 432/2003: DTO. 1913/02 - SU APLICACION A ACTOS ELECCIONES
+
+DECLARASE APLICABLE EL REGIMEN ESTABLECIDO POR EL DECRETO N° 1913/2002 A LAS CONTRATACIONES DE BIENES Y SERVICIOS QUE DEBA REALIZAR CON MOTIVO DE LAS ELECCIONES A CELEBRARSE EN DISTINTAS JURISDICCIONES PARA LA RENOVACION DE LEGISLADORES NACIONALES CUYOS MANDATOS VENCEN EL 10 DE DICIEMBRE DE 2003.
+
+Sancionada: 2003-07-28 · Boletín Oficial: 2003-07-30 (N° 30202) · InfoLEG id 87119
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2003-08-08 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/85000-89999/87119/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
