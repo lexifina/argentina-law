@@ -1,0 +1,8 @@
+BANCO CENTRAL DE LA REPUBLICA ARGENTINA
+LEY 20.523
+Prohíbese a las entidades financieras integrar otras similares.
+Sancionada: Agosto 9 de 1973.
+Promulgada: Agosto 16 de 1973.
+POR CUANTO:
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA
+REUNIDOS EN CONGRESO, ETC. SANCIONAN CON FUERZA DE LEY:
