@@ -1,0 +1,8 @@
+JUSTICIA
+LEY N° 20.670
+Se amplía la comptencia de un juzgado.
+Sancionada: Mayo 29 de 1974.
+Promulgada: Junio 8 de 1974.
+POR CUANTO:
+EL SENADO Y CÁMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE
+LEY:
