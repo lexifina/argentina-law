@@ -1,0 +1,7 @@
+Ley 19.208
+BENEFICIOS TRIBUTARIOS PARA CONSTRUCCION DEL MERCADO CENTRAL DE BUENOS AIRES.
+BUENOS AIRES, 2 de septiembre de 1971
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
