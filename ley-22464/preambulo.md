@@ -1,0 +1,7 @@
+Ley 22.464
+ADHESION DE JUJUY AL SISTEMA DE COORDINACION DEL PLANEAMIENTO Y CONTROL DE LA CALIDAD DE LAS AGUAS
+BUENOS AIRES, 5 de junio de 1981
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA
+DE LEY:
