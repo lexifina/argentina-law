@@ -1,0 +1,7 @@
+Ley 19.038
+ESTADO-MUNICIPALIDAD DE LA CIUDAD DE BUENOS AIRES-DERECHO PROCESAL-
+BUENOS AIRES, 14 de mayo de 1971
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
