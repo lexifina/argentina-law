@@ -1,0 +1,11 @@
+# Ley 23.062: NORMAS Y ACTOS ADMINISTRATIVOS GOBIERNO DE FACTO
+
+SE ESTABLECE QUE CARECEN DE VALIDEZ JURIDICA LAS NORMAS Y ACTOS ADMINISTRATIVOS EMANADOS DE AUTORIDADES DE FACTO, SURGIDAS POR UN ACTO DE REBELION Y LOS PROFCESOS JUDICIALES Y SUS SENTENCIAS QUE TENGAN POR OBJETO EL JUZGAMIENTO O LA IMPOSICION DE SANCIONES A LOS INTEGRANTES DE LOS PODERES CONSTITUCIONALES.
+
+Sancionada: 1984-05-23 · Boletín Oficial: 1984-07-19 (N° 25470) · InfoLEG id 28080
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1984-07-28 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/28080/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
