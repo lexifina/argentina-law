@@ -1,0 +1,11 @@
+# Ley 25.197: REGIMEN LEGAL - SU APROBACION -
+
+REGIMEN DEL REGISTRO DE PATRIMONIO CULTURAL. ESTABLECESE LA CENTRALIZACION DEL ORDENAMIENTO DE DATOS DE LOS BIENES CULTURALES DE LA NACION. BIENES CULTURALES HISTORICO-ARTISTICOS. REGISTRO UNICO DE BIENES CULTURALES. DESIGNASE A LA SECRETARIA DE CULTURA DE LA NACION COMO AUTORIDAD DE APLICACION DE LA PRESENTE LEY.-
+
+Sancionada: 1999-11-10 · Boletín Oficial: 1999-12-15 (N° 29293) · InfoLEG id 61480
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1999-12-24 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/61480/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
