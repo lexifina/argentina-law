@@ -1,0 +1,6 @@
+LEY 13534
+COMPUTO DE SERVICIOS DEL PERSONAL QUE DESEMPEÃ‘A TAREAS EN LA ANTARTIDA ARGENTINA.
+BUENOS AIRES, 15 de julio de 1949
+El Senado y la CÃ¡mara de Diputados de la NaciÃ³n Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
