@@ -1,0 +1,8 @@
+Ley 20.147
+CREACION DEL FONDO DE RESERVA DEL REGIMEN NACIONAL DE JUBILACIONES Y PENSIONES.
+BUENOS AIRES, 8 de febrero de 1973
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
+I
