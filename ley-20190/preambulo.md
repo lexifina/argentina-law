@@ -1,0 +1,7 @@
+Ley 20.190
+AUTORIZACION Y FISCALIZACION DE LOS FONDOS COMUNES DE INVERSION.
+BUENOS AIRES, 28 de febrero de 1973
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA
+DE LEY:
