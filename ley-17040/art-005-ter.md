@@ -1,0 +1,3 @@
+Artículo 5º ter. — Será reprimido con prisión de uno a tres años e inhabilitación especial de tres a diez años para actuar ante los organismos previsionales, el que se arrogare o ejerciere las funciones de gestor a que se refiere el artículo 2º sin estar habilitado como tal por la Secretaría de Estado de Seguridad Social.
+Será reprimido con prisión de uno a seis años el apoderado que falseare la declaración jurada concerniente a su parentesco con el afiliado o derechohabiente, si con motivo del ejercicio del mandato resultare perjuicio para el poderdante.
+(Artículo incorporado por art. 1º de la Ley Nº 21389, B.O. 20/08/1976)
