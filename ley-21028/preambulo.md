@@ -1,0 +1,7 @@
+CONVENIOS INTERNACIONALES
+LEY Nº 21.028
+Apruébase un convenio de seguridad social.
+Sancionada: Septiembre 4 de 1975.
+Promulgada de hecho: Septiembre 25 de 1975.
+POR CUANTO:
+EL SENADO Y CÁMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE LEY:
