@@ -1,0 +1,11 @@
+# DNU 104/2003: DECRETOS 2355/92 Y 621/98 - PRORROGA DE EFECTOS
+
+PRORROGASE, CON CARACTER DE EXCEPCION, LA EXCLUSION DE LA PROHIBICION CONTENIDA EN EL ARTICULO 107 DE LA LEY NRO. 22.285, ESTABLECIDA POR LOS DECRETOS NROS. 2355/92 Y 621/98, PARA LAS EMISORAS PERTENECIENTES A LAS UNIVERSIDADES NACIONALES, AL GOBIERNO DE LA CIUDAD AUTONOMA DE BUENOS AIRES, A LAS PROVINCIAS Y A LAS MUNICIPALIDADES.
+
+Sancionada: 2003-01-20 · Boletín Oficial: 2003-01-24 (N° 30075) · InfoLEG id 81713
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2003-02-02 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/80000-84999/81713/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
