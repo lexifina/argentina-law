@@ -1,0 +1,45 @@
+Ministerio de Agricultura
+LEY NÂº 11.742 â€” Sobre construcciÃ³n de una red de elevadores de granos.
+ArtÃ­culo 1.Âº â€” AutorÃ­zase la construcciÃ³n de una red de elevadores de campaÃ±a y terminales, para la limpieza, desecaciÃ³n y almacenamiento de los granos e instalaciones de desgrane donde se juzgue conveniente. Esta ley de elevadores funcionarÃ¡ como servicio pÃºblico.
+Art. 2.Âº â€” Dentro de los ciento ochenta dÃ­as de promulgada la presente ley, el Poder Ejecutivo, estudiarÃ¡, y
+a) DeterminarÃ¡ la ubicaciÃ³n, el tipo y la capacidad de los elevadores a construirse, teniendo en cuenta las vÃ­as de comunicaciÃ³n, puertos y las necesidades actuales y futuras de la producciÃ³n en las distintas zonas del paÃ­s.
+b) ConfeccionarÃ¡ los planos generales y de detalle de la red de elevadores y las especificaciones del pliego de condiciones de la licitaciÃ³n.
+A los efectos de lo dispuesto en los incisos anteriores, el Poder Ejecutivo requerirÃ¡ los servicios de personas y tÃ©cnicos especializados de reconocida capacidad y experiencia.
+Art. 3.Âº â€” CrÃ©ase la DirecciÃ³n Nacional de Elevadores de Granos que funcionarÃ¡ como entidad autÃ³noma y estarÃ¡ integrada por siete miembros nombrados por el Poder Ejecutivo con acuerdo del Senado.
+El Presidente y un vocal representarÃ¡n al Poder Ejecutivo y los otros cinco:.a los bancos oficiales y particulares que acuerden prÃ©stamos agrarios, a las asociaciones gremiales agrarias, a las cooperativas agrÃ­colas inscriptas en los registros del Ministerio de Agricultura, a las bolsas de cereales y a las empresas ferroviarias.
+Las designaciones de estos cinco Ãºltimos vocales se harÃ¡n por el Poder Ejecutivo a propuesta en terna de las entidades mencionadas en el pÃ¡rrafo anterior.
+Art. 4.Âº â€” Los miembros de la DirecciÃ³n Nacional de Elevadores de Granos, durarÃ¡n cuatro aÃ±os en sus funciones, podrÃ¡n ser reelectos y se renovarÃ¡n por mitades cada dos aÃ±os y por sorteo la primera vez, excepto el Presidente.
+La remuneraciÃ³n del Presidente serÃ¡ de dos mil pesos moneda nacional, mensuales y las de los vocales de cinco mil pesos moneda nacional, mensuales, que se prorratearÃ¡n entre ellos en proporciÃ³n a su asistencia a la sesiones.
+Art. 5Âº â€” Durante el desempeÃ±o de sus cargos, el Presidente y el vocal que representan al Poder Ejecutivo, asÃ­ como el que represente a los bancos oficiales y particulares que acuerden prÃ©stamos agrarios, no podrÃ¡n intervenir en el comercio, almacenaje o transporte de granos. Los miembros dedicarÃ¡n todo su tiempo al cumplimiento de sus deberes con arreglo a esta ley y no aceptarÃ¡n ni desempeÃ±arÃ¡n ninguna otra funciÃ³n ni empleo nacional, provincial o municipal o jubilaciÃ³n nacional, provincial o municipal.
+Art. 6Âº â€” La DirecciÃ³n Nacional de Elevadores de Granos elevarÃ¡ anualmente el presupuesto para su aprobaciÃ³n al Poder Ejecutivo, pudiendo Ã©ste, antes de remitirlo al H. Congreso, aprobarlo con modificaciones que no constituyan aumentos. Hasta tanto se apruebe, quedarÃ¡ en vigencia el anterior.
+Art. 7Âº â€” La DirecciÃ³n Nacional de Elevadores de Granos, tendrÃ¡ las siguientes atribuciones y deberes:
+a) Administrar la red de elevadores;
+b) Fijar las normas de funcionamiento de los elevadores;
+c) Asegurar directamente o mediante convenios con compaÃ±Ã­as responsables y acreditadas, sus propias instalaciones y los productos que se reciban en los elevadores;
+d) Arrendar los elevadores con sujeciÃ³n a las disposiciones de esta ley y de su decreto reglamentario, dando preferencia a las asociaciones de agricultores o cooperativas inscriptas en los registros del Ministerio de Agricultura. Si el arriendo fuese otorgado a una empresa privada, Ã©sta no podrÃ¡ comerciar en cereales directa ni indirectamente, so pena de rescisiÃ³n del contrato y sin derecho a ser indemnizada;
+e) Autorizar la construcciÃ³n de elevadores locales y terminales, teniendo en cuenta los intereses de la zona y los generales y siempre que funcionen como servicio pÃºblico, sÃ³lo almacenen granos de terceros, cobren las tarifas de los elevadores oficiales y se sometan a la DirecciÃ³n Nacional de Elevadores de Granos y reglamentos que expida.
+Art. 8Âº â€” Las tarifas serÃ¡n ajustadas de modo que le promedio de los elevadores costee el interÃ©s y la amortizaciÃ³n de los tÃ­tulos emitidos para su construcciÃ³n y funcionamiento inicial; la renovaciÃ³n de sus instalaciones, teniendo en cuenta la duraciÃ³n probable de los edificios y maquinarias, los gastos generales y la creaciÃ³n de un fondo de reserva. Se separarÃ¡n en cuentas especiales los fondos para el pago del servicio de los tÃ­tulos, los fondos de renovaciÃ³n y los de reserva, no pudiendo, bajo responsabilidad personal de los directores, emplearse para otros fines.
+Art. 9Âº â€” Para proceder al funcionamiento de los elevadores en su perÃ­odo inicial y al pago de su construcciÃ³n, el Poder Ejecutivo podrÃ¡ emitir, por series sucesivas, hasta la suma de cien millones de pesos, tÃ­tulos de deuda interna o externa de la NaciÃ³n, a un interÃ©s no mayor de seis por ciento y de una amortizaciÃ³n de uno por ciento anual acumulativa, pagaderos por sorteo a la par, cuando la cotizaciÃ³n sea a la par o arriba de Ã©lla y por licitaciÃ³n cuando estuviesen debajo de la par; pudiendo aumentarse el fondo amortizante si el Poder Ejecutivo lo considerase conveniente.
+Los tÃ­tulos de este emprÃ©stito se colocarÃ¡n al tipo de plaza libre de comisiÃ³n y gastos y estarÃ¡n exentos de todo impuesto nacional.
+Art. 10. â€” De acuerdo con los planos y pliegos de condiciones confeccionados en virtud de lo dispuesto en el artÃ­culo 2Âº de la presente ley, el Poder Ejecutivo llamarÃ¡ a licitaciÃ³n pÃºblica en el paÃ­s y en el extranjero para contratar la construcciÃ³n total o parcial de la red conforme a las leyes de contabilidad y de obras pÃºblicas de la NaciÃ³n.
+Los elevadores deberÃ¡n ser entregados con maquinarias y en estado de funcionamiento inmediato, debiendo durante el primer aÃ±o las firmas constructoras encargarse, a su costa de la direcciÃ³n tÃ©cnica de su funcionamiento.
+SerÃ¡ obligaciÃ³n de los constructores recibir en pago tÃ­tulos cuya emisiÃ³n se autoriza por el artÃ­culo 9.Âº de esta ley y serÃ¡n preferidos, en igualdad de condiciones, los que acepten recibirlos a un tipo mayor.
+Art. 11.â€” Los constructores no podrÃ¡n transferir la licitaciÃ³n adjudicada ni asociarse con otros para la construcciÃ³n sin autorizaciÃ³n previa del Poder Ejecutivo. DeberÃ¡n constituir domicilio en la Capital Federal y aceptar en todos los casos, la jurisdicciÃ³n de los tribunales argentinos.
+Art. 12Âº. â€” El Poder Ejecutivo fijarÃ¡ las multas en que incurrieran los constructores por falta de entrega de las obras en el plazo acordado.
+La construcciÃ³n se harÃ¡ de modo tal que un conjunto de elevadores de campaÃ±a con su correspondencia terminal, puedan entrar en funcionamiento al mismo tiempo.
+Art. 13.â€” La red de elevadores cuya construcciÃ³n se autoriza por la presente ley, deberÃ¡ estar totalmente construÃ­da dentro del plazo de cinco aÃ±os a contar desde la fecha de su promulgaciÃ³n.
+Art. 14.â€” Para la ejecuciÃ³n de esta ley, el Poder Ejecutivo podrÃ¡ adquirir, mediante compra directa o expropiar, los terrenos necesarios en cualquier parte del paÃ­s, a cuyo efecto se declaren de utilidad pÃºblica los que fueren necesarios para la construcciÃ³n de elevadores y sus dependencias.
+PodrÃ¡ tambiÃ©n comprar ad-referÃ©ndum del Congreso o expropiar, de acuerdo con las leyes vigentes, cualquiera de los elevadores existentes en el paÃ­s, hasta el cumplimiento total de este ley, si hay conveniencia en utilizarlos como parte integrante de la red o construir.
+DeclÃ¡ranse de utilidad pÃºblica los elevadores mencionados en el pÃ¡rrafo anterior.
+Art. 15. â€” Los elevadores existentes podrÃ¡n inscribirse como 'pÃºblicos', a condiciÃ³n de que almacenen sÃ³lo granos de terceros, cobren las tarifas de los elevadores oficiales y se sometan a la inspecciÃ³n de la DirecciÃ³n Nacional de Elevadores de Granos y a los reglamentos que Ã©sta expida.
+Art. 16. â€” Los materiales que sea necesario introducir para la construcciÃ³n de los elevadores y sus dependencias o para funcionamiento, no pagarÃ¡n derechos de importaciÃ³n.
+Los materiales y maquinarias que se empleen en la construcciÃ³n y funcionamiento de los elevadores, serÃ¡n transportados por los ferrocarriles a las tarifas que se cobren por el transporte de los materiales del Estado.
+Art. 17. â€” Las sumas que demanden los estudios, determinaciones y confecciÃ³n de planos y pliego de condiciones ordenadas por el artÃ­culo 2Âº, se harÃ¡n de rentas generales, con imputaciÃ³n a esta ley.
+Art. 18. â€” DerÃ³ganse todas las disposiciones que se opongan a la presente ley.
+Art. 19. â€” ComunÃ­quese al Poder Ejecutivo.
+Dada en la Sala de Sesiones del Congreso Argentino, en Buenos Aires, a veintiocho dÃ­as del mes de Septiembre del aÃ±o mil novecientos treinta y tres.
+R. PatrÃ³n Costas
+Juan F. Caiferata
+Gustavo Figueroa
+David Zambrano
+Registrada bajo el NÂº 11.742
