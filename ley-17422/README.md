@@ -1,0 +1,11 @@
+# Ley 17.422: MERCADO CENTRAL DE BUENOS AIRES
+
+RATIFICACION DEL CONVENIO FIRMADOS POR LOS SEÑORES MINISTRO DEL INTERIOR Y DE ECONOMIA Y TRABAJO CON EL SEÑOR GOBERNADOR DE LA PROVINCIA DE BUENOS AIRES Y EL SEÑOR INTENDENTE MUNICIPAL DE LA CIUDAD DE BUENOS AIRES POR EL QUE SE CREA LA CORPORACION DEL MERCADO CENTRAL DE BUENOS AIRES Y EL ESTATUTO ANEXO AL MISMO QUE REGLA SU FUNCIONAMIENTO.
+
+Sancionada: 1967-09-05 · Boletín Oficial: 1967-09-14 (N° 21272) · InfoLEG id 17692
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1967-09-23 | <https://www.argentina.gob.ar/normativa/nacional/17692/texto> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
