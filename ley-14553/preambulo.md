@@ -1,0 +1,6 @@
+Ley 14.553
+ASIGNACION AL MINISTERIO DE EDUCACION Y JUSTICIA DE RECURSOS PARA CONSTRUCCIONES ESCOLARES.
+BUENOS AIRES, 30 de septiembre de 1958
+El Senado y la CÃ¡mara de diputados de la NaciÃ³n Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
