@@ -1,0 +1,11 @@
+# Ley 25.081: TRANFERENCIA (MUNICIPALIDAD DE TRELEW)
+
+TRANSFIERESE EL DOMINIO Y/O LOS DERECHOS QUE TENGA EL ESTADO NACIONAL (DIRECCION DE VIALIDAD) SOBRE DETERMINADAS FRACCIONES DE TERRENO, A LA MUNICIPALIDAD DE TRELEW, CUYO DESTINO SERA LA CONSTRUCCION DE EXCLUSIVA DE UN PLAN DE VIVIENDAS PARA LOS AFILIADOS AL SINDICATO DEL PERSONAL DEL 13° DISTRITO DE VIALIDAD NACIONAL DE TRELEW.
+
+Sancionada: 1998-12-16 · Boletín Oficial: 1999-01-20 (N° 29067) · InfoLEG id 55601
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1999-01-29 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/55000-59999/55601/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
