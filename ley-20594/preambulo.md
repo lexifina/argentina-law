@@ -1,0 +1,8 @@
+PROVINCIAS
+LEY Nº 20.594
+Neuquén. Transferencia de tierras fiscales.
+Sancionada: Noviembre 29 de 1973.
+Promulgada: De hecho.
+POR CUANTO:
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE
+LEY:
