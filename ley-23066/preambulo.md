@@ -1,0 +1,7 @@
+LEY DE CORREOS
+LEY N° 23.066
+Sustitúyese el artículo 24 de la Ley de facto N° 20.216.
+Sancionada: Junio 6 de 1984.
+Promulgada: Junio 25 de 1984.
+EL SENADO Y CÁMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE
+LEY:
