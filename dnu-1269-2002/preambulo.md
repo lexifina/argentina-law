@@ -1,4 +1,3 @@
-Ir al texto actualizado
 SOCIEDADES COMERCIALES
 Decreto 1269/2002
 Disolución por pérdida o reducción del Capital Social. Suspéndese la aplicación del inciso 5 del artículo 94 y del artículo 206 de la Ley N° 19.550 (t.o. 1984) y sus modificatorias. Modificación del artículo 10 de la Ley N° 23.928 y sus modificatorias.
