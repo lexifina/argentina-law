@@ -1,0 +1,7 @@
+CODIGO PENAL
+LEY N° 23.487
+Introdúcense modificaciones.
+Sancionada: Octubre 31 de 1986.
+Promulgada: Noviembre 25 de 1986.
+EL SENADO Y CÁMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE
+LEY:
