@@ -1,0 +1,11 @@
+# DNU 683/2004: HABER MINIMO MENSUAL AUMENTO
+
+ESTABLECESE EL HABER MINIMO DE CADA BENEFICIO CORRESPONDIENTE A LAS PRESTACIONES A CARGO DEL REGIMEN PREVISIONAL PUBLICO DEL SISTEMA INTEGRADO DE JUBILACIONES Y PENSIONES EN LA SUMA DE PESOS DOSCIENTOS SESENTA ($ 260) MENSUALES, A PARTIR DEL 1º DE JUNIO DE 2004 Y EN LA SUMA DE PESOS DOSCIENTOS OCHENTA ($ 280) MENSUALES, A PARTIR DEL 1º DE SETIEMBRE DE 2004.
+
+Sancionada: 2004-05-31 · Boletín Oficial: 2004-06-02 (N° 30413) · InfoLEG id 95454
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2004-06-11 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/95000-99999/95454/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
