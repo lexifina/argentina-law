@@ -1,0 +1,11 @@
+# Ley 25.325: INSTITUTO NACIONAL DE ASUNTOS INDIGENAS
+
+TRANSFIERESE AL INSTITUTO NACIONAL DE ASUNTOS INDIGENAS EL DOMINIO DEL SOLAR DE UN INMUEBLE PROPIEDAD DEL ESTADO NACIONAL UBICADO EN LA CIUDAD DE RIO GRANDE, PARA SU POSTERIOR ADJUDICACION A LA COMUNIDAD INDIGENA DEL PUEBLO SHELK NAM (ONA) 'RAFAELA ISHTON' DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR.
+
+Sancionada: 2000-09-13 · Boletín Oficial: 2000-10-11 (N° 29502) · InfoLEG id 64557
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2000-10-20 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64557/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
