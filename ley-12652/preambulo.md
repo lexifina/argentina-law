@@ -1,0 +1,6 @@
+Ley 12.652
+CAMBIO DE CATEGORIA DE LA REPRESENTACION DIPLOMATICA PERMANENTE ANTE EL GOBIERNO DE JAPON.
+BUENOS AIRES, 24 de septiembre de 1940
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
