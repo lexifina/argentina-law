@@ -1,0 +1,7 @@
+LEY Nº 20.556
+Se sustituyen artículos de la llamada ley 18.694
+Sancionada: Octubre 31 de 1973.
+Promulgada: Noviembre 19 de 1973.
+POR CUANTO:
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA
+REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE LEY:
