@@ -1,0 +1,19 @@
+ADMINISTRACION PUBLICA NACIONAL
+Decreto 455/99
+Dispónense ajustes para gastos corrientes y de capital de distintas Jurisdicciones y Entidades, a fin de racionalizar y disminuir el gasto público.
+Bs. As., 29/4/99
+VISTO el Presupuesto General de la Administración Nacional para el ejercicio de 1999 aprobado por la Ley Nº 25.064 y distribuido por la Decisión Administrativa Nº 1 del 4 de enero de 1999, y
+CONSIDERANDO:
+Que la actual situación de incertidumbre en los mercados financieros internacionales está provocando una retracción en nuestra economía y como consecuencia de ello la estimación de los recursos previstos en la Ley citada en el Visto se verá afectada, resultando necesario la adopción de medidas excepcionales que permitan paliar esta situación.
+Que una de las medidas a adoptar será mediante una rebaja de los créditos presupuestarios vigentes que neutralice parcialmente la menor percepción de los recursos, no comprometiendo de manera significativa los objetivos básicos tenidos en cuenta en la elaboración del presupuesto.
+Que como complemento a lo expresado en el considerando anterior, la caída de los recursos previstos originalmente y la atención de necesidades de imprescindible cumplimiento, tales como el pago de pasividades obliga a alterar el resultado financiero establecido en la Ley de Presupuesto, incrementando la autorización de endeudamiento para hacer frente al mismo.
+Que asimismo resulta necesario adoptar otras medidas que procuren la racionalización y disminución del gasto público, ya sea reduciendo puntualmente algunas partidas o no permitiendo su incremento por intermedio de la financiación por una mayor recaudación de recursos con afectación específica o propios.
+Que por otra parte y a efectos de minimizar el impacto de la crisis en las disponibilidades del TESORO NACIONAL, corresponde establecer afectaciones sobre la recaudación de gravámenes originados en leyes especiales con el objeto de que su producido se mantenga en una cuenta indisponible o su inversión en un título del TESORO NACIONAL sin afectar el destino que dichos gravámenes tienen, en especial los referidos a las Provincias.
+Que con similar propósito resulta procedente establecer que el pago de las retroactividades de las jubilaciones y pensiones a cargo de la ADMINISTRACION NACIONAL DE LA SEGURIDAD SOCIAL dependiente de la SECRETARIA DE SEGURIDAD SOCIAL del MINISTERIO DE TRABAJO Y SEGURIDAD SOCIAL, liquidadas a partir de la vigencia del presente Decreto, deberán ser efectivizadas en el ejercicio fiscal del año 2000.
+Que dada la necesidad de resolver el pago de las deudas que mantiene la SECRETARIA DE DESARROLLO SOCIAL de la PRESIDENCIA DE LA NACION con el INSTITUTO NACIONAL DE SERVICIOS SOCIALES PARA JUBILADOS Y PENSIONADOS, referidos a la regularización de la prestación y financiamiento de la cobertura médico-asistencial y social de pensiones no contributivas, se dispone su cancelación mediante la utilización de BONOS DE CONSOLIDACION en Moneda Nacional, Tercera Serie emitidos de acuerdo con el Decreto Nº 1318 del 6 de noviembre de 1998.
+Que la postergación del pago de la garantía al FONDO NACIONAL DE LA VIVIENDA (FONAVI) y la afectación de fondos con destino específico no significan de manera alguna modificación tributaria ni cambios en su asignación en razón de que las medidas que se adoptan constituyen una inmovilización transitoria de dichos fondos.
+Que atento a las urgencias en resolver la situación de emergencia fiscal por la que atraviesa nuestro país, resulta imperioso la adopción de las medidas proyectadas, configurando una circunstancia excepcional que hace imposible seguir los trámites ordinarios previstos por la CONSTITUCION NACIONAL para la sanción de las Leyes.
+Que el presente se dicta en uso de las atribuciones emergentes del artículo 99, inciso 3 de la CONTITUCION NACIONAL.
+Por ello,
+EL PRESIDENTE DE LA NACION ARGENTINA EN ACUERDO GENERAL DE MINISTROS
+DECRETA:
