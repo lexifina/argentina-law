@@ -1,0 +1,11 @@
+# Ley 25.963: PAGOS PRESTACIONES ASISTENCIALES
+
+ESTABLECESE LA INEMBARGABILIDAD DE LAS SUMAS DE DINERO QUE SE PERCIBAN EN CONCEPTO DE PAGOS DE PRESTACIONES DE CARACTER ASISTENCIAL, TALES COMO SUBSIDIOS, AYUDAS, CONTRIBUCIONES O CONTRA PRESTACIONES NO REMUNERATIVAS POR PARTICIPACION EN PLANES SOCIALES, BECAS Y PASANTIAS. EXCEPCIONES.
+
+Sancionada: 2004-11-17 · Boletín Oficial: 2004-12-03 (N° 30541) · InfoLEG id 101629
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2004-12-12 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/100000-104999/101629/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
