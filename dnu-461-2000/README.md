@@ -1,0 +1,11 @@
+# DNU 461/2000: TRABAJADORES - REDUCCION DE RETRIBUCIONES
+
+REDUCENSE LAS RETRIBUCIONES BRUTAS TOTALES Y EL SUELDO ANUAL COMPLEMENTARIO DEL PERSONAL DE LOS ENTES PUBLICOS NO ESTATALES QUE SE ENCUENTRAN INTERVENIDOS POR EL ESTADO NACIONAL Y QUE RECIBAN PARA SU FUNCIONAMIENTO APORTES DEL TESORO NACIONAL, CON EL ALCANCE DISPUESTO EN EL DECRETO NRO. 430/2000.
+
+Sancionada: 2000-06-08 · Boletín Oficial: 2000-06-14 (N° 29419) · InfoLEG id 63287
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2000-06-23 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/63287/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
