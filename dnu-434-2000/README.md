@@ -1,0 +1,11 @@
+# DNU 434/2000: EVASION - MEDIDAS PARA COMBATIRLA
+
+ADOPTANSE DIVERSAS MEDIDAS TENDIENTES A CORREGIR EL ELEVADO DEFICIT FISCAL Y LOS ALTOS NIVELES DE EVASION. LIMITACION A LAS TRANSACCIONES EN DINERO EN EFECTIVO. INSCRIPCION EN REGISTROS PUBLICOS. SISTEMA DE MEDICION DE PRODUCCION PRIMARIA. IMPUESTO SOBRE LOS COMBUSTIBLES LIQUIDOS Y EL GAS NATURAL.
+
+Sancionada: 2000-05-29 · Boletín Oficial: 2000-06-01 (N° 29410) · InfoLEG id 63197
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2000-06-02 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/63197/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
