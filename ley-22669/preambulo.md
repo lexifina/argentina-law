@@ -1,0 +1,7 @@
+FONDO NACIONAL DE LA VIVIENDA
+LEY Nº 22.669
+Amplíase el régimen de viviendas de servicio previsto en el artículo 28 de la Ley Nº 21.581, en lo que a las Provincias de Santa Cruz y La Pampa concierne, de modo que alcance a viviendas construidas o en construcción.
+Buenos Aires, 4 de noviembre de 1982.
+EN uso de las atribuciones conferidas por el artículo 5º del Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA DE
+LEY:
