@@ -1,0 +1,11 @@
+# Ley 25.797: OCUPANTES - INSCRIPCION REGISTRAL -10 AÑOS
+
+SUSTITUYESE EL TEXTO DEL ARTICULO 8° DE LA LEY N° 24.374, MEDIANTE LA CUAL SE ESTABLECIO UN REGIMEN DE REGULARIZACION DOMINIAL EN FAVOR DE OCUPANTES QUE ACREDITEN LA POSESION PUBLICA PACIFICA Y CONTINUADA, DURANTE UN DETERMINADO PLAZO, DE INMUEBLES URBANOS QUE TENGAN COMO DESTINO PRINCIPAL EL DE CASA HABITACION UNICA Y PERMANENTE.
+
+Sancionada: 2003-10-29 · Boletín Oficial: 2003-11-18 (N° 30279) · InfoLEG id 90294
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2003-11-27 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/90294/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
