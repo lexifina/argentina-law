@@ -3,4 +3,3 @@ J. A. ALLENDE
 S. N. BUSACCA
 Rafael A. Laborda
 Alberto L. Rocamora
-— Registrada bajo el Nº 20.545—
