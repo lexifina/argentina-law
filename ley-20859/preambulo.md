@@ -1,0 +1,10 @@
+PROFESIONALES
+LEY Nº 20.859
+Calígrafos Públicos. Sustitúyense artículos de la ley 20.243.
+Sancionada: Septiembre 30 de 1974.
+Promulgada: Octubre 25 de 1974.
+POR CUANTO
+EL SENADO Y CAMARA DE DIPUTADOS
+DE LA NACION ARGENTINA
+REUNIDOS EN CONGRESO, ETC,
+SANCIONAN CON FUERZA DE LEY:
