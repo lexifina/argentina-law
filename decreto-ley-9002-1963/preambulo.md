@@ -1,0 +1,5 @@
+Decreto Ley 9.002/63
+EXENCION DE DERECHOS DE IMPORTACION PARA OBRAS DE ARTE.
+BUENOS AIRES, 9 de octubre de 1963
+El presidente de la Nación Argentina
+DECRETA CON FUERZA DE LEY:
