@@ -1,0 +1,7 @@
+Decreto Ley 8.986/45
+REGIMEN ESPECIAL DE TRABAJO PARA PERSONAL DE RADIOTELEGRAFIA, TELEGRAFIA Y CABLEGRAFIA.
+BUENOS AIRES, 25 de abril de 1945
+Por ello, el Presidente de la Nación Argentina,
+Decreta:
+CAPITULO I
+Profilaxis
