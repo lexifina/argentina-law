@@ -1,0 +1,11 @@
+# Ley 24.668: CONVENIOS DE GINEBRA 1949 - PROTOCOLO ADICIONAL
+
+RECONOCESE LA COMPETENCIA DE LA COMISION INTERNACIONAL DE ENCUESTA EN LOS TERMINOS DEL ART. 90 DEL PROTOCOLO ADICIONAL A LOS CONVENIOS DE GINEBRA DEL 12 DE AGOSTO DE 1949, RELATIVO A LA PROTECCION DE ALS VICTIMAS DE LOS CONFLICTOS ARMADOS INTERNACIONALES - (PROTOCOLO I), ADOPTADO EN GINEBRA - CONFEDERACION HELVETICA- EL 10 DE JUNIO DE 1977.
+
+Sancionada: 1996-07-03 · Boletín Oficial: 1996-08-06 (N° 28451) · InfoLEG id 38420
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1996-08-15 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/35000-39999/38420/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
