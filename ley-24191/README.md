@@ -1,0 +1,11 @@
+# Ley 24.191: EJERCICIO 1993 - SU APROBACION
+
+APRUEBASE EL PRESUPUESTO GENERAL DE GASTOS Y CALCULO DE RECURSOS DE LA ADMINISTRACION NACIONAL PARA EL EJERCICIO 1993. PROMULGADA POR DEC. 2625 DEL 29-12-92. MANUAL DE CLASIFICACIONES PRESUPUESTARIAS PARA EL SECTOR PUBLICO NACIONAL (AR. 1157). LEY DEPRESUPUESTO GENERAL DE GASTOS Y CALCULO DE RECURSOS DE LA ADMINISTRACION NACIONAL (AR. 1157 BIS).
+
+Sancionada: 1992-12-22 · Boletín Oficial: 1992-12-30 (N° 27545) · InfoLEG id 589
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1993-01-08 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/589/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
