@@ -1,0 +1,7 @@
+Ley 20.204
+CREACION DE LA UNIVERSIDAD NACIONAL DEL NOROESTE DE LA PROVINCIA DE BUENOS AIRES.
+BUENOS AIRES, 9 de marzo de 1973
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina.
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
