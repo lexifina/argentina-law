@@ -1,0 +1,4 @@
+PROVINCIAS
+Mendoza.Intervención y designación de Interventor.
+Sancionada: Agosto 9 de 1974.Promulgada: Agosto 13 de 1974.
+POR CUANTO:EL SENADO Y CÁMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE LEY:
