@@ -1,0 +1,11 @@
+# Ley 22.356: CONVENIO DE TRANSFERENCIA - PROVINCIA SANTA FE
+
+APRUEBASE EL CONVENIO DE TRANSFERENCIA A LA PROVINCIA DE SANTA FE DEL POLICLINICO ESCUELA 'GRANADERO BAIGORRIA', Y DEL 'HOSPITAL NACIONAL CENTENARIO', ENTRE EL MINISTERIO DE BIENESTAR SOCIAL DE LA PROVINCIA DE SANTA FE, LA SECRETARIA DE ESTADO DE SALUD PUBLICA DE LA NACION Y LA UNIVERSIDAD NACIONAL DE ROSARIO.
+
+Sancionada: 1980-12-19 · Boletín Oficial: 1980-12-30 (N° 24575) · InfoLEG id 304145
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1981-01-08 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/300000-304999/304145/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
