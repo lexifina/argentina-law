@@ -1,0 +1,8 @@
+PREVISION SOCIAL
+Prórroga de pensiones graciables.
+Sancionada: 28 de agosto de 1974.
+Promulgada: de hecho.
+LEY N° 20.728
+POR CUANTO:
+EL SENADO Y CÁMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA, REUNIDOS EN CONGRESO, ETC.,
+SANCIONAN CON FUERZA DE LEY:
