@@ -1,0 +1,11 @@
+# DNU 180/1999: CONSEJO NACIONAL DEL MENOR Y LA FAMILIA
+
+MODIFICANSE LAS CUOTAS DE COMPROMISO PARA EL CUARTO TRIMESTRE Y DE DEVENGADO PRESUPUESTARIO PARA DICIEMBRE DE 1999, EN RELACION CON LA JURISDICCION 20, PRESIDENCIA DE LA NACION, SERVICIO 111, CONSEJO NACIONAL DEL MENOR Y LA FAMILIA, A FIN DE ATENDER NECESIDADES IMPOSTERGABLES A CARGO DEL ESTADO NACIONAL.
+
+Sancionada: 1999-12-30 · Boletín Oficial: 2000-01-05 (N° 29308) · InfoLEG id 61855
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2000-01-14 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/61855/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
