@@ -1,0 +1,4 @@
+ARTICULO 14 bis
+(1) En lo que se refiere a las obras de arte originales y a los manuscritos originales de escritores y compositores, el autor -o, despuÃ©s de su muerte, las personas o instituciones a las cuales la legislaciÃ³n nacional reconozca autoridad- goza del derecho inalienable de recibir una participaciÃ³n en las ventas de la obra, despuÃ©s de la primera cesiÃ³n de la misma por el autor.
+(2) La protecciÃ³n prevista en el parÃ¡grafo que antecede podrÃ¡ reclamarse en cada paÃ­s de la UniÃ³n sÃ³lo cuando la legislaciÃ³n nacional del autor admita protecciÃ³n y en la medida que le permita la legislaciÃ³n del paÃ­s donde se reclame dicha protecciÃ³n.
+(3) El procedimiento para percibir las tasas de la participaciÃ³n y el monto de las mismas serÃ¡n estipulados por cada legislaciÃ³n nacional.
