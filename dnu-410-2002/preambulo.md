@@ -1,4 +1,3 @@
-Ir al texto actualizado.
 REORDENAMIENTO DEL SISTEMA FINANCIERO
 Decreto 410/2002
 Decreto N° 214/2002. Establécense las operaciones que no se encuentran incluidas en la conversión a Pesos dispuesta por el artículo 1°. Préstamos interfinancieros. Certificados de Crédito Fiscal y de Ejercicio de Opción Impositiva. Contratos y relaciones jurídicas. Sociedades Gerentes de Fondos Comunes de Inversión. Alcances. Vigencia.
