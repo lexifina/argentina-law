@@ -1,0 +1,8 @@
+LEY DE SEMILLAS Y CREACIONES FITOGENETICAS
+Ley Nº 20.247
+Bs. As., 30/3/73
+En uso de las atribuciones conferidas por el artículo 5, del Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA DE LEY:
+LEY DE SEMILLAS Y CREACIONES FITOGENETICAS
+CAPITULO I
+Generalidades
