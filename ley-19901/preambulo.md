@@ -1,0 +1,7 @@
+Ley 19.901
+HABER ANUAL COMPLEMENTARIO DEL PERSONAL MILITAR EN RETIRO.
+BUENOS AIRES, 20 de octubre de 1972
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA
+DE LEY:
