@@ -1,0 +1,7 @@
+Ley 19.041
+DELEGACION DE FUNCIONES AL COMANDANTE EN JEFE DEL EJERCITO.
+BUENOS AIRES, 18 de mayo de 1971
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
