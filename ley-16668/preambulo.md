@@ -1,0 +1,6 @@
+Ley 16.668
+OBLIGATORIEDAD DE LA OBTENCION DEL CERTIFICADO PRENUPCIAL PARA LOS CONTRAYENTES FEMENINOS
+BUENOS AIRES, 30 de junio de 1965
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY:
