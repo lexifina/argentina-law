@@ -1,0 +1,6 @@
+CONMEMORACIONES
+Ley N° 24.303
+Declárase el día 6 de diciembre "Día Nacional del Gaucho".
+Sancionada: Diciembre 15 de 1993.
+Promulgada: Diciembre 30 de 1993.
+El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley:
