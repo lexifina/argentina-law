@@ -1,0 +1,4 @@
+LEY 24.633
+Sancionada: Marzo 20 de 1996
+Promulgada de hacho: Abril 15 de 1996
+CIRCULACION INTERNACIONAL DE OBRAS DE ARTE
