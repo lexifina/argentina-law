@@ -1,0 +1,3 @@
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, EL DOCE DE MARZO DE DOS MIL TRES.
+EDUARDO O. CAMAÑO. — JOSE L. GIOJA. — Eduardo D. Rollano. — Juan C. Oyarzún.
+NOTA: Los textos en negrita fueron observados.
