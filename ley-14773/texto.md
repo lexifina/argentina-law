@@ -1,0 +1,21 @@
+ENERGIA Y COMBUSTIBLESÂ NACIONALIZACION
+Ley NÂ° 14.773
+EstarÃ¡ cargo de Y.P.F., Gas del Estado y Yacimientos CarbonÃ­feros Fiscales lo concerniente a hidrocarburos sÃ³lidos, lÃ­quidos y gaseosos, prohibiÃ©ndose el otorgamiento de nuevas concesiones.
+noviembre 10 de 1958.
+POR CUANTO:
+El Senado y CÃ¡mara de Diputados de la NaciÃ³n Argentina reunidos en Congreso, etc., sancionan con fuerza de
+LEY:
+ARTICULO1Â° - Los yacimientos de hidrocarburos sÃ³lidos, lÃ­quidos y gaseosos existentes en el territorio de la RepÃºblica Argentina y los de su plataforma submarina son bienes exclusivos, imprescriptibles e inalienables del Estado Nacional. Las Provincias en cuyo territorio se encuentren y el Territorio Nacional de Tierra del Fuego, AntÃ¡rtida Argentina e Islas del AtlÃ¡ntico Sur, tendrÃ¡n sobre su producido la participaciÃ³n que les corresponda de acuerdo con lo determinado por la presente ley.
+ARTICULO 2Â° - Las actividades del Estado nacional referentes al estudio, exploraciÃ³n, explotaciÃ³n, industrializaciÃ³n, transporte y comercializaciÃ³n de dichos hidrocarburos, estarÃ¡n cargo de Yacimientos PetrolÃ­feros Fiscales, Gas del Estado y Yacimientos CarbonÃ­feros Fiscales, que a tal efecto, gozarÃ¡n de plena autarquÃ­a, tendrÃ¡n las facultades determinadas en su rÃ©gimen orgÃ¡nico y ejercerÃ¡n sus atribuciones en todo el territorio nacional. Las provincias integrarÃ¡n los organismos directivos superiores de estas entidades.Â Â
+ARTICULO 3Â° - Los derechos existentes a favor de particulares al primero de mayo de 1958 sobre los yacimientos y actividades mencionados en los artÃ­culos anteriores, serÃ¡n respetados.
+ARTICULO 4Â° - Queda prohibido en todo el territorio nacional el otorgamiento de nuevas concesiones que recaigan sobre los yacimientos de hidrocarburos a que se refiere la presente ley, asÃ­ como tambiÃ©n la celebraciÃ³n de cualquier otro contrato, sea cual fuere su denominaciÃ³n, que contenga clÃ¡usulas lesivas de nuestra independencia econÃ³mica o que de cualquier modo pudiera gravitar en la autodeterminaciÃ³n de la NaciÃ³n.
+ARTICULO 5Â° - El Estado Nacional reconoce y garantiza a las provincias en cuyo territorio se encuentren yacimientos de hidrocarburos sÃ³lidos, lÃ­quidos o gaseosos, y al Territorio Nacional de Tierra de Fuego, AntÃ¡rtida Argentina e Islas del AtlÃ¡ntico Sur, una participaciÃ³n igual al 50%Â del producido neto de la explotaciÃ³n correspondiente. Esta explotaciÃ³n tendrÃ¡ vigencia hasta tanto Yacimientos PetrolÃ­feros Fiscales haya explorado suficientemente el territorio argentino, en cuya oportunidad podrÃ¡ aumentarse la misma por la pertinente reforma legislativa.
+ARTICULO 6Â° - Yacimientos PetrolÃ­feros Fiscales, Gas del Estado y Yacimientos CarbonÃ­feros Fiscales construirÃ¡n un fondo especial destinado a financiar el estudio y exploraciÃ³n de yacimientos de hidrocarburos en los territorios aÃºn no explorados.
+ARTICULO 7Â° - Los bienes y actividades de Yacimientos PetrolÃ­feros Fiscales, Gas del Estado y Yacimientos CarbonÃ­feros Fiscales quedan exentos de toda clase de gravÃ¡menes, impuestos y tasas de carÃ¡cter nacional, provincial, y municipal, actuales y futuros. Laa contribuciones de mejoras por obras efectivamente realizadas y las tasas retributivas de servicios realmente prestados no estÃ¡n comprendidas en la exenciÃ³n.
+ARTICULO 8Â° - DeclÃ¡rase de urgente necesidad nacional el aumento de la produciÃ³n de hidrocarburos y de sus dervados, a los fines del autoabastecimiento del paÃ­s. Las inversiones destinadas a ese objeto tendrÃ¡n prioridad en la aplicaciÃ³n de los recursos del Eestado.
+ARTICULO 9Â° - Hasta tanto la liquidaciÃ³n del 50% sobre la explotaciÃ³n a que se refiere el artÃ­culo 5Â° alcance un monto igual al que perciben las provincias, conforme al rÃ©gimen legal vigente a la fecha de la promulgaciÃ³n de la presente ley, Yacimientos PetrolÃ­feros Fiscales continuarÃ¡ abonÃ¡ndoles la regalÃ­a del 12% del producto bruto, la que nunca podrÃ¡ ser inferior a la liquidaciÃ³n resultante de este porcentaje.
+ARTICULO 10. - ComunÃ­quese al Poder Ejecutivo.
+Dada en la Sala de Sesiones del Congreso Argentino, en Buenos Aires, a 10 de noviembre de 1958.
+Â J. M. GUIDO Â Â Â Â Â Â F.Â F.Â MONJARDIN
+Â Luis A. ViscayÂ Â Â Â Â Â Â Â Eduardo T. Oliver
+Registrada bajo el nÃºmero 14.773
