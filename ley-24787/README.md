@@ -1,0 +1,11 @@
+# Ley 24.787: COMPRAS TELEFONICAS
+
+OFERTA DE BIENES Y SERVICIOS POR SISTEMA DE COMPRAS TELEFONICAS, POR CATALOGOS O POR CORREOS. INCUMPLIMIENTO DE OFERTA O DEL CONTRATO POR EL PROVEEDOR. EMPRESAS PRESTATARIAS DE SERVICIOS PUBLICOS DOMICILIARIOS. FACTURACION Y DEUDAS PENDIENTES. MODIFICANSE LOS ARTS. 8, 10, 25 Y 30 DE LA LEY 24240. PROMULGADA PARCIALMENTE POR DECRETO 270 DEL 26/3/97.
+
+Sancionada: 1997-03-05 · Boletín Oficial: 1997-04-02 (N° 28617) · InfoLEG id 42463
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1997-04-11 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/40000-44999/42463/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
