@@ -1,0 +1,11 @@
+# Ley 25.335: HABITAT DE AVES ACUATICAS
+
+APRUEBANSE LAS ENMIENDAS A LA CONVENCION RELATIVA A LOS HUMEDALES DE IMPORTANCIA INTERNACIONAL ESPECIALMENTE COMO HABITAT DE AVES ACUATICAS, RAMSAR 1971, ADOPTADAS POR LA CONFERENCIA EXTRAORDINARIA DE LAS PARTES CONTRATANTES EN LA CIUDAD DE REGINA, CANADA; Y EL TEXTO ORDENADO DE LA CONVENCION SOBRE LOS HUMEDALES.
+
+Sancionada: 2000-10-05 · Boletín Oficial: 2000-11-15 (N° 29526) · InfoLEG id 64959
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2000-11-24 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64959/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
