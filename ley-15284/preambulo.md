@@ -1,0 +1,6 @@
+Ley 15.284
+PAGO DE REMUNERACIONES A LOS JUBILADOS, POR SUS COLABORACIONES PUBLICADAS EN DIARIOS Y REVISTAS.
+BUENOS AIRES, 23 de junio de 1960
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
