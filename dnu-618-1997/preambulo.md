@@ -19,6 +19,6 @@ Que por el presente se incorporan numerosas disposiciones de la legislación vig
 Que la ADMINISTRACION FEDERAL DE INGRESOS PUBLICOS ha sido creada por el Decreto Nº 1156/96 a mérito de las facultades delegadas por el PODER LEGISLATIVO NACIONAL al PODER EJECUTIVO NACIONAL por la Ley Nº 24.629 y, dicha creación fue aprobada por unanimidad por la COMISION MIXTA DE REFORMA DEL ESTADO Y SEGUIMIENTO DE LAS PRIVATIZACIONES, la que requirió el dictado del ordenamiento que por el presente se concreta.
 Que el presente decreto se dicta en virtud del artículo 99, inciso 3 de la CONSTITUCION NACIONAL.
 Por ello,
-EL PRESIDENTE DE LA NACION ARGENTINA EN ACUERDO GENERAL DE MINISTROS DECRETA:
+EL PRESIDENTE DE LA NACION ARGENTINA EN ACUERDO GENERAL DE MINISTROS DECRETA :
 ORGANIZACION Y COMPETENCIA DE LA ADMINISTRACION FEDERAL
 DE INGRESOS PUBLICOS.
