@@ -1,0 +1,70 @@
+ANEXO
+METODOLOGIA DE REDETERMINACION DE PRECIOS DE CONTRATOS DE OBRA PUBLICA
+ARTICULO 1° — Ambito de aplicación: la presente metodología de redeterminación de precios será aplicable a los contratos de obra pública regidos por la Ley N° 13.064 y sus modificatorias, con las previsiones del presente decreto, con excepción de las concesiones con régimen propio y cobro directo al usuario, como así tampoco a los contratos de concesión de obra y de servicios, licencias y permisos.
+ARTICULO 2° — Alcance: la presente metodología de redeterminación se aplicará a los precios de las cantidades de obra faltante de ejecutar al momento de la redeterminación. Los precios de los contratos se redeterminarán y certificarán al mes en que se alcanzó la variación establecida en el Artículo 2° de la presente norma.
+ARTICULO 3° — Criterios generales: los nuevos precios se redeterminarán ponderando los factores descriptos en el Artículo 4° del presente decreto, según su incidencia en el precio total de la prestación o ítem, conforme al procedimiento detallado en el Artículo 5° de este Anexo.
+ARTICULO 4° — Variación de Referencia: a los efectos del cálculo de la variación de referencia para la redeterminación de precios prevista en el Artículo 2° del presente decreto, serán de aplicación los procedimientos detallados en el Artículo 6° del presente Anexo.
+ARTICULO 5° — Procedimiento de redeterminación de precios:
+a) La incidencia de los distintos factores en la redeterminación de precios se calculará en base a la relación entre los precios básicos contractuales y los de plaza al momento de la oferta, a efectos de mantener constantes las proporciones resultantes.
+b) En caso de que los análisis de precios no formaran parte de la documentación contractual existente a la fecha del dictado del presente decreto, la contratista deberá presentarlos dentro de los QUINCE (15) días corridos contados a partir de su entrada en vigencia, y el comitente deberá expedirse respecto de su razonabilidad en un plazo no mayor a QUINCE (15) días corridos, a partir de la fecha de la presentación efectuada por la contratista.
+c) Serán de aplicación, durante todo el plazo contractual, los análisis de precios vigentes y/o aquellos presentados por la contratista y aprobados por el comitente, según lo previsto en el inciso anterior.
+d) Los precios de referencia para determinar la incidencia de los factores a tener en cuenta en las redeterminaciones de precios, serán los informados por el INSTITUTO NACIONAL DE ESTADISTICA Y CENSOS o, en el caso de ser necesario por no ser relevados por dicha entidad, por otros organismos oficiales o especializados, aprobados por el comitente.
+ARTICULO 6° — Cálculo de la Variación de Referencia:
+a) Los comitentes clasificarán, a solicitud de la contratista, sus contratos de obra pública en alguna de las siguientes categorías de obra:
+I. Obras de Arquitectura.
+1. Obras de Restauración o Reciclaje.
+2. Obra Nueva.
+II. Obras Viales.
+1. Caminos.
+2. Puentes.
+3. Repavimentación.
+4. Recuperación y Mantenimiento.
+III. Obras de Vivienda.
+IV. Obras de Saneamiento y Agua Potable.
+1. Agua Potable.
+2. Desagües Cloacales.
+V. Obras Hidráulicas.
+1. Canalización para Protección de Inundaciones.
+2. Desagües Urbanos.
+b) La estructura de ponderación de insumos principales y las fuentes de información de los precios correspondientes a cada categoría de obra descripta en el inciso precedente, serán las definidas en el Artículo 15 del presente Anexo.
+c) La Variación de Referencia se calculará como el promedio ponderado de las variaciones de precios de cada insumo, según la estructura de ponderación de la Tabla I del presente Anexo.
+d) La Variación de Referencia así calculada, y siempre que supere el DIEZ POR CIENTO (10%) establecido en el Artículo 2° del presente Decreto, será condición necesaria para iniciar la redeterminación de precios de los contratos de cada categoría de obra que se encuentra en dicha condición, mediante el procedimiento descripto en el Artículo 5° del presente Anexo.
+ARTICULO 7° — Adecuación provisoria de precios: La Variación de Referencia, y siempre que se cumplan los supuestos descriptos en el inciso d) del Artículo 6° del presente Anexo, se tomará como base de adecuación provisoria de los precios del contrato, autorizándose a los comitentes a certificar las cantidades de obra ejecutada en los períodos que corresponda con los precios adecuados mediante el Factor de Adecuación de Precios pertinente, según la categoría de obra de que se trate, y conforme lo fije la reglamentación del presente. Una vez finalizado el procedimiento de redeterminación establecido en el Artículo 5° del presente Anexo, se certificarán las diferencias en más o en menos según corresponda.
+ARTICULO 8° — Precios de los insumos principales de las categorías de obras: El INSTITUTO NACIONAL DE ESTADISTICAS Y CENSOS, organismo actuante en el ámbito de la SECRETARIA DE POLITICA ECONOMICA del MINISTERIO DE ECONOMIA, informará mensualmente los precios de los insumos principales definidos para cada una de las categorías de obras descriptos en el Artículo 6° del presente Anexo, los que serán de aplicación a los efectos del cálculo de la Variación de Referencia.
+ARTICULO 9° — Acta de Adhesión: A los efectos de dar curso a la aplicación del presente régimen, la contratista deberá suscribir un Acta de Adhesión en la que conste el compromiso de reactivar o comenzar las obras en un plazo no mayor de DIEZ (10) días corridos de la fecha de la suscripción del Acta de Redeterminación de Precios conforme este decreto, en el caso de que el normal desenvolvimiento del plan de trabajos se hubiere visto afectado por las variaciones acontecidas en la economía a partir del 6 de enero de 2002, bajo pena de nulidad de lo actuado si no se verificara su cumplimiento.
+ARTICULO 10. — Readecuación del plan de inversiones: Los comitentes deberán adecuar, si correspondiera, el plan de trabajos y la curva de inversiones de la obra, sin exceder las previsiones presupuestarias y financieras que permitan el cumplimiento del pago del nuevo precio contractual.
+ARTICULO 11. — Renuncias: La renuncia expresa de la contratista en los términos previstos en el Artículo 11 del presente Decreto, deberá constar en el Acta de Redeterminación de Precios.
+ARTICULO 12. — Licitaciones alcanzadas: La redeterminación excepcional de precios prevista en el Artículo 6° del presente Decreto, podrá aplicarse a las ofertas presentadas en licitaciones efectuadas con anterioridad al 6 de enero de 2002 y que se encuentren en trámite de adjudicación, preadjudicadas o con oferta económica abierta y garantía de oferta vigente. En estos casos se procederá a aplicar la redeterminación excepcional al 30 de junio de 2002 de los precios de la oferta que resulte adjudicataria, siempre que el correspondiente contrato se firme dentro de los TREINTA (30) días corridos contados a partir de la vigencia del presente Decreto.
+En el caso de licitaciones con oferta económica presentada en sobre cerrado y que a la fecha del presente Decreto se encuentren sin abrir, el comitente podrá optar entre anular la licitación o conceder a los oferentes calificados un plazo para la presentación de una nueva oferta acompañada por el presupuesto desagregado y análisis de precios de cada uno de los ítems. Los sobres de las ofertas económicas anteriores serán puestos a disposición de los oferentes, sin abrir, en oportunidad en que se expida el comitente sobre el temperamento a seguir en cada licitación.
+Si los oferentes de las licitaciones alcanzadas por el presente artículo desistieren de la aplicación de la redeterminación de precios o de la presentación de una nueva oferta según corresponda, no serán pasibles de penalización por este motivo, aún cuando hubiera penalizaciones previstas en la documentación licitatoria.
+ARTICULO 13. — Licitaciones a realizarse: En el caso de licitaciones futuras, los pliegos deberán exigir a los oferentes la presentación de la documentación que se indica en el presente, conforme la estructura presupuestaria y metodología de análisis de precios establecidas por el organismo licitante:
+a) El presupuesto desagregado por ítem, indicando volúmenes o cantidades respectivas y precios unitarios, o su incidencia en el precio total, cuando corresponda.
+b) Los análisis de precios de cada uno de los ítems, desagregados en todos sus componentes, incluidas cargas sociales y tributarias.
+La falta de tales elementos implicará la inmediata descalificación de la oferta correspondiente.
+ARTICULO 14. — Contratos sin principio de ejecución: Los contratos de obra pública resultantes de licitaciones adjudicadas con anterioridad al 6 de enero de 2002 y en los que no se hubieran iniciado las obras a la fecha del dictado del presente, podrán ser objeto de idéntico tratamiento que las licitaciones en trámite de adjudicación.
+ARTICULO 15. — Estructura de Insumos y Ponderaciones: En la Tabla 1 que forma parte integrante del presente Anexo, se establece la estructura de ponderaciones de los insumos principales de las categorías de obra definidas en el inciso a) del Artículo 6° del presente Anexo.
+A continuación se detallan las fuentes de información de los precios de referencia de los insumos principales definidos, que serán de aplicación para el cálculo de la Variación de Referencia:
+a) Mano de Obra: Se aplicará la variación de la apertura Mano de Obra del Indice de Costo de la Construcción (ICC) Cuadro 1.4 por capítulo y variaciones porcentuales para distintos períodos.
+b) Albañilería: Se aplicará la variación de la apertura Albañilería del ICC Cuadro 1.5 por ítem de obra y variaciones porcentuales para distintos períodos.
+c) Pisos y revestimientos: Se aplicará la variación de la apertura Baldosa Cerámica Roja para pisos de 20x20 (m2) del ICC Cuadro 1.8 Precio promedio de algunos materiales para la construcción.
+d) Carpinterías: Se aplicará la variación de la apertura Carpintería Metálica y Herrería del ICC Cuadro 1.5 por ítem de obra y variaciones porcentuales para distintos períodos.
+e) Productos químicos: Se aplicará la variación de la apertura Sustancias y Productos Químicos del Indice de Precios Internos Básicos al Por Mayor (IPIB) Cuadro 3.2. Por principales aperturas y variaciones porcentuales para distintos períodos. Nivel General Productos Nacionales Posición 24.
+f) Andamios: Se aplicará la variación de la apertura Andamios del ICC Cuadro 1.6 Indice de precios de algunos servicios y variaciones porcentuales para distintos períodos - Servicios de alquiler.
+g) Artefactos de iluminación y cableado: Se aplicará la variación de la apertura Instalación Eléctrica del ICC Cuadro 1.5 por ítem de obra y variaciones porcentuales para distintos períodos.
+h) Caños de PVC para instalaciones varias: Se aplicará la variación de la apertura Caño PVC del ICC Cuadro 1.9 Indice de precios de algunos materiales y variaciones porcentuales para distintos períodos.
+i) Motores eléctricos y equipos de aire acondicionado: Se aplicará la variación de la apertura Máquinas y Aparatos Eléctricos del IPIB Cuadro 3.2. por principales aperturas y variaciones porcentuales para distintos períodos. Nivel General Productos Nacionales Posición 31.
+j) Equipo - Amortización de Equipo: Se aplicará la variación de la apertura Máquinas y Equipos del IPIB Cuadro 3.2. por principales aperturas y variaciones porcentuales para distintos períodos. Nivel General Productos Importados Posición 29.
+k) Asfaltos, combustible y lubricantes: Se aplicará la variación de la apertura Productos Refinados de Petróleo del IPIB Cuadro 3.2. Por principales aperturas y variaciones porcentuales para distintos períodos. Nivel General Productos Nacionales Posición 23.
+l) Transportes: Se aplicará la variación de la Subapertura Transporte del Indice de Precios al Consumidor, Cuadro 4. Apertura 6. Transporte y Comunicaciones.
+m) Aceros - Hierro aletado: Se aplicará la variación de la apertura Acero Aletado Conformado tipo ADN 420 diámetro 10 mm del ICC Cuadro 1.8 Precio promedio de algunos materiales para la construcción.
+n) Cemento: Se aplicará la variación de la apertura Cemento Portland Normal bolsa 50 kg del ICC Cuadro 1.8 Precio promedio de algunos materiales para la construcción.
+o) Costo financiero: Se aplicará la variación de la Tasa Nominal Anual Activa del BANCO DE LA NACION ARGENTINA, considerando para cada mes calendario los valores vigentes el día QUINCE (15) o en su defecto, el día hábil posterior.
+p) Gastos Generales: Se aplicará la variación de la apertura Gastos Generales del ICC Cuadro 1.4 por capítulo y variaciones porcentuales para distintos períodos.
+q) Arena: Se aplicará la variación de la apertura Arena Fina (m3) del ICC Cuadro 1.8 Precio promedio de algunos materiales para la construcción.
+r) Artefactos para baño y grifería: Se aplicará la variación de la apertura Instalación Sanitaria y Contra Incendios del ICC Cuadro 1.5 por ítem de obra y variaciones porcentuales para distintos períodos.
+s) Hormigón: Se aplicará la variación de la apertura Hormigón Elaborado del ICC Cuadro 1.9 Indice de precios de algunos materiales y variaciones porcentuales para distintos períodos.
+t) Medidores de caudal: Se aplicará la variación de la apertura Máquinas y Equipos de Uso Especial del IPIB Cuadro 3.2. Por principales aperturas y variaciones porcentuales para distintos períodos.
+Nivel General Productos Nacionales Posición 292.
+u) Válvulas de Bronce: Se aplicará la variación del elemento Llave Esclusa de Bronce, Código 4322032 del relevamiento de Elementos para la Construcción del índice de materiales del ICC.
+v) Electrobombas: Se aplicará la variación del elemento Electrobomba -Trifásica 7,5 HP. Código 4322032 del relevamiento de Elementos para la Construcción del índice de materiales del ICC.
+w) Membrana impermeabilizante de polietileno: Se aplicará la variación de la apertura Productos de Plástico del IPIB Cuadro 3.2. por principales aperturas y variaciones porcentuales para distintos períodos. Nivel General Productos Nacionales Posición 252.
