@@ -1,0 +1,5 @@
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, EL 28 DE NOVIEMBRE DE 2002.
+— REGISTRADA BAJO EL N° 25.713 —
+EDUARDO O. CAMAÑO. — JUAN C. MAQUEDA. — Eduardo D. Rollano. — Juan C. Oyarzún.
+––––––––
+NOTA: Los textos en negrita fueron observados.
