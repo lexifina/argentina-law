@@ -1,0 +1,24 @@
+PRESUPUESTO
+Decreto 1047/2002
+Prorrógase el plazo de presentación de la Cuenta de Inversión del ejercicio 2001.
+Bs. As., 19/6/2002
+VISTO las Leyes Nros. 24.156, de Administración Financiera y de los Sistemas de Control del Sector Público Nacional y sus modificatorias, 25.401 de Presupuesto de la Administración Nacional del ejercicio 2001, 25.565 de Presupuesto de la Administración Nacional del ejercicio 2002 y el Decreto N° 139 de fecha 17 de enero de 2002, y
+CONSIDERANDO:
+Que la Ley N° 24.156, de Administración Financiera y de los Sistemas de Control del Sector Público Nacional, en su Artículo 95 dispone que la Cuenta de Inversión debe ser presentada al Congreso Nacional antes del 30 de junio del año siguiente al que corresponda tal documento.
+Que la Ley N° 25.401 aprobó el Presupuesto de la Administración Nacional para el ejercicio 2001, cuya ejecución debe producirse hasta el 31 de diciembre de ese año.
+Que la crisis económica, social e institucional que afectó a la NACION ARGENTINA en los últimos días del mes de diciembre del año 2001, impidió la concreción de algunas medidas de carácter presupuestario que dieran el marco legal necesario para la atención de obligaciones a cargo del ESTADO NACIONAL de ineludible cumplimiento y su respectivo financiamiento.
+Que, además de los inconvenientes también surgidos de la situación planteada en el Considerando anterior, otro elemento a tener en cuenta fue la demora en la designación de las nuevas autoridades en las Entidades y Jurisdicciones de la ADMINISTRACION NACIONAL y el traspaso ordenado de las ejecuciones realizadas durante el año 2001, a fin de deslindar eventuales responsabilidades.
+Que, a fin de proceder a cerrar la ejecución de créditos en partidas presupuestarias de algunas Jurisdicciones y Entidades, y de los beneficios previsionales a cargo de la ADMINISTRACION NACIONAL DE LA SEGURIDAD SOCIAL, el PODER EJECUTIVO NACIONAL dictó el Decreto N° 139 de fecha 17 de enero de 2002, medida similar a la presente.
+Que los argumentos antes expresados obligaron a la SECRETARIA DE HACIENDA del MINISTERIO DE ECONOMIA a prorrogar los plazos previstos originalmente para que las entidades del Sector Público Nacional presentaran ante la CONTADURIA GENERAL DE LA NACION de la SUBSECRETARIA DE PRESUPUESTO de la citada Secretaría, la información presupuestaria, contable y financiera necesaria para la elaboración de los distintos estados que integran la Cuenta de Inversión.
+Que la no sanción oportuna del Presupuesto Nacional para el ejercicio 2002 obligó, por primera vez desde la sanción de la Ley N° 24.156, a comenzar el ejercicio haciendo uso de la facultad prevista en el Artículo 27 de la misma, prorrogando las autorizaciones para gastar previstas para el año 2001.
+Que tal situación derivó en una tarea adicional de las dependencias de la SUBSECRETARIA DE PRESUPUESTO de la SECRETARIA DE HACIENDA del MINISTERIO DE ECONOMIA, a fin de coordinar las tareas inherentes a la ejecución de la prórroga y su posterior adecuación a los créditos aprobados por la Ley N° 25.565 para el ejercicio 2002.
+Que asimismo cuestiones de índole presupuestario obligaron a reducciones en la nómina del personal contratado de algunas áreas del Sector Público en general y de la citada SUBSECRETARIA DE PRESUPUESTO en particular.
+Que las situaciones indicadas precedentemente demoraron el desarrollo de programas informáticos necesarios para un correcto cierre de la citada Cuenta, conforme recomendaciones de la AUDITORIA GENERAL DE LA NACION, como así también, el cumplimiento de las tareas propias de la CONTADURIA GENERAL DE LA NACION de la SUBSECRETARIA DE PRESUPUESTO de la SECRETARIA DE HACIENDA dependiente del MINISTERIO DE ECONOMIA.
+Que, atento lo descripto anteriormente, resulta imprescindible adoptar medidas excepcionales que permitan el ordenado cierre de cuentas que refleje la ejecución, tanto de los recursos como de los gastos, ocurridos durante el ejercicio 2001.
+Que en función de ello, no resulta posible al PODER EJECUTIVO NACIONAL elevar al HONORABLE CONGRESO NACIONAL en tiempo y forma la Cuenta de Inversión del ejercicio 2001.
+Que la naturaleza excepcional de la situación planteada con motivo del cierre del ejercicio fiscal 2001, hace imposible seguir los trámites ordinarios previstos por la CONSTITUCION NACIONAL para la sanción de las leyes.
+Que la DIRECCION GENERAL DE ASUNTOS JURIDICOS del MINISTERIO DE ECONOMIA ha tomado la intervención que le compete.
+Que la presente medida se dicta en uso de las atribuciones emergentes del Artículo 99, inciso 3, de la CONSTITUCION NACIONAL.
+Por ello,
+EL PRESIDENTE DE LA NACION ARGENTINA EN ACUERDO GENERAL DE MINISTROS
+DECRETA:
