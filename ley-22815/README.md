@@ -1,0 +1,11 @@
+# Ley 22.815: FRACCION DE TERRENO
+
+DECLARASE DE UTILIDAD PUBLICA Y SUJETA A EXPROPIACION, CON DESTINO AL MINISTERIO DE DEFENSA (COMANDO EN JEFE DE LA FUERZA AEREA), A FIN DE SER AFECTADA A LA AMPLIACION DEL CAMPO DE TIRO 'LAS LAJAS', UNA FRACCION DE TERRENO UBICADA EN LA LOCALIDAD DENOMINADA 'LAS LAJAS', CAMPO ''EL PANTANILLO', DISTRITO EL CHALIAO, DEPARTAMENTO LAS HERAS, PROVINCIA DE MENDOZA.
+
+Sancionada: 1983-05-24 · Boletín Oficial: 1983-05-27 (N° 25181) · InfoLEG id 304375
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1983-06-05 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/300000-304999/304375/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
