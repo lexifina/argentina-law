@@ -1,0 +1,11 @@
+# DNU 2722/2002: DECRETO 688/2002 - SU MODIFICACION
+
+MODIFICACION DEL DECRETO N° 688/2002 POR EL QUE SE CREO UN REGIMEN DE ADUANA EN FACTORIA (RAF) PARA LAS PERSONAS FISICAS O JURIDICAS TITULARES DE ESTABLECIMIENTOS INDUSTRIALES RADICADOS EN EL PAIS, QUE HABIENDO OPTADO POR ACOGERSE AL MISMO, ACREDITEN EL CUMPLIMIENTO DE LOS REQUISITOS EXIGIDOS PARA SU APLICACION.
+
+Sancionada: 2002-12-30 · Boletín Oficial: 2003-01-07 (N° 30062) · InfoLEG id 81121
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2003-01-16 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/80000-84999/81121/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
