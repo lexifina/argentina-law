@@ -1,0 +1,3 @@
+Decreto Ley 21.306/44
+INTERNADOS DE MENORES.
+BUENOS AIRES, 9 de agost0 de 1944
