@@ -1,0 +1,11 @@
+# Ley 22.797: ADMINISTRACION GENERAL DE PUERTOS - AUTORIZASE
+
+AUTORIZASE A LA ADMINISTRACION GENERAL DE PUERTOS, A OTORGAR LA CONCESION DE USO DE DOMINIO PUBLICO A QUIENES RESULTEN ADJUDICATARIOS DE LA LICITACION PUBLICA NACIONAL O INTERNACIONAL, PARA LA CONSTRUCCION E INSTALACION DE TALLERES Y ASTILLEROS EN EL AREA FIJADA EN EL REFERIDO PUERTO.
+
+Sancionada: 1983-04-29 · Boletín Oficial: 1983-05-03 (N° 25164) · InfoLEG id 256689
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1983-05-12 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/255000-259999/256689/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
