@@ -1,0 +1,11 @@
+# DNU 1220/1999: AUTO DE BAJA CONTAMINACION - SU INCORPORACION
+
+AUTORIZASE LA INCORPORACION DEL VEHICULO DENOMINADO AUTO DE BAJA CONTAMINACION ('ABC') A LA OFERTA DE VEHICULOS SUSCEPTIBLES DE SER COMERCIALIZADOS CON LOS BENEFICIOS DEL REGIMEN DE RENOVACION DEL PARQUE AUTOMOTRIZ - DECRETO NRO. 35/99.- (NOTA: REGIMEN DEROGADO POR EL ART. 1 DEL DECRETO NRO. 271/2000 - BO 29/3/2000. VER EXCEPCIONES).-
+
+Sancionada: 1999-10-25 · Boletín Oficial: 1999-11-02 (N° 29263) · InfoLEG id 60883
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1999-11-02 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/60883/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
