@@ -1,0 +1,7 @@
+Ley 22.525
+REEMPLAZO DE INDICES DE ACTUALIZACION MONETARIA DE LOS CREDITOS DEL BANCO HIPOTECARIO NACIONAL.
+BUENOS AIRES, 8 de enero de 1982
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
