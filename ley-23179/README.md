@@ -1,0 +1,11 @@
+# Ley 23.179: CONVENCION SOBRE ELIMINACION DE TODAS LAS FORMAS DE DISCRIMINACION CONTRA LA MUJER
+
+APRUEBASE LA CONVENCION SOBRE ELIMINACION DE TODAS LAS FORMAS DE DISCRIMINACION CONTRA LA MUJER, APROBADA POR RESOLUCION 34/180 DE LA ASAMBLEA GENERAL DE LAS NACIONES UNIDAS DEL 18 DE DICIEMBRE DE 1979, Y SUSCRIPTA POR LA REPUBLICA ARGENTINA EL 17 DE JULIO DE 1980.
+
+Sancionada: 1985-05-08 · Boletín Oficial: 1985-06-03 (N° 25690) · InfoLEG id 26305
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1985-06-12 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/26305/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
