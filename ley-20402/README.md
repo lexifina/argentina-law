@@ -1,0 +1,11 @@
+# Ley 20.402: ACUERDO ADMINISTRATIVO PARA LA APLICACION DEL CONVENIO LABORAL CON CHILE - APROBACION
+
+APRUEBASE EL 'ACUERDO ADMINISTRATIVO PARA LA APLICACION DEL CONVENIO LABORAL ENTRE LAS REPUBLICAS DE ARGENTINA Y CHILE, SUSCRIPTO EL 17 DE OCTUBRE DE 1971', QUE FUE FIRMADO EN LA CIUDAD DE BUENOS AIRES EL 20 DE NOVIEMBRE DE 1972 Y CUYO TEXTO FORMA PARTE DE LA PRESENTE LEY.
+
+Sancionada: 1973-05-17 · Boletín Oficial: 1973-08-23 (N° 22732) · InfoLEG id 215537
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1973-09-01 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/215537/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
