@@ -1,0 +1,6 @@
+Ley 13.921
+APROBACION DEL ACUERDO ENTRE LA REPUBLICA ARGENTINA Y EL REINO UNIDO SOBRE SERVICIOS AEREOS.
+BUENOS AIRES, 3 de agost0 de 1950
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
