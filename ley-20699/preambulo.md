@@ -1,0 +1,7 @@
+VIVIENDA
+Prórroga de un plazo establecido por la Ley 20.525.
+LEY Nº 20.699
+Sancionada: Julio 24 de 1974.
+Promulgada: Agosto 30 de 1974.
+POR CUANTO:
+EL SENADO Y CÁMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA, REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE LEY:
