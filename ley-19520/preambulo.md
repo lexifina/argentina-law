@@ -1,0 +1,7 @@
+Ley 19.520
+APROBACION DE UN AUMENTO DE APORTES AL BANCO INTERAMERICANO DE DESARROLLO.
+BUENOS AIRES, 8 de marzo de 1972
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
