@@ -1,0 +1,1 @@
+Dado en Puerto Príncipe, capital de la República de Haití, el día quince (15) de setiembre del año mil novecientos ochenta en dos ejemplares originales en idioma español y francés siendo los dos igualmente auténticos.
