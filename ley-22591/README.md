@@ -7,5 +7,6 @@ Sancionada: 1982-05-19 · Boletín Oficial: 1982-05-21 (N° 24926) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1982-05-21 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/220000-224999/221637/norma.htm> |
+| texto actualizado (InfoLEG) | 1983-06-15 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/220000-224999/221637/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
