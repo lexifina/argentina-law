@@ -1,0 +1,11 @@
+# Ley 22.347: PROVINCIAS DE SALTA Y SANTIAGO DEL ESTERO - FIJANSE LIMITES
+
+FIJASE EL LIMITE ENTRE LAS PROVINCIAS DE SALTA Y SANTIAGO DEL ESTERO, DE ACUERDO CON EL CONVENIO CELEBRADO ENTRE LOS RESPECTIVOS GOBIERNOS EL 18 DE DICIEMBRE DE 1979 CUYA TRANSCRIPCION SE AGREGA COMO ANEXO I, JUNTO CON LA CARTOGRAFIA QUE LO INTEGRA Y QUE SE AGREGA COMO ANEXO II, LOS QUE FORMAN PARTE DE ESTA LEY
+
+Sancionada: 1980-12-02 · Boletín Oficial: 1980-12-09 (N° 24561) · InfoLEG id 199431
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1980-12-18 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/195000-199999/199431/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
