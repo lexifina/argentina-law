@@ -1,0 +1,11 @@
+# Ley 22.429: ORGANIZACION DE LA JUSTICIA-TERRITORIOS NACIONALES-ANTARTIDA ARGENTINA-TIERRA DEL FUEGO
+
+ESTADO-PODER JUDICIAL-ORGANIZACION JUDICIAL-TERRITORIOS NACIONALES ANTARTIDA ARGENTINA-TIERRA DEL FUEGO-ISLAS DEL ATLANTICO SUR JUSTICIA DE PAZ LETRADA PARA EL TERRITORIO NACIONAL DE LA TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR-
+
+Sancionada: 1981-03-16 · Boletín Oficial: 1981-03-20 (N° 24632) · InfoLEG id 304184
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1981-03-29 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/300000-304999/304184/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
