@@ -1,0 +1,8 @@
+TABACO
+LEY Nº 23.074
+Modifícase el artículo 25 de la Ley Nº 19.800.
+Sancionada: Julio 4 de 1984.
+Promulgada: Julio 25 de 1984.
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA
+REUNIDOS EN CONGRESO, ETC.,
+SANCIONA CON FUERZA DE LEY:
