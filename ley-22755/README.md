@@ -1,0 +1,11 @@
+# Ley 22.755: IMPORTACIONES - CONDONASE LA DEUDA
+
+CONDONASE LA DEUDA, SU ACTUALIZACION E INTERESES, QUE MANTIENE LA EMBAJADA DE SUIZA, EN CONCEPTO DE TODO TRIBUTO, CORRESPONDIENTES A LA IMPORTACION DE LAS MERCADERIAS INGRESADAS EN FRANQUICIA DIPLOMATICA CON CARACTER TEMPORARIO EL 7/11/78, QUE FUERON EXHIBIDAS CON MOTIVO DE LA CELEBRACION DEL 'AÑO INTERNACIONAL DEL NIÑO'.
+
+Sancionada: 1983-03-14 · Boletín Oficial: 1983-03-16 (N° 25133) · InfoLEG id 259150
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1983-03-25 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/255000-259999/259150/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
