@@ -12,12 +12,9 @@ Que tambiÃ©n deben incluirse entre los dÃ­as no laborables, aquellas festivi
 Que, de acuerdo con dichos principios, mientras en los dÃ­as feriados nacionales rigen las normas legales vigentes sobre el descanso dominical, el descanso en los dÃ­as no laborables es obligatorio para la AdministraciÃ³n PÃºblica Nacional, Bancos, Seguros y actividades afines, a la vez que es optativo para las actividades industriales, comerciales y civiles en general;
 Por ello,
 El Presidente Provisional de la NaciÃ³n Argentina, en Ejercicio del Poder Legislativo, Decreta con fuerza de Ley:
-ArtÃ­culo 1Âº -Â Son dÃ­as feriados nacionales los siguientes: 1Âº de Mayo, 25 de Mayo, 20 de Junio, 9 de Julio, 17 de Agosto, 12 de octubre y 25 de Diciembre.
-Son dÃ­as no laborables los siguientes: 1Âº de Enero, 6 de Enero, Lunes y Martes de Carnaval, Jueves Santo, Corpus Christi, 15 de Agosto, 1Âº de Noviembre y 8 de Diciembre.
-Art. 2Âº - En los dÃ­as feriados nacionales rigen las normas legales sobre el descanso dominical. En dichos dÃ­as los trabajadores que no gozaren de la remuneraciÃ³n respectiva, percibirÃ¡n el salario correspondiente a los mismos dÃ­as, aÃºn cuando coincidan con domingo; y en caso de que trabajen en tales dÃ­as. cobrarÃ¡n doble.
-En los dÃ­as no laborables el descanso es obligatorio para la AdministraciÃ³n PÃºblica Nacional, Bancos, Seguros y actividades afines, y solamente optativo para las actividades industriales, comerciales y civiles en general.
-En dichos dÃ­as, los trabajadores que trabajen cobrarÃ¡n sus salarios simple.
-Art. 3Âº - Quedan derogadas todas las disposiciones legales vigentes que se opongan a las del presente decreto-ley.
+ArtÃ­culo 1Âº -Â (ArtÃ­culo derogado por art. 3Â° de la Ley NÂ° 21.329 B.O. 14/06/1976)
+Art. 2Âº - (ArtÃ­culo derogado por art. 17Â° de la Ley NÂ° 20.744 B.O. 27/09/1974)
+Art. 3Âº - (ArtÃ­culo derogado por art. 17Â° de la Ley NÂ° 20.744 B.O. 27/09/1974)
 Art. 4Âº - El presente decreto-ley serÃ¡ refrendado por el ExcelentÃ­simo seÃ±or Vicepresidente Provisional de la NaciÃ³n y los seÃ±ores Ministros Secretarios de Estado en los Departamentos de Interior, de Trabajo y PrevisiÃ³n, de AeronÃ¡utica, de EjÃ©rcito y de Marina.
 Art. 5Âº - ComunÃ­quese, publÃ­quese, dÃ©se a la DirecciÃ³n General del Registro Nacional y archÃ­vese.
 ARAMBURU - Isaac Rojas - Eduardo B. Busso - RaÃºl C. Migone - Arturo Ossorio Arana - Teodoro Hartung - Julio O. Krause
