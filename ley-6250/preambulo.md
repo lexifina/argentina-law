@@ -1,0 +1,5 @@
+Ley 6.250
+APROBACION DE CONVENIO CULTURAL CON MEXICO.
+BUENOS AIRES, 25 de julio de 1963
+El presidente de la NaciÃ³n Argentina
+DECRETA CON FUERZA DE LEY:
