@@ -1,0 +1,5 @@
+VIVIENDA
+Registro Obligatorio de Edificios en contrucción interrumpida.
+LEY N° 19.340
+Bs. As. 15/11/1971
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA DE LEY:
