@@ -1,0 +1,7 @@
+Ministerio del Interior
+ELECCIONES
+Se completan y aclaran normas de los Decretos-Leyes 3.284/63 y 4.046/1963
+DECRETO-LEY Nº 4.874
+Buenos Aires, 19 de junio de 1963.
+VISTOS y CONSIDERANDO: Que en las Provincias de Salta y Jujuy se intenta eludir la aplicación de las normas limitativas del Decreto-Ley 4.046/63, mediante entendimientos de coaliciones del Partido Unión Popular con agrupaciones afines, tendientes a burlar las condiciones que, como única manera de hacer posible su concurrencia a los próximos comicios, fueron impuestas al referido partido; Que el Poder Ejecutivo debe asegurar el cumplimiento de sus decisiones, adoptando las medidas necesarias a fin de impedir procedimientos contrarios a la letra y al espíritu de las mismas; Que no es propósito del Gobierno alcanzar con las sanciones del presente decreto-ley a los partidos políticos no afines a la Unión Popular, que incluyan en sus listas de candidatos a ciudadanos que podrían resultar comprendidos en sus disposiciones, ya que tal inclusión, en todo caso, importaría la recuperación de esos ciudadanos por partidos indiscutidamente democráticos; Que ante la posibilidad de que las situaciones concretamente planteadas en las provincias mencionadas se repitan en otros distritos, corresponde completar y aclarar, con carácter general, las normas de los Decretos-Leyes 3.284/63 y 4.046/63; Por ello,
+El Presidente de la Nación Argentina, DECRETA con fuerza de Ley:
