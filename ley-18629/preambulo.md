@@ -1,0 +1,6 @@
+INSTITUTO NACIONAL DE ECONOMIA, LEGISLACION Y ADMINISTRACION DEL AGUA (I.N.E.L.A.)
+Ley N° 18.629
+Créase.
+EN uso de las atribuciones conferidas por el artículo 5° del Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACIÓN ARGENTINA SANCIONA Y PROMULGA CON FUERZA DE
+LEY:
