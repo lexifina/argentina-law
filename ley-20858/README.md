@@ -1,0 +1,11 @@
+# Ley 20.858: PROVINCIAS - CHUBUT- PROVISION DE GAS EN DETERMINADAS LOCALIDADES
+
+LA EMPRESA GAS DEL ESTADO ESTABLECERA INSTALACIONES PARA EL ALMACENAMIENTO Y ENVASADO DE GAS LICUADO EN LA CIUDAD DE ESQUEL, PROVINCIA DE CHUBUT, DE ACUERDO A LAS NECESIDADES Y CARACTERISTICAS QUE DETERMINAN SU IMPORTANCIA, SU ZONA ADYACENTE Y EL CONSTANTE PROGRESO DEMOGRAFICO DE LA MISMA.
+
+Sancionada: 1974-08-30 · Boletín Oficial: 1974-10-30 (N° 23026) · InfoLEG id 223131
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1974-11-08 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/220000-224999/223131/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
