@@ -7,5 +7,6 @@ Sancionada: 1993-04-14 · Boletín Oficial: 1993-05-05 (N° 27632) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1993-05-14 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/17009/norma.htm> |
+| texto actualizado (InfoLEG) | 1995-08-19 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/17009/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
