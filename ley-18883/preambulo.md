@@ -1,0 +1,7 @@
+Ley 18.883
+SALARIO MINIMO, VITAL Y MOVIL PARA TRABAJADORES RURALES DE LA ZONA PATAGONICA.
+BUENOS AIRES, 29 de diciembre de 1970
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
