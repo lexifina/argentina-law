@@ -1,0 +1,25 @@
+Ir al texto actualizado
+REGIMEN DE ADUANA EN FACTORIA
+Decreto 688/2002
+Creación. Ingreso de materias primas, insumos o bienes con destinación suspensiva, con la posibilidad de disponer de los componentes importados por un lapso mayor y facilitar la transformación o utilización de los mismos, a fin de obtener productos terminados con alto valor agregado y perspectivas de comercialización en el mercado exterior. Mercaderías comprendidas. Solicitud de inclusión ante la Administración Federal de Ingresos Públicos.
+Bs. As., 26/4/2002
+VISTO el Expediente N° 251.291/02 del Registro de la ADMINISTRACION FEDERAL DE INGRESOS PUBLICOS, entidad autárquica en el ámbito del MINISTERIO DE ECONOMIA, las Leyes Nros. 22.415 (Código Aduanero), sus modificatorias y reglamentarias y 23.349 de Impuesto al Valor Agregado (t.o. en 1997), sus modificatorias y reglamentarias y el inciso 2) del Artículo 1° de la Ley N° 25.561, y
+CONSIDERANDO:
+Que constituye un objetivo central del PODER EJECUTIVO NACIONAL la adopción de medidas que contribuyan a la creación de fuentes de trabajo para reducir los graves efectos que produce la desocupación.
+Que es necesario brindar al sector industrial una herramienta que le permita ganar competitividad, reducir costos y con ello, obtener productos terminados con alto valor agregado y con posibilidades de comercialización en el mercado exterior. Siendo correlato de ello, una mayor dinámica productiva con la consiguiente absorción de mano de obra, resulta oportuno y conveniente promover políticas proactivas en el sentido señalado.
+Que los propósitos referidos pueden alcanzarse en un plazo razonable, a partir de la sanción de un Régimen que autorice el ingreso de materia prima, insumos o bienes de uso con destinación suspensiva que admita la posibilidad de transformación o utilización de los mismos, cuyo funcionamiento queda reglado en el marco de la figura denominada Régimen de Aduana en Factoría (RAF).
+Que la puesta en marcha del precitado instrumento legal, situará a nuestro país entre los más avanzados en la materia, dando respuestas adecuadas y ágiles a las actividades industriales desarrolladas en un contexto de globalización, preservando al mismo tiempo, la defensa del trabajo argentino.
+Que el Régimen de Aduana en Factoría (RAF) contempla el plazo estipulado por el Artículo 221 de la Ley N° 22.415 (Código Aduanero) y sus modificatorias, a los fines de incorporar la mercadería a depósito de almacenamiento, con la posibilidad adicional de disponer de los componentes importados por un lapso mayor, hasta tanto se interponga la solicitud de destinación definitiva o reexportación en los términos aquí previstos.
+Que se crea un instrumento legal que simplifica y unifica las modalidades y plazos ya previstos en regímenes de importación temporaria de bienes de capital y otras mercaderías.
+Que los sujetos que adhieran al citado Régimen, podrán efectuar una compensación entre el impuesto al Valor Agregado originado en las importaciones efectuadas por el procedimiento que aquí se instituye, y los saldos a favor del tributo en cuestión, emergente de los Artículos 24, segundo párrafo y 43 de la Ley N° 23.349 de Impuesto al Valor Agregado (t.o. en 1997) y sus modificatorias.
+Que este nuevo esquema de tratamiento de los insumos de origen extranjero no sustituibles por locales, genera condiciones que ofrecen a la industria nacional, un plano de igualdad con sus competidores del exterior.
+Que la facilitación de las labores productivas involucradas en el mecanismo que se promueve, resulta decisiva en el terreno de las posibilidades exportadoras de nuestra industria con lo que ésta, podrá proveer un mayor flujo de divisas genuinas para atender nuestra balanza comercial.
+Que con la aplicación de esta norma, los trámites y procedimientos administrativos serán simples, rápidos y efectivos, proporcionando ahorros significativos en erogaciones que corresponden a los rubros fiscalización y contralor.
+Que el acceso a los beneficios del mencionado Régimen se habilitará con sujeción a la rúbrica de un acuerdo por el cual se pacten metas de productividad, niveles de empleo y consumo de materia prima o de componentes de fabricación local.
+Que dicho Régimen atiende estrictamente aspectos procesales de la aplicación de las Leyes Nros. 22.415 (Código Aduanero) y sus modificatorias y 23.349 de Impuesto al Valor Agregado (t.o. en 1997) y sus modificatorias, por lo cual no vulnera la limitación constitucional del Artículo 99 en materia tributaria.
+Que a tenor de la urgente necesidad de contar con instrumentos que permitan superar la prolongada recesión económica que afecta a nuestro país, no resulta aconsejable aguardar los plazos que demanda la sanción de una ley por los procedimientos ordinarios previstos en la CONSTITUCION NACIONAL.
+Que la DIRECCION GENERAL DE ASUNTOS JURIDICOS del MINISTERIO DE ECONOMIA, ha tomado la intervención que le compete.
+Que la presente medida se dicta en ejercicio de las atribuciones conferidas por el inciso 3 del Artículo 99 de la CONSTITUCION NACIONAL.
+Por ello,
+EL PRESIDENTE DE LA NACION ARGENTINA EN ACUERDO GENERAL DE MINISTROS
+DECRETA:
