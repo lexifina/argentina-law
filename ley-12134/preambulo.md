@@ -1,0 +1,6 @@
+Ley 12.134
+COMPRENSION EN BENEFICIOS DE LEY 11658 DE AVENIDA GENERAL PAZ DE CIRCUNVALACION DE BUENOS AIRES
+BUENOS AIRES, 19 de diciembre de 1934
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
