@@ -1,0 +1,8 @@
+PESCA DEPORTIVA
+LEY N° 20.866
+Beneficios para jubilados y pensionados.
+Sancionada: Setiembre 30 de 1974
+Promulgada: De hecho
+POR CUANTO:
+EL SENADO Y LA CÁMARA DE DIPUTADOS DE LA NACIÓN ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE
+LEY:
