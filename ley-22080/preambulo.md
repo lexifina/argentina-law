@@ -1,0 +1,7 @@
+Ley 22.080
+ECONOMIA-TRANSPORTE-TRANSPORTE MARITIMO, FLUVIAL Y LACUSTRE NAVEGACION-PUERTOS-
+BUENOS AIRES, 18 de septiembre de 1979
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto para el Proceso de Reorganización Nacional
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA
+DE LEY:
