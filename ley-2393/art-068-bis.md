@@ -1,0 +1,2 @@
+Art. 68 Bis.- En el ejercicio de la acciÃ³n de alimentos provisionales entre esposos no es procedente la previa discusiÃ³n de la validez legal del tÃ­tulo o vÃ­nculo que se invoca, excepto en los casos de matrimonios celebrados en el extranjero, en que se admitirÃ¡ la justificaciÃ³n sumaria de que los contrayentes estaban domiciliados en el paÃ­s al tiempo de celebrado y que mediaba impedimento de ligamen en la RepÃºblica.
+(ArtÃ­culo incorporado por art. 2Â° de la Ley NÂ° 17.711 B.O. 26/4/1968. Vigencia: a partir del 1Â° de julio de 1968.)
