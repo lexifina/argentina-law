@@ -1,0 +1,11 @@
+# Ley 21.710: MINERIA - SUBSISTENCIA DE LAS AREAS REMANENTES ESTABLECIDAS POR LEY 19.059
+
+LAS RESERVAS ESTABLECIDAS POR LA LEY N° 19.384, MODIFICADA POR LA LEY N° 19.384, SUBSISTIRAN SOBRE LAS AREAS REMANENTES DE LAS REDUCCIONES YA EFECTUADAS, HASTA EL 31 DE DICIEMBRE DE 1978, SIN PERJUICIO DE LAS NUEVAS REDUCCIONES DE QUE PUDIEREN SER OBJETO Y DEL LEVANTAMIENTO ANTICIPADO, EN SU CASO, DE TALES RESERVAS.
+
+Sancionada: 1977-12-22 · Boletín Oficial: 1977-12-28 (N° 23818) · InfoLEG id 215214
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1978-01-06 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/215214/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
