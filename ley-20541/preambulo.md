@@ -1,0 +1,7 @@
+PREVISION SOCIAL
+Se incrementan los haberes de jubilaciones y pensiones.
+LEY Nº 20.541
+Sancionada: Setiembre 13 de 1973.
+Promulgada: Octubre 11 de 1973.
+POR CUANTO:
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE LEY
