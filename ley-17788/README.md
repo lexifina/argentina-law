@@ -1,0 +1,11 @@
+# Ley 17.788: CONVENIO DE CREDITO SUSCRIPTO CON ESTADOS UNIDOS - APROBACION
+
+APRUEBASE EL CONVENIO DE CREDITO POR DOLARES SETENTA Y CINCO MILLONES (U$S. 75.000.000), FIRMADO EN WASHINGTON. D.C., EL 30 DE ABRIL DE 1968 POR EL SECRETARIO DEL TESORO DE LOS ESTADOS UNIDOS DE AMERICA POR UNA PARTE Y, POR LA OTRA, EL SEÑOR EMBAJADOR D. ALVARO C. ALSOGARAY EN NOMBRE Y REPRESENTACION DEL BANCO CENTRAL DE LA REPUBLICA ARGENTINA.
+
+Sancionada: 1968-06-24 · Boletín Oficial: 1968-07-01 (N° 21467) · InfoLEG id 203039
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1968-07-10 | <https://www.argentina.gob.ar/normativa/nacional/203039/texto> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
