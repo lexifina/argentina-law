@@ -1,0 +1,1 @@
+Dada en la Sala de Sesiones del Congreso Argentino, en Buenos Aires, a los doce días del mes de Diciembre del año mil novecientos cuarenta y seis. - Fdo: J. H. QUIJANO - Alberto H. Reales - Ricardo C. Guardo. - Rafael V. González.
