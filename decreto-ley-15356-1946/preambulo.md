@@ -1,0 +1,5 @@
+DECRETO LEY 15.356/1946
+REGIMEN LABORAL DEL PERSONAL OBRERO DE LAS EMPRESAS PETROLERAS PARTICULARES.
+BUENOS AIRES, 28 de mayo de 1946
+El Presidente de la NaciÃ³n Argentina, en Acuerdo General de
+Ministros, decreta:
