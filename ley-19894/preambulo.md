@@ -1,0 +1,7 @@
+Ley 19.894
+CONVENIO ENTRE LA LOTERIA NACIONAL Y CASINOS Y LA PROVINCIA DE BUENOS AIRES.
+BUENOS AIRES, 16 de octubre de 1972
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DEL LEY:
