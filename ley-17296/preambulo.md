@@ -1,0 +1,7 @@
+Ley 17.296
+REGIMEN PREVISIONAL DE LA CAJA NACIONAL DE PREVISION PARA EMPRESARIOS.
+BUENOS AIRES, 23 de mayo de 1967
+En uso de las atribuciones conferidas por el artículo, 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
