@@ -1,0 +1,26 @@
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINTE DIAS DEL MES DE JUNIO DEL AÑO DOS MIL UNO.
+— REGISTRADO BAJO EL N° 25.440 —
+RAFAEL PASCUAL. — MARIO A. LOSADA. — Roberto C. Marafioti. — Juan C. Oyarzún.
+NOMINA ANEXA
+NOMBRE
+PAIS
+DIDIER del VALIO, Abel Armando
+España
+FERNANDEZ RODRIGUEZ, Pedro
+España
+HUBER CEJAS, Miguel Adolfo
+España
+IRIARTE LEGNA, Marta Inocencia
+España
+MENGUAL PEREZ, Juan Bautista
+España
+MAISONNAVE, Emilio Ricardo
+Francia
+VIGO LEGUIZAMON, Mario Florencio
+Francia
+TESONE, Juan Eduardo
+Francia
+POSANZINI, Pablo Alberto
+Italia
+FELICE, Carlos Antonio
+Italia
