@@ -1,0 +1,7 @@
+REGISTRO NACIONAL DE CONTRATOS DE LICENCIAS Y TRANSFERENCIA TECNOLOGICA
+Ley N° 19.231
+Creáse.
+Bs. As., 10/9/71.
+En uso de las atribuciones conferidas por el artículo 5° del Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACIÓN ARGENTINA SANCIONA Y PROMULGA CON FUERZA DE
+LEY:
