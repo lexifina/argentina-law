@@ -1,0 +1,11 @@
+# Ley 21.775: FACULTAD DEL PODER EJECUTIVO A RESTRINGIR EXPORTACIONES DE MATERIALES O EFECTOS CRITICOS
+
+AUTORIZACION AL PODER EJECUTIVO NACIONAL PARA ESTABLECER RESTRICCIONES CUALITATIVAS Y/O CUANTITATIVAS A LA EXPORTACION, RELATIVOS A MATERIALES O EFECTOS CRITICOS O QUE CONTRIBUYAN AL POTENCIAL MILITAR CUANDO MEDIEN RAZONES DE SEGURIDAD NACIONAL.
+
+Sancionada: 1978-04-05 · Boletín Oficial: 1978-04-10 (N° 23889) · InfoLEG id 189798
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1978-04-11 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/185000-189999/189798/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
