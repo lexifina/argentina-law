@@ -1,0 +1,9 @@
+ORGANISMOS DEL ESTADO
+Ministerio de Economía
+Créase la Dirección Nacional de Policía Fiscal Federal.
+LEY N° 20.644
+Sancionada: Enero 25 de 1974.
+Promulgada: Febrero 5 de 1974
+POR CUANTO:
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC.
+SANCIONAN CON FUERZA DE LEY
