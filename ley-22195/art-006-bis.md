@@ -1,0 +1,5 @@
+ARTICULO 6º bis
+[Marcas: marcas notoriamente conocidas]
+1) Los países de la Unión se comprometen, bien de oficio, si la legislación del país lo permite, bien a instancia del interesado, a rehusar o invalidar el registro y a prohibir el uso de una marca de fábrica o de comercio que constituya la reproducción, imitación o traducción, susceptibles de crear confusión, de una marca que la autoridad competente del país del registro o del uso estimare ser allí notoriamente conocida como siendo ya marca de una persona que pueda beneficiarse del presente Convenio y utilizada para productos idénticos o similares. Ocurrirá lo mismo cuando la parte esencial de la marca constituya la reproducción de tal marca notoriamente conocida o una imitación susceptible de crear confusión con ésta.
+2) Deberá concederse un plazo mínimo de cinco años, a partir de la fecha del registro, para reclamar la anulación de dicha marca. Los países de la Unión tienen la facultad de prever un plazo en el cual deberá ser reclamada la prohibición del uso.
+3) No se fijará plazo para reclamar la anulación o la prohibición de uso de las marcas registradas o utilizadas de mala fe.
