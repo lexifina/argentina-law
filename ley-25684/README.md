@@ -1,0 +1,11 @@
+# Ley 25.684: ELECCIONES PRESIDENCIALES: 27/4/2003
+
+CONVOCASE AL ELECTORADO DE LA NACION ARGENTINA PARA QUE EL DIA 27 DE ABRIL DE 2003, PROCEDA A ELEGIR PRESIDENTE Y VICEPRESIDENTE DE LA NACION Y SI CORRESPONDIERA, A LA ELECCION EN SEGUNDA VUELTA ELECTORAL EL DIA 18 DE MAYO DE 2003. SUSPENDASE LO DISPUESTO EN EL ARTICULO 53 DE LA LEY NRO. 19.945 Y LA APLICACION DE LA LEY NRO. 25.611, CON EXCEPCION DE LOS ARTICULOS 2RO. Y 5RO..
+
+Sancionada: 2002-11-28 · Boletín Oficial: 2003-01-03 (N° 30060) · InfoLEG id 81040
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2003-01-12 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/80000-84999/81040/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
