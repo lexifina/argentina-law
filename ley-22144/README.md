@@ -1,0 +1,11 @@
+# Ley 22.144: IMPUESTOS COMBUSTIBLES GASEOSOS - DEJANSE SIN EFECTO LAS EXENCIONES GENERICAS
+
+NO SERAN DE APLICACION LAS EXENCIONES GENERICAS DE IMPUESTOS, PRESENTES O FUTURAS, RESPECTOS DEL IMPUESTO A LOS COMBUSTIBLES GASEOSOS CREADO POR EL ARTICULO 21 DE LA LEY N° 16.656, EN CUANTO LA NORMA RESPECTIVA NO HAYA INCLUIDO, EN FORMA EXPRESA, LA EXENCION DE DICHO TRIBUTO.
+
+Sancionada: 1980-01-28 · Boletín Oficial: 1980-02-01 (N° 24347) · InfoLEG id 226652
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1980-02-10 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/225000-229999/226652/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
