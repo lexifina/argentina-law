@@ -1,0 +1,7 @@
+Ley 21.734
+ACTUALIZACION MONETARIA DE IMPUESTOS PERCIBIDOS POR LA DIRECCION GENERAL IMPOSITIVA.
+BUENOS AIRES, 17 de enero de 1978
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto para el Proceso de Reorganización Nacional,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
