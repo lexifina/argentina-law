@@ -1,0 +1,11 @@
+# Ley 22.722: ARTICULOS - MODIFICASE
+
+MODIFICASE EL ARTICULO 4º DE LA LEY Nº 21.212, DE CREACION DE NUEVOS REGISTROS NOTARIALES EN LA CAPITAL FEDERAL PARA ESCRIBANOS MATRICULADOS EN LA CAPITAL FEDERAL A LA FECHA DE SU SANCION, Y ESCRIBANOS DE LA PROVINCIA DE BUENOS AIRES QUE ACREDITARON EL EJERCICIO DE SU PROFESION EN FORMA HABITUAL EN LA CAPITAL FEDERAL CON ANTERIORIDAD AL 1º/3/74.
+
+Sancionada: 1983-01-27 · Boletín Oficial: 1983-01-31 (N° 25101) · InfoLEG id 259414
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1983-02-09 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/255000-259999/259414/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
