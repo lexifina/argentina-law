@@ -1,0 +1,6 @@
+MUNICIPALIDAD DE LA CIUDAD DE BUENOS AIRES
+Introdúcense modificaciones a la Ley Orgánica Municipal número 19.987.
+LEY Nº 23.116
+Sancionada: Setiembre 30 de 1984.
+Promulgada: Octubre 19 de 1984.
+EL SENADO Y CAMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE LEY:
