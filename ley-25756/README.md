@@ -1,0 +1,11 @@
+# Ley 25.756: PROTOCOLO ADICIONAL - COOPERACION ESPACIAL- BRASIL
+
+APRUEBASE EL PROTOCOLO ADICIONAL AL ACUERDO MARCO DE COOPERACION EN APLICACIONES PACIFICAS DE CIENCIA Y TECNOLOGIA ESPACIALES SUSCRIPTO CON EL GOBIERNO DE LA REPUBLICA FEDERATIVA DEL BRASIL RELATIVO A LA CONCESION DE RECIPROCIDAD EN LA ADQUISICION DE EQUIPAMIENTO PARA LA COOPERACION ESPACIAL.
+
+Sancionada: 2003-07-16 · Boletín Oficial: 2003-08-11 (N° 30210) · InfoLEG id 87490
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2003-08-20 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/85000-89999/87490/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
