@@ -1,0 +1,7 @@
+Ley 19.584
+PAGO DE INDEMNIZACION A LOS ENFERMOS AFECTADOS POR EL MAL DE HANSEN.
+BUENOS AIRES, 20 de abril de 1972
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
