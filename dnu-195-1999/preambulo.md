@@ -1,0 +1,18 @@
+DEUDA PUBLICA
+Decreto 195/99
+Dispónense diversas operaciones de crédito público, dentro del monto total autorizado por el artículo 2º de la Decisión Administrativa Nº 469/99. Sustitúyese la planilla Nº 14, anexa al artículo 5º de la Ley Nº 25.064.
+Bs. As., 31/12/99
+VISTO el Presupuesto General de la Administración Nacional para el ejercicio de 1999 aprobado por la Ley Nº 25.064, distribuido por la Decisión Administrativa Nº 1 del 4 de enero de 1999, la Ley Nº 25.205, el Decreto Nº 1436 de fecha 2 de diciembre de 1999, el Decreto Nº 67 del 17 de diciembre de 1999, el Decreto Nº 162 de fecha 28 de diciembre de 1999, el Decreto Nº 69 de fecha 17 de diciembre de 1999, el Decreto Nº 160 de fecha 28 de diciembre de 1999 la Decisión Administrativa Nº 469 del 26 de noviembre de 1999, y
+CONSIDERANDO:
+Que mediante los Decretos de Necesidad y Urgencia Nº 1436/99, Nº 67/99 y Nº 162/99 se dispuso el otorgamiento de anticipos para la PROVINCIA DE CORRIENTES para el presente ejercicio fiscal por la suma de PESOS SESENTA MILLONES ($ 60.000.000) en cumplimiento de las disposiciones contenidas en la Ley Nº 25.205.
+Que por el Decreto Nº 69/99 de Necesidad y Urgencia se aprueba un cambio en las fuentes de financiamiento del ORGANISMO DESCENTRALIZADO 850 - ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL, dependiente de la JURISDICCION 75 - MINISTERIO DE TRABAJO, EMPLEO Y FORMACION DE RECURSOS HUMANOS, por un importe de PESOS TRESCIENTOS OCHENTA MILLONES ($ 380.000.000).
+Que mediante Decreto Nº 160/99 de Necesidad y Urgencia se resolvió efectuar un aporte al INSTITUTO NACIONAL DE SERVICIOS SOCIALES PARA JUBILADOS Y PENSIONADOS por la suma de PESOS CIEN MILLONES ($ 100.000.000) con el objeto de mejorar su situación económica y financiera.
+Que asimismo, debido a que la disminución de la actividad económica ha provocado una menor percepción de los recursos estimados, se estima necesario ampliar adicionalmente en la suma de PESOS DOSCIENTOS VEINTIDOS MILLONES CUATROCIENTOS DOS MIL CUATROCIENTOS TREINTA Y NUEVE ($ 222.402.439) el financiamiento previsto en la planilla Nº 14 anexa al artículo 5º de la Ley Nº 25.064, a fin de atender necesidades mínimas e impostergables a cargo del ESTADO NACIONAL.
+Que por otra parte, en uso de las facultades previstas por el artículo 6º de la Ley Nº 25.064, a través del artículo 2º de la Decisión Administrativa Nº 469/99 se dispuso la realización de operaciones de crédito público adicionales por un importe de hasta VALOR NOMINAL PESOS DOS MIL MILLONES ($ 2.000.000.000).
+Que en consecuencia resulta necesario afectar a la financiación del presente ejercicio el importe que corresponde de las colocaciones autorizadas por el artículo 2º de la Decisión Administrativa Nº 469/99, sin sujeción a lo dispuesto por el artículo 6º de la Ley Nº 25.064.
+Que además se requiere efectuar cambios a las características de las operaciones de crédito público detalladas en la planilla Nº 14 anexa al artículo 5º de la Ley Nº 25.064 modificada por la planilla anexa al artículo 1º de la Decisión Administrativa Nº 469/99 a los efectos de adecuarla a las operaciones de crédito público que se incorporan por la presente medida.
+Que atento a la urgencia de resolver la situación descripta y dar cumplimiento a los compromisos asumidos por las normas citadas es imperioso el dictado de la medida proyectada, configurando una circunstancia excepcional que hace imposible seguir los trámites ordinarios previstos en la CONSTITUCIÓN NACIONAL para la sanción de las leyes.
+Que el presente se dicta en uso de las atribuciones emergentes del artículo 99, inciso 3 de la CONSTITUCION NACIONAL.
+Por ello,
+EL PRESIDENTE DE LA NACION ARGENTINA EN ACUERDO GENERAL DE MINISTROS
+DECRETA:
