@@ -1,0 +1,11 @@
+# Ley 24.608: BUQUES PESQUEROS - MEDIDAS INTERNACIONALES
+
+APRUEBASE EL 'ACUERDO PARA PROMOVER EL CUMPLIMIENTO DE LAS MEDIDAS INTERNACIONALES DE CONSERVACION Y ORDENACION POR LOS BUQUES PESQUEROS QUE PESCAN EN ALTA MAR', APROBADO POR LA CONFERENCIA DE LA ORGANIZACION DE LAS NACIONALES UNIDAS PARA LA AGRICULTURA Y LA ALIMENTACION (FAO) EL 24 DE NOVIEMBRE DE 1993.
+
+Sancionada: 1995-12-07 · Boletín Oficial: 1996-01-18 (N° 28314) · InfoLEG id 32388
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1996-01-27 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/30000-34999/32388/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
