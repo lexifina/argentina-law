@@ -1,0 +1,11 @@
+# Ley 24.552: COOPERACION TRAFICO ILICITO DE ESTUPEFACIENTES Y SUSTANCIAS PSICOTROPICAS - REPUBLICA DE CUBA
+
+APRUEBASE UN ACUERDO SUSCRIPTO ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE CUBA SOBRE COOPERACION PARA COMBATIR EL TRAFICO ILICITO DE ESTUPEFACIENTES Y SUSTANCIAS PSICOTROPICAS, SUSCRIPTO EN LA HABANA -REPUBLICA DE CUBA- EL 6 DE ABRIL DE 1994.
+
+Sancionada: 1995-09-13 · Boletín Oficial: 1995-10-18 (N° 28251) · InfoLEG id 28390
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1995-10-27 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/28390/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
