@@ -1,0 +1,11 @@
+# Ley 19.574: CONVENIO MULTINACIONAL ACTIVIDADES CENTRO REGIONAL DE SISMOLOGIA PARA AMERICA DEL SUR - APROBACION
+
+APRUEBASE EL 'CONVENIO MULTINACIONAL PARA LA PROSECUCION DE LAS ACTIVIDADES DEL CENTRO REGIONAL DE SISMOLOGIA PARA AMERICA DEL SUR' (CERESIS), SUSCRIPTO POR LA REPUBLICA ARGENTINA EN LA CIUDAD DE LIMA EL 15 DE OCTUBRE DE 1971, CUYO TEXTO FORMA PARTE DE LA PRESENTE LEY.
+
+Sancionada: 1972-04-18 · Boletín Oficial: 1972-06-13 (N° 22441) · InfoLEG id 216424
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1972-06-22 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/216424/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
