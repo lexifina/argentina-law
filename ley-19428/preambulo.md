@@ -1,0 +1,7 @@
+Ley 19.428
+CANCELACION REGISTRAL DEL ASEGURADOR EN EL REGISTRO DE ENTIDADES DE SEGUROS.
+BUENOS AIRES, 31 de diciembre de 1971
+En uso de las atribuciones que le confiere el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
