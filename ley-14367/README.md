@@ -1,0 +1,11 @@
+# Ley 14.367: SE SUPRIMEN LAS DISCRIMINACIONES ENTRE LOS HIJOS NACIDOS DENTRO Y FUERA DEL MATRIMONIO
+
+SUPRIMENSE LAS DISCRIMINACIONES PUBLICAS Y OFICIALES ENTRE LOS HIJOS NACIDOS DE PERSONAS UNIDAS ENTRE SI POR MATRIMONIO Y DE PERSONAS NO UNIDAS ENTRE SI POR MATRIMONIO Y LAS CALIFICACIONES QUE LA LEGISLACION VIGENTE ESTABLECE RESPECTO A ESTOS ULTIMOS.
+
+Sancionada: 1954-09-30 · Boletín Oficial: 1954-11-03 (N° 17765) · InfoLEG id 296665
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1954-11-04 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/295000-299999/296665/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
