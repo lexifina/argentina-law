@@ -1,0 +1,4 @@
+Decreto Ley 32.412/45
+REGIMEN DE REMUNERACIONES Y VACACIONES DEL TRABAJO DE LOS MENORES DE 14 A 18 AÑOS.
+BUENOS AIRES, 17 de diciembre de 1945
+El Presidente de la Nación Argentina, decreta:
