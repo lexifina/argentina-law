@@ -1,0 +1,37 @@
+ANEXO II
+INSTITUTO NACIONAL DE SEMILLAS (INASE)
+OBJETIVOS:
+1) Entender en la aplicación de la Ley N° 20.247 —Ley de Semillas y Creaciones Fitogenéticas—.
+2) Entender en la certificación de la calidad, nacional e internacional, de todo órgano vegetal destinado para siembra, plantación o propagación, observando los acuerdos firmados o a firmarse en la materia.
+3) Entender en la protección de la propiedad intelectual de las semillas y creaciones fitogenéticas y biotecnológicas.
+4) Proponer las normas y ejercer el poder de policía para asegurar a los agricultores la identidad y la calidad de la semilla que adquieren.
+ANEXO III
+DIRECCION NACIONAL DE SEMILLAS
+RESPONSABILIDAD PRIMARIA:
+Elaborar y proponer las normas referidas a estándares de calidad de todo órgano de propagación vegetal e instrumentar su cumplimiento.
+Entender en la certificación de la calidad en concordancia con las normas internacionales vigentes en la materia a las que nuestro país esté adherido o adhiera en el futuro.
+Entender en la protección de la propiedad intelectual de las nuevas variedades de plantas conforme a las normas nacionales e internacionales en la materia.
+ACCIONES:
+1) Controlar la identidad y la calidad de las semillas y otros órganos de propagación vegetal.
+2) Certificar la identidad varietal de las semillas destinadas al mercado externo de acuerdo a las normas de la ORGANIZACION PARA LA COOPERACION Y EL DESARROLLO ECONOMICO (OECD).
+3) Ejecutar los procedimientos y controles tendientes a otorgar los títulos de propiedad a las nuevas variedades que reúnan las exigencias requeridas, administrando los registros de su área de competencia..
+4) Controlar, a solicitud de parte interesada, la calidad de las semillas de importación y exportación de acuerdo a las normas de la ASOCIACION INTERNACIONAL DE ENSAYO DE SEMILLAS (ISTA).
+5) Entender en la certificación de la calidad de las creaciones biotecnológicas y la protección de su propiedad intelectual.
+DIRECCION DE SERVICIOS ADMINISTRATIVOS
+RESPONSABILIDAD PRIMARIA:
+Programar, dirigir, ejecutar y controlar la gestión económica, financiera, de recursos humanos y bienes patrimoniales del INSTITUTO NACIONAL DE SEMILLAS (INASE) y conducir las gestiones destinadas al dilingenciamiento del despacho administrativo,
+ACCIONES:
+1) Elaborar y controlar la ejecución del presupuesto anual de erogaciones y cálculo de recursos del INSTITUTO NACIONAL DE SEMILLAS (INASE).
+2) Recaudar, registrar y controlar los recursos del INSTITUTO NACIONAL DE SEMILLAS (INASE) y administrar, custodiar y disponer de los fondos y valores y documentos que los representen provenientes de las recaudaciones o de cualquier otro ingreso permanente o eventual del área de su competencia.
+3) Conducir las actividades relacionadas con la administración de personal.
+4) Administrar y realizar las tareas de conservación, vigilancia y mantenimiento de los bienes muebles e Inmuebles del INSTITUTO NACIONAL DE SEMILLAS (INASE), asegurando la eficiente prestación de los servidos internos.
+5) Diseñar e implementar sistemas de control y de auditoria en lo referido a aspectos operativos, económicos, financieros y patrimoniales del INSTITUTO NACIONAL DE SEMILLAS (INASE).
+DIRECCION DE ASUNTOS JURIDICOS
+RESPONSABILIDAD PRIMARIA:
+Entender en todas las cuestiones de índole jurídica inherentes al accionar del Instituto.
+ACCIONES:
+1) Dictaminar en todas las áreas de competencia del Instituto, en especial en la aplicación de sanciones regladas por el Capítulo VII de la Ley N° 20.247 y su Decreto reglamentario.
+2) Intervenir en la elaboración de proyectos de leyes, decretos y demás actos administrativos que hacen al sector semillerista.
+3) Elaborar los dictámenes obligatorios normados por el artículo 7° de la Ley Nacio nal de Procedimientos. Administrativos (Ley N° 19.549 y su modificatoria) y el *Reglamento de Procedimientos Administrativos* Decreto N° 1759/72 T.O. 1991.
+4) Instruir los sumarlos administrativos por aplicación de las Leyes Nos. 22.140 y 20.247 según el caso.
+5) Ejercer la representación legal del Instituto en todos los juicios en que éste sea parte.
