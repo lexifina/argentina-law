@@ -1,0 +1,6 @@
+LEY 13.519
+APROBACION DE UN CONVENIO PARA ESTABLECER RELACIONES DIPLOMATICAS CON YUGOSLAVIA.
+BUENOS AIRES, 10 de junio de 1949
+El Senado y la Cámara de Diputados de la Nación Argentina, reunidos
+en Congreso, etc.
+SANCIONAN CON FUERZA DE LEY
