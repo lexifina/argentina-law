@@ -1,0 +1,11 @@
+# Ley 22.092: ORGANIZACION CONSULTIVA MARITIMA INTERGUBERNAMENTAL - APROBACION ENMIENDAS DEL CONVENIO
+
+APRUEBANSE LAS ENMIENDAS A LA CONVENCION RELATIVA A LA ORGANIZACION CONSULTIVA MARITIMA INTERGUBERNAMENTAL, ADOPTADAS EN EL NOVENO PERÍODO DE SESIONES DE LA ASAMBLEA DE LA OCMI POR RESOLUCIÓN A. 358 (IX) DE FECHA 14 DE NOVIEMBRE DE 1975, CUYO TEXTO FORMA PARTE DE LA PRESENTE LEY.
+
+Sancionada: 1979-10-19 · Boletín Oficial: 1979-10-26 (N° 24279) · InfoLEG id 215478
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1979-11-04 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/215478/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
