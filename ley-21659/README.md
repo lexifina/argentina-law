@@ -7,5 +7,6 @@ Sancionada: 1977-10-06 · Boletín Oficial: 1977-10-12 (N° 23764) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1977-10-21 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/75000-79999/77206/norma.htm> |
+| texto actualizado (InfoLEG) | 1980-02-03 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/75000-79999/77206/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
