@@ -1,6 +1,8 @@
-ORGANISMOS NACIONALES DE PREVISION
-LEY Nº 17.040
-Normas para la actuación de apoderados y gestores.
-Bs. As., 30/11/66
-En uso de las atribuciones conferidas por el Artículo 5º del Estatuto de la Revolución Argentina,
-EL PRESIDENTE DE LA NACION ARGENTINA, SANCIONA Y PROMULGA CON FUERZA DE LEY:
+Secretaría de Seguridad Social
+PREVISION SOCIAL
+Apruébase el ordenamiento del decreto-ley 17.040/66.
+RESOLUCION Nº 356
+Bs. As., 10/6/74
+VISTO el Decreto 382/71, por el cual el Poder Ejecutivo delegó en esta Secretaría de Estado la facultad de ordenar las leyes atinentes a la seguridad social, que le otorga el Decreto-Ley 18.892/70,
+EL SECRETARIO DE SEGURIDAD SOCIAL
+RESUELVE:
