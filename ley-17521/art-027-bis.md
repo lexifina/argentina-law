@@ -1,0 +1,2 @@
+ARTICULO 27 bis
+Cualquier conflicto entre dos o más países de la Unión, relativo a la interpretación o aplicación de la presente Convención, que no fuera solucionado por vía de negociación, será llevado ante la Corte Internacional de Justicia para que ésta lo decida, a menos que los países en cuestión no convengan otra forma de solución. La Oficina Internacional deberá ser informada del conflicto que se ha llevado a la Corte por el país requirente: la Oficina lo comunicará a los demás países de la Unión.
