@@ -1,0 +1,7 @@
+Ley 18.979
+BENEFICIOS TRIBUTARIOS PARA EMISION DE ACCIONES SOCIETARIAS.
+BUENOS AIRES, 14 de abril de 1971
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
