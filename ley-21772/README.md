@@ -1,0 +1,11 @@
+# Ley 21.772: VIVIENDA-PROVINCIAS-SAN JUAN-EMERGENCIAS SOCIALES-BANCO HIPOTECARIO NACIONAL-INSCRIPCION REGISTRAL
+
+FINANCIACION DEL BANCO HIPOTECARIO NACIONAL PARA LA ADQUISICION, CONSTRUCCION, REPARACION, REFACCION O AMPLIACION DE LA VIVIENDA DE LOS DAMNIFICADOS POR LOS MISMOS OCURRIDOS EN LA PROVINCIA DE SAN JUAN A PARTIR DEL MES DE NOVIEMBRE DE 1977.
+
+Sancionada: 1978-03-30 · Boletín Oficial: 1978-04-07 (N° 23888) · InfoLEG id 285982
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1978-04-16 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/285000-289999/285982/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
