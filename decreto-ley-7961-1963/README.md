@@ -1,0 +1,11 @@
+# Decreto-Ley 7.961/1963: INSTITUTO NACIONAL DE SALUD MENTAL
+
+SIN EFICACIA POR OBJETO CUMPLIDO-DA POR TERMINADO EL PERIODO DE ORGANIZACION DEL INSTITUTO NACIONAL DE SALUD MENTAL-MODIFICA DECRETO LEY 12.628/57 DE CREACION Y ORGANIZACION DE DICHO INSTITUTO (DECRETO LEY 12.628/57 SIN EFICACIA POR NUEVO REGIMEN POR LEY 17. 469)-DESIGNACION ASCENSO,RETROGRADACION Y REMOCION DE PERSONAL
+
+Sancionada: 1963-09-25 · Boletín Oficial: 1963-10-02 (N° 20236) · InfoLEG id 299940
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1963-10-03 | <https://www.argentina.gob.ar/normativa/nacional/299940/texto> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
