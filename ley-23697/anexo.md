@@ -79,8 +79,14 @@ La distribución de este monto global entre las series correspondientes a las di
 Art. 2°.- Facúltase al BANCO CENTRAL DE LA REPUBLICA ARGENTINA para determinar el procedimiento para la reconversión de los depósitos ajustables regulados por la Comunicación "A" 1388.
 Art. 3°.- Dése cuenta al HONORABLE CONGRESO DE LA NACION.
 Art. 4°.- Comuníquese, publíquese, dése a la Dirección Nacional del Registro Oficial y archívese. MENEM - Néstor M. Rapanelli.
+Nota Infoleg:
+- Las normas de excepción oportunamente dictadas por el Poder Ejecutivo Nacional mantendrán su vigencia a los fines establecidos en el art 1 del Decreto N° 1930/90, desde la fecha del mismo por art 1 del Decreto N°2351/90 B.O. 14/11/1990
+- Por Decreto N° 1215/92 se excluye a las universidades nacionales de la aplicación de leyes y decretos reglamentarios de Emergencia Económica y Reforma del Estado B.O. 21/7/1992
+- Por art 4 Decreto N°1853/1993 B.O. 8/9/1993 T.O. de Ley N°21.382 se definen las actividades de índole económica o productiva
+- se encuentran alcanzados por las previsiones de esta ley los aportes y contribuciones con destino a la seguridad social, adeudados por los sujetos indicados y por periodos contenidos en esta norma, por art. 1 Decreto N° 454/99 B.O.11/05/1999
+- Se encuentran marcados en negrita los artículos observados por Decreto N°769/89.
 Decreto Nº 769/89
-Bs. As. 15/9/89
+Bs.As. 15/9/89
 VISTO el proyecto de Ley Nº 23.967, sancionado el 1º de septiembre de 1989 y comunicado por el HONORABLE CONGRESO DE LA NACION a los efectos del artículo 69 de la Constitución Nacional, y
 CONSIDERANDO:
 Que analizando el texto de ese proyecto se ha advertido que, si bien es conveniente la promulgación en mérito a la excepcional importancia que reviste su contenido, corresponde igualmente observar en forma parcial algunas de sus disposiciones para garantizarle efectiva operatividad y el cumplimiento del objeto que se propone.
@@ -93,7 +99,7 @@ Por ello:
 EL PRESIDENTE DE LA NACION ARGENTINA
 DECRETA:
 Artículo 1º- Obsérvanse las siguientes partes del proyecto de Ley registrado bajo el Nº 23.697:
-a) El segundo párrafo del artículo 63 en cuanto establece porcentajes de ajuste para las actuaciones de indemnizaciones dispuestas en juicios de contenido patrimonial derivados de Contratos de Seguros;
+a)El segundo párrafo del artículo 63 en cuanto establece porcentajes de ajuste para las actuaciones de indemnizaciones dispuestas en juicios de contenido patrimonial derivados de Contratos de Seguros;
 b) El Capítulo XXVIII "Régimen penal tributario y previsional" (Artículo 64 al 83).
-Art. 2º - Con las salvedades establecidas en el artículo anterior, promúlgase y téngase por Ley de la Nación el proyecto de Ley registrado bajo el Nº 23.697.
+Art. 2º- Con las salvedades establecidas en el artículo anterior, promúlgase y téngase por Ley de la Nación el proyecto de Ley registrado bajo el Nº 23.697.
 Art. 3º - Comuníquese, publíquese, dése a la DIRECCION NACIONAL DEL REGISTRO OFICIAL y archívese.- MENEM. - Eduardo Bauzá. - José R. Dromi. - Antonio F. Salonia. - Italo A. Luder.- Domingo F. Cavallo. - Julio C. Corzo. - Néstor M. Rapanelli.- Alberto J. Triaca.
