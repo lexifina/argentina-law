@@ -1,0 +1,11 @@
+# Ley 24.568: SERVICIOS. FACTURACION - MODIFICACION
+
+SUSTITUYESE EL ARTICULO 31 DE LA LEY 24.240, DE DEFENSA DEL CONSUMIDOR. EMPRESA DE SERVICIO PUBLICO DOMICILIARIO. FACTURACION. PROMEDIO. PROHIBICION DE QUE EXCEDA UN 75% EL PROMEDIO DE UN PERIODO -DEFINIDO POR LEY-. USUARIO. FORMA Y PLAZO DE PRESENTACION.TASAS DE INTERES POR FACTURAS DE SERVICIOS PUBLICOS PAGADAS FUERA DE TERMINO. LIMITE.-
+
+Sancionada: 1995-09-27 · Boletín Oficial: 1995-10-31 (N° 28260) · InfoLEG id 29218
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1995-11-09 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/29218/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
