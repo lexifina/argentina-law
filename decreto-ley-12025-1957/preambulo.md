@@ -1,0 +1,3 @@
+Decreto Ley 12.025/57
+CONCESION DE PATENTES.
+BUENOS AIRES, 1 de octubre de 1957
