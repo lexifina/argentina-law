@@ -1,0 +1,11 @@
+# Ley 20.459: DELEGACION DE FACULTADES
+
+AUTORIZASE AL PODER EJECUTIVO A DELEGAR EN EL COMANDO EN JEFE DEL EJERCITO LA FACULTAD DE TOMAR A SU CARGO TOTAL O PARCIALMENTE, EL PROYECTO, DIRECCION Y EJECUCION DE OBRAS DE BIEN PUBLICO A REQUERIMIENTO DE ENTES PUBLICOS O PRIVADOS EN AQUELLAS ZONAS DONDE EL COSTO DE ESTAS SEA EXCESIVO O CUANDO RAZONES DE URGENCIA LO IMPONGAN. DEROGASE LA LEY N° 17.633.
+
+Sancionada: 1973-05-23 · Boletín Oficial: 1973-06-11 (N° 22684) · InfoLEG id 231520
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 1973-06-20 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/230000-234999/231520/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
