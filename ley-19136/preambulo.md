@@ -1,0 +1,7 @@
+Ley 19.136
+CONDICIONES DE TRABAJO Y SALARIOS PARA EL PERSONAL DE LA ACTIVIDAD AZUCARERA.
+BUENOS AIRES, 22 de julio de 1971
+En uso de las atribuciones conferidas por el artículo 5 del
+Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA
+SANCIONA Y PROMULGA CON FUERZA DE LEY:
