@@ -1,46 +1,16 @@
-ARTICULO 23. — El hecho imponible se considerará configurado:
-a) Para los hechos imponibles previstos en el artículo 19, inciso a): al efectuarse el débito en la respectiva cuenta.
-b) Para los hechos imponibles previstos en el artículo 19 incisos b) y c): al realizarse los respectivos pagos, acreditaciones o puesta a disposición de los fondos. Para el caso de giros y transferencias en oportunidad de efectuarse la emisión de los mismos.
-ARTIUCULO 24. — La alícuota general del impuesto será del TRES POR MIL (3 0/00).
-En tanto se cumplan las previsiones mencionadas en el artículo siguiente y únicamente por los hechos imponibles previstos en el artículo 19, inciso a), de la presente ley, dicha alícuota será reducida al UNO POR MIL (1 0/00) para los débitos correspondientes a cuentas de los contribuyentes que se mencionan a continuación:
-a) Corredores y comisionistas de granos registrados en la Junta Nacional de Granos.
-b) Consignatarios de ganado registrados en la Junta Nacional de Carnes.
-c) Entidades que operen sistemas de tarjetas de crédito o de compra, únicamente por los pagos a los establecimientos adheridos.
-d) Agentes de mercado abierto.
-e) Las cooperativas.
-f) Los débitos en cuentas corrientes abiertas a nombre de entidades comprendidas en la Ley de Entidades Financieras, agentes de bolsa registrados como tales en las bolsas o mercados de valores, corredores, casas de cambio y agencias de cambio autorizadas por el Banco Central de la República Argentina y agentes de mercado abierto y los giros y transferencias de los que sean ordenantes, siempre que dichas cuentas giros o transferencias se utilicen en forma exclusiva para pagos derivados de la realización de sus operaciones de intermediación y de servicios, respecto de las cuales, dichos sujetos, sean pagadores efectivos y actúen a nombre y por cuenta propios.
-ARTICULO 25. — La reducción de la alícuota prevista en el artículo anterior será procedente en tanto, en las respectivas cuentas corrientes, se registren únicamente débitos generados por los conceptos que se mencionan a continuación:
-a) Para los sujetos comprendidos en el artículo 24 incisos a) y b): por los pagos realizados a sus comitentes como consecuencia de las operaciones encomendadas por éstos.
-b) Para los sujetos comprendidos en el artículo 24, inciso e): por los pagos realizados por la compra de combustibles líquidos.
-c) Para los sujetos comprendidos en el artículo 24, inciso f): todas sus operaciones.
-d) Para los sujetos comprendidos en el artículo 24, inciso f): cuando los beneficiarios de los pagos sean los mismos clientes con los que se hayan concretado las operaciones que dieran origen a ellos.
-A los fines precedentes será de aplicación el artículo 27.
-ARTICULO 26. — Estarán exentos del impuesto:
-a) Los hechos imponibles correspondientes a:
-1) El Estado nacional, provincial y municipal, así como también de sus respectivas reparticiones, excluidas las entidades y organismos comprendidos en el artículo 1º de la ley 22.016 y sus modificaciones.
-2) Las misiones diplomáticas y consulares extranjeras acreditadas a condición de reciprocidad.
-3) Las entidades reconocidas como exentas por la Dirección General Impositiva, en virtud de lo dispuesto por los incisos e), f) y g) del artículo 20 de la Ley de Impuesto a las Ganancias, texto ordenado en 1986 y sus modificaciones.
-4) Las personas jurídicas regidas por la ley 23.298 y sus modificatorias.
-5) Operaciones realizadas entre el Banco Central de la República Argentina y las instituciones comprendidas en la Ley de Entidades Financieras.
-6) Operaciones realizadas entre sí por instituciones comprendidas en la Ley de Entidades Financieras, sólo en aquellos casos en que el pagador efectivo y el beneficiario efectivo del correspondiente pago fueran dichas instituciones actuando a nombre y por cuenta propia.
-7) Las empresas de transporte internacional constituidas en países con los cuales, en virtud de Convenios Internacionales, se hubieran establecido o se establezcan exenciones de carácter tributario.
-b) Los débitos correspondientes a:
-1) Asientos y contrasientos por error.
-2) Anulaciones de documentos no corrientes previamente acreditados en cuenta.
-3) Cuentas utilizadas en forma exclusiva en el desarrollo específico de su actividad por los mercados de valores y de cereales de las respectivas bolsas y las bolsas de comercio que no tengan organizados mercados de valores y/o cereales.
-c) Los débitos en cuentas corrientes originados por transferencias de fondo que se efectúen por cualquier medio, excepto mediante el uso de cheques, con destino a otras cuentas corrientes abiertas a nombre del ordenante de tales transferencias.
-No regirá esta exención cuando las cuentas pertenezcan a más de una persona jurídica aunque estén a nombre de sus apoderados o mandatarios.
-d) Los débitos que generen un impuesto inferior a CIENTO CINCUENTA AUSTRALES (A 150). Dicho importe será actualizados por la Dirección General Impositiva de conformidad a lo previsto en el artículo 182 de la ley 11.683, texto ordenado en 1978 y sus modificaciones y regirá de acuerdo a sus disposiciones.
-e) Los débitos originados por el propio impuesto.
-f) Los hechos imponibles previstos en el inciso d) del artículo 20 en la medida que no se efectivicen los correspondientes pagos a sus respectivos beneficiarios.
-Las exenciones previstas en este artículo tendrán vigencia en tanto y en cuanto no sean utilizadas para excluir de la tributación a operaciones que resultarían gravadas para otros sujetos no beneficiados por exenciones, resultando en tal caso de aplicación el artículo 27. Para determinar tales circunstancias, sin perjuicio de la aplicación de los artículos 11 y 12 de la ley 11.683, texto ordenado en 1978 y sus modificaciones, se ponderará entre otros aspectos, según corresponda:
-Para las exenciones previstas en los precedentes incisos a) y b): la índole de las actividades de los contribuyentes a quienes se los declara subjetivamente exentos, la naturaleza de las operaciones y su forma de realización y el origen de los fondos que motivan los respectivos pagos realizados por los sujetos exentos.
-Para la exención prevista en el inciso d) del presente artículo: que los beneficiarios de los pagos sean los mismos clientes con los que se hayan concertado las operaciones que den origen a ellos y la forma de realización de tales operaciones.
-ARTICULO 27. — El incumplimiento de las condiciones establecidas en el presente Título para la reducción de la alícuota o la exención del gravamen, no implicará el decaimiento del beneficio para la totalidad de los débitos registrados en la respectiva cuenta corriente, ni de otras operaciones comprendidas en el ámbito del gravamen que hubieren realizado los sujetos exentos. En tales casos dichos sujetos deberán ingresar en forma directa, con las actualizaciones e intereses correspondientes, el tributo omitido —total o parcialmente—correspondiente sólo a los débitos u operaciones, según corresponda, que no gocen del beneficio de reducción de alícuota o exención del gravamen.
-Si no se produjera el ingreso citado en el párrafo anterior, la Dirección General Impositiva procederá a la determinación del impuesto aplicando al efecto el procedimiento previsto en los artículos 24 y siguientes de la ley 11.683, texto ordenado en 1978 y sus modificaciones, debiendo aplicar las sanciones previstas en la citada ley y sin perjuicio de las actualizaciones e intereses que correspondan.
-ARTICULO 28. — El impuesto establecido por la presente ley se regirá por las disposiciones de la ley 11.683, texto ordenado en 1978 y sus modificaciones, y su aplicación, percepción y fiscalización se hallarán a cargo de la Dirección General Impositiva, la que establecerá los plazos, forma y condiciones de los pagos correspondientes al presente impuesto y toda otra norma complementaria que estime pertinente.
-ARTICULO 29. — El producido del presente gravamen se coparticipará de acuerdo con el régimen establecido por la ley 23.548.
-ARTICULO 30. — El presente Título entrará en vigencia a partir del 1º de enero de 1990, inclusive, quedando derogado a partir de la referida entrada en vigencia del Título II de la ley 23.549 y sus modificaciones.
+IMPUESTOS
+Ley Nº 23.760
+Impuestos sobre los activos. Impuestos sobre los débitos en cuentas corrientes y otras operatorias. Modificación del impuesto a las ganancias y de impuestos internos. Impuesto de emergencia a los automóviles, rurales, yates y aeronaves. Gravamen de emergencia sobre las utilidades de las Entidades Financieras y sobre servicios financieros. Otras disposiciones.
+Sancionada: Diciembre 7 de 1989.
+Promulgada Parcialmente: Diciembre 14 de 1989.
+El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con Fuerza de Ley:
+TITULO I
+IMPUESTO SOBRE LOS ACTIVOS
+(Título derogado por art. 3º del Decreto Nº 1684/93 B.O. 17/08/1993. Vigencia: por art. 4º del presente decreto se establece que estas disposiciones "regirán para los ejercicios que cierren a partir del 30 de junio de 1995, inclusive".)
+Nota Infoleg: Por art. 1º del Decreto Nº 1802/93 B.O. 30/08/1993 se establece que "la derogación dispuesta por el art. 3º del Decreto Nº 1684/93 regirá a partir del 1º de setiembre de 1993, inclusive, para los sectores agropecuario, industrial, minero y de la construcción y respecto de los bienes utilizados económicamente en la Capital Federal y en los estados provinciales que a la fecha del presente hayan adherido al Pacto Federal para el Empleo, la Producción y el Crecimiento del 12 de agosto de 1993". Por el art. 2º del citado decreto, por su parte, se dispone que: "respecto de los estados provinciales que en el futuro adhieran al Pacto citado en el artículo precedente, la derogación regirá a partir del día 1º, inclusive, del mes siguiente a aquel en que se formalice la adhesión, o para los ejercicios que cierren a partir del 30 de junio de 1995, inclusive, si esta fecha fuere anterior".
+TITULO II
+IMPUESTO SOBRE LOS DEBITOS EN CUENTA CORRIENTE Y OTRAS OPERATORIAS
+(Título derogado por art. 1º del Decreto Nº 1076/92 B.O. 02/07/1992. Vigencia: a partir del 1º de julio de 1992, inclusive.)
 TITULO III
 MODIFICACION DEL IMPUESTO A LAS GANANCIAS
 ARTICULO 31. — Modifícase la Ley de Impuesto a las ganancias, texto ordenado en 1986 y sus modificaciones, de la siguiente manera:
@@ -55,7 +25,7 @@ Cuando la imputación prevista en el párrafo anterior no pueda efectuarse en el
 "u) Los dividendos en acciones liberadas".
 3. — Sustitúyese el inciso x) del artículo 20, por el siguiente:
 "x) Los intereses originados por créditos obtenidos en el exterior:
-1) Para financiar la importación de bienes muebles amortizados, excepto automóviles. Sólo estará alcanzada por la franquicia la financiación original que otorga el vendedor o, la obtenida por su intermedio o directamente por el comprador o por el importador del país, siempre que se aplique exclusivamente a las referidas importaciones.
+1) Para financiar la importación de bienes muebles amortizados, excepto automóviles. Sólo estará alcanzada por la franquicia la financiación original que otorgara el vendedor o, la obtenida por su intermedio o directamente por el comprador o por el importador del país, siempre que se aplique exclusivamente a las referidas importaciones. (Expresión "financiación original que otorgará el vendedor" sustituida por expresión "financiación original que otorgara el vendedor" por pto. 4 del art. 7º de la Ley Nº 23.765 B.O. 09/01/1990)
 2) Por los fiscos nacionales, provinciales o municipales y por el Banco Central de la República Argentina.
 4. — Sustitúyese el inciso g) del artículo 45, por el siguiente:
 "g) Los dividendos en dinero y en especie que distribuyan a sus accionistas las sociedades comprendidas en el artículo 69 inciso a), los cuales —en su caso— quedarán sujetos a la retención que, con carácter de pago único y definitivo, establece el artículo 70".
@@ -97,12 +67,13 @@ El importe de CINCO MIL AUSTRALES (A 5.000) será actualizado mensualmente por l
 El importe a considerar para cada período fiscal será el que se fije por el procedimiento indicado, para el mes de cierre del respectivo ejercicio".
 15. Sustitúyese el artículo 90, por el siguiente:
 "Artículo 90. — Las personas de existencia visible y las sucesiones indivisas —mientras no exista declaratoria de herederos o testamento declarado válido que cumpla la misma finalidad— abonarán sobre las ganancias netas sujetas a impuesto las sumas que resulten de acuerdo con la siguiente escala:
-Imponible de Más de A
-Ganancia Neta Acumulada a A
-A
+Ganancia neta imponible acumulada
 Pagarán
+Más de A
+a A
+A
 Más el %
-Excedente de A
+Sobre el excedente de A
 0
 1.000.000
 10.000.000
@@ -117,10 +88,10 @@ Excedente de A
 En adelante
 — — —
 60.000
-1.000.000
-2.650.000
-6.850.000
-17.350.000
+960.000
+2.610.000
+6.810.000
+17.310.000
 6
 10
 15
@@ -133,6 +104,7 @@ En adelante
 21.000.000
 42.000.000
 84.000.000
+(Escala sustituida por pto. 5 del art. 7º de la Ley Nº 23.765 B.O. 09/01/1990)
 16. — Modifícase en el primer y tercer párrafo del artículo 91, la tasa del CUARENTA Y CINCO POR CIENTO (45 %) por la del TREINTA Y SEIS POR CIENTO (36 %).
 17. — Modifícase en el primer y tercer párrafo del artículo 92, la tasa del CUARENTA Y CINCO POR CIENTO (45 %) por la del TREINTA Y SEIS POR CIENTO (36 %).
 18. — Modifícase el artículo 93, de la siguiente forma:
@@ -177,11 +149,12 @@ Para la actualización de los tramos de la escala del artículo 90, prevista en 
 …) Los aportes de los empleadores efectuados a los planes de seguros de retiro privados administrados por entidades sujetas al control de la Superintendencia de Seguros de la Nación y a los planes y fondos de jubilaciones y pensiones de las mutuales inscriptas y autorizadas por el Instituto Nacional de Acción Mutual (INAM), hasta la suma de MIL QUINIENTOS AUSTRALES (A 1.500) anuales por cada empleado en relación de dependencia incluido en el seguro de retiro o en los planes y fondos de jubilaciones y pensiones.
 ARTICULO 32. — Las disposiciones del presente Título entrarán en vigencia a partir de su publicación en el Boletín Oficial, y tendrán efecto:
 Puntos 1 y 24: para los ejercicios fiscales iniciados a partir del 27 de febrero de 1990, inclusive.
-Puntos 8, 13, 14, 19, 20 y 22: para los ejercicios fiscales iniciados a partir del 1º de enero de 1990, inclusive.
+Puntos 8, 13, 14, 19, 20, 22 y 27: para los ejercicios fiscales iniciados a partir del 1º de enero de 1990, inclusive.
 Punto 3: para las operaciones concertadas a partir del 1º de enero de 1990, inclusive.
-Puntos 2, 11, 12, 15, 16, 17, 18 y 21: a partir del 1º de enero de 1990.
-Puntos 4, 5 y 9: para los dividendos cuya distribución se apruebe en Asamblea que considere ejercicios iniciados a partir del 1º de enero de 1990.
+Puntos 2, 11, 12, 15, 16, 17, 18, 21 y 26: a partir del 1º de enero de 1990.
+Puntos 4, 5 y 9: para los dividendos cuya distribución se apruebe en asamblea que considere ejercicios iniciados a partir del 1º de enero de 1990.
 Puntos 6, 23 y 25: el previsto en los mismos.
+(Artículo sustituido por pto. 6 del art. 7º de la Ley Nº 23.765 B.O. 09/01/1990)
 TITULO IV
 MODIFICACION DE IMPUESTOS INTERNOS
 ARTICULO 33. — Modifícase la Ley de Impuestos Internos, texto ordenado en 1979 y sus modificaciones, en la forma que a continuación se indica:
@@ -197,12 +170,8 @@ Quedan excluidos de este impuesto los aceites lubricantes para uso de aeronaves 
 4. — Modifícase el artículo 51, el que quedará redactado de la siguiente forma:
 "Artículo 51. — Las recaudaciones obtenidas por aplicación del impuesto establecido en el artículo 50 se depositarán: a) el CINCUENTA POR CIENTO (50 %) a la orden del Comando General de la Fuerza Aérea en la Cuenta Especial "Fondo Permanente para el Fomento de la Aviación Civil" y b) el CINCUENTA POR CIENTO (50 %) a la orden del Ministerio de Obras y Servicios Públicos —Secretaría de Transporte— Cuenta Especial Fondo art. 6º ley 19.030 y su modificatoria ley 19.534.
 5. — Sustitúyese en la Planilla Anexa I al artículo 70 inciso a), el rubro "observaciones" de la partida 97.04.00 por el siguiente texto: excluidas las subpartidas 97.04.00.04.00; 97.04.00.05.00; y 97.04.00.99.00; únicamente".
-Sustitúyese en la Planilla Anexa II, al artículo 70, inciso b), en el rubro "observaciones" de la partida 97.016, la expresión "únicamente" por la expresión "y las pelotas comprendidas en las subpartidas 97.06.00.10.02 y 97.06.00.10.10., únicamente".
-ARTICULO 34. — Sustitúyese el artículo 7º de la ley 17.597 y sus modificaciones por el siguiente:
-"Artículo 7º — Los ingresos establecidos para el "Fondo de los Combustibles" provendrán de la recaudación de los impuestos fijados en los artículos 1º y 4º.
-El Banco de la Nación Argentina acreditará mensualmente al "Fondo de los Combustibles" las sumas que correspondan según lo establecido en el artículo 6º, y a la Tesorería General de la Nación el remanente que resultare.
-En el caso de que lo recaudado fuera insuficiente para cubrir los ingresos previstos en el artículo 6º de esta ley en el apartado 1, del artículo 2º de la ley 20.073 y sus modificaciones, la acreditación al "Fondo de los Combustibles" y al "Fondo Nacional para Infraestructura del Trasporte", deberá reducirse en forma proporcional.
-(Nota Infoleg: El texto en negrita fue vetado por el Decreto Nº 1464/89 B.O. 18/12/1989)
+Sustitúyese en la Planilla Anexa II, al artículo 70, inciso b), en el rubro "observaciones" de la partida 97.06, la expresión "únicamente" por la expresión "y las pelotas comprendidas en las subpartidas 97.06.00.10.02 y 97.06.00.10.10., únicamente".
+ARTICULO 34. — (Artículo derogado por art. 1º del Decreto Nº 1464/89 B.O. 18/12/1989)
 ARTICULO 35. — Las disposiciones del presente Título entrarán en vigencia el 1º de enero de 1990.
 TITULO V
 IMPUESTO DE EMERGENCIA A LOS AUTOMOVILES, RURALES, YATES Y AERONAVES
@@ -273,8 +242,8 @@ a) Del monto de patrimonio neto al 30 de setiembre de 1988 se deducirá el impor
 El importe que resulte de acuerdo al párrafo anterior se actualizará, teniendo en cuenta la variación operada en el índice de precios al por mayor, nivel general, entre el mes de setiembre de 1988 y el mes de setiembre de 1989.
 b) Del monto del patrimonio neto al 30 de setiembre de 1989 se deducirá:
 1. — El importe correspondiente a acciones suscriptas e integradas y el de los aportes irrevocables de suscripción de acciones recibidos desde el 1º de octubre de 1988 y hasta el 30 de setiembre de 1989, ambas inclusive;
-2. — El monto de las repatriaciones de utilidades de filiales del exterior producidas en el mismo período indicado en el inciso anterior.
-Las deducciones previstas en los puntos anteriores se actualizarán aplicando la variación del índice a que se refiere el segundo párrafo del inciso anterior, operada entre el mes en que se produjo la integración, aporte irrevocable o repartición y el mes de setiembre de 1989.
+2. — El monto de las repatriaciones de utilidades de filiales del exterior producidas en el mismo período indicado en el inciso anterior. Dicho monto deberá certificarse por el Banco Central de la República Argentina. (Apartado sustituido por pto. 7 del art. 7º de la Ley Nº 23.765 B.O. 09/01/1990)
+Las deducciones previstas en los puntos anteriores se actualizarán aplicando la variación del índice a que se refiere el segundo párrafo del inciso anterior, operada entre el mes en que se produjo la integración, aporte irrevocable o repartición y el mes de setiembre de 1989. (Párrafo derogado como último párrafo del presente artículo e incorporado como último párrafo del inciso b) por pto. 8 del art. 7º de la Ley Nº 23.765 B.O. 09/01/1990)
 ARTICULO 51. — A los fines de establecer los patrimonios netos a que se refiere el artículo anterior no serán considerados como activos o pasivos, según corresponda:
 a) Las acciones de otras entidades sujetas al presente gravamen.
 b) Los saldos pendientes de integración de los accionistas originados en suscripciones efectuadas a partir del 1º de octubre de 1988, inclusive.
@@ -283,6 +252,7 @@ d) Los bienes situados con carácter permanente en el exterior, considerando a t
 Las empresas de capital extranjero considerarán como activos o pasivos, respectivamente, los saldos deudores o acreedores de la cuenta de la casa matriz, del dueño, de la cofilial, de la cosucursal o de la persona física o jurídica domiciliada en el extranjero que directa o indirectamente las controlen, cuando tales saldos tengan origen en actos jurídicos que puedan reputarse como celebrados entre partes independientes, en razón de que sus prestaciones y condiciones se ajustan a las prácticas normales del mercado entre entes independientes. Cuando las deudas se originen en préstamos, se considerarán como pasivo siempre que se ajusten a las disposiciones establecidas en el inciso 10 del artículo 20 de la Ley de Inversiones Extranjeras, texto ordenado en 1980 y sus modificaciones.
 A los fines previstos en el párrafo anterior, se entenderá por empresa local de capital extranjero a aquellas que revistan tal carácter de acuerdo con lo dispuesto en el inciso 3) del artículo 2º de la ley citada en último término.
 ARTICULO 52. — El impuesto se determinará aplicando al importe que resulte de conformidad a los artículos precedentes la tasa del TREINTA POR CIENTO (30%).
+(Artículo sustituido por pto. 9 del art. 7º de la Ley Nº 23.765 B.O. 09/01/1990)
 ARTICULO 53. — El impuesto establecido por el presente Título no será deducible para la determinación del Impuesto a las Ganancias.
 ARTICULO 54. — Fíjase el 18 de diciembre de 1989 como fecha de vencimiento para el ingreso del impuesto establecido en este Título. Facúltase a la Dirección General Impositiva para prorrogar esta fecha por un período de hasta cuatro (4) días hábiles.
 ARTICULO 55. — El gravamen establecido en este Título se regirá por las disposiciones de la ley 11.683, texto ordenado en 1978 y sus modificaciones, y, su aplicación, percepción y fiscalización estarán a cargo de la Dirección General Impositiva.
@@ -290,22 +260,7 @@ ARTICULO 56. — El producido de este gravamen se distribuirá de conformidad al
 ARTICULO 57. — Las disposiciones de este Título entrarán en vigencia al día siguiente al de su publicación en el Boletín Oficial.
 TITULO VII
 GRAVAMEN SOBRE SERVICIOS FINANCIEROS
-ARTICULO 58. — Establécese un impuesto que se aplicará en todo el territorio de la Nación sobre los servicios prestados por las entidades regidas por la Ley de Entidades Financieras.
-ARTICULO 59. — El impuesto se liquidará y abonará por mes calendario sobre la base de la declaración jurada efectuada en formulario oficial.
-ARTICULO 60. — La Base imponible se determinará de acuerdo con el siguiente procedimiento:
-a) Al resultado neto, antes del impuesto a las ganancias, según el balance comercial mensual se le adicionarán los importes devengados durante dicho período mensual correspondientes a los conceptos que se indican a continuación:
-1) Remuneraciones a favor del personal en relación de dependencia.
-2) Contribuciones sociales a cargo del empleado por las remuneraci9ones del apartado anterior.
-3) retribuciones a personal transitorio, neto de la comisión de agencia.
-b) Al importe que se obtenga por aplicación del inciso a), se le detraerán los correspondientes a resultados, remuneraciones, contribuciones y retribuciones, correspondientes a sucursales o filiales del exterior.
-ARTICULO 61. — A los efectos del presente gravamen los conceptos e importes a considerar, serán los emergentes de los estados contables confeccionados de conformidad a las normas dictadas por el Banco Central de la República Argentina al momento de entrada en vigencia del presente Título.
-Cuando se produzcan modificaciones en las citadas normas, el Poder Ejecutivo nacional podrá autorizar su adecuación a las mismas, disponiendo los ajustes fiscales que pudieren corresponder.
-ARTICULO 62. — La alícuota del impuesto se aplicará sobre el importe resultante de lo dispuesto en el artículo 60 y será del SEIS POR CIENTO (6 %).
-ARTICULO 63. — Facúltase al Poder Ejecutivo nacional a reducir con carácter general la alícuota establecida en el artículo anterior.
-ARTICULO 64. — El Poder Ejecutivo nacional dará cuenta anualmente al Honorable Congreso de la Nación del uso de las facultades otorgadas por el segundo párrafo del artículo 61 y por el artículo 63 del presente Título.
-ARTICULO 65. — el producido del presente gravamen se coparticipará de acuerdo con el régimen de la ley 23.548.
-ARTICULO 66. — El gravamen de este Título se regirá por las disposiciones de la ley 11.683, texto ordenado en 1978 y sus modificaciones, y su aplicación, percepción y fiscalización estará a cargo de la Dirección General Impositiva.
-ARTICULO 67. — Las disposiciones de este Título entrarán en vigencia y producirán efectos para los períodos fiscales que se inicien a partir del 1º de enero de 1990.
+(Título derogado por art. 2º del Decreto Nº 879/92 B.O. 09/06/1992. Vigencia: a partir del primer día del mes siguiente al de su publicación en el Boletín Oficial.)
 TITULO VIII
 OTRAS DISPOSICIONES
 ARTICULO 68. — Derógase el artículo 10 de la ley 21.382 a partir del 1º de enero de 1990.
@@ -322,12 +277,14 @@ ARTICULO 76. — Prorógase hasta el 31 de diciembre de 1991, la vigencia de la 
 ARTICULO 77. — Incorpórase al CAPITULO XIV de la ley 11.683, texto ordenado en 1978 y sus modificaciones el siguiente artículo:
 "Artículo … — Créase la Cuenta "Dirección General Impositiva - Cuenta Especial de Jerarquización", la que se acreditará con hasta el CERO SESENTA CENTESIMOS POR CIENTO (0,60%) del importe de la recaudación de los gravámenes percepción, recaudación o fiscalización esté a cargo de la citada repartición y se debitará por las sumas que se destinen a dicha cuenta especial.
 La Tesorería General de la Nación depositará mensualmente el importe establecido, en una cuenta especial a disposición de la Dirección General Impositiva, que se creará a tal efecto en el ámbito del Ministerio de Economía.
-Facúltase a la Dirección General Impositiva a suscribir convenio con las provincias y municipalidades, a los fines de la aplicación, percepción y fiscalización de los tributos a su cargo, estableciendo en tales convenios una compensación por la gestión que realicen los entes indicados en función de lo efectivamente recaudado para el fisco nacional. (Nota Infoleg: El texto en negrita fue vetado por el Decreto Nº 1464/89 B.O. 18/12/1989)
 La Cuenta Especial de Jerarquización, de acuerdo a las pautas que establecerá el Poder Ejecutivo se distribuirá entre el personal de la Dirección General Impositiva. La distribución al personal de la Dirección General Impositiva se efectuará conforme a un sistema que considere la situación de revista, el rendimiento y la eficiencia de cada uno de los agentes.
 El beneficio a que se refiere el presente artículo regirá a partir del día 1º de diciembre de 1989.
-ARTICULO 78. — El Poder Ejecutivo nacional dictará para el personal de la Administración Nacional de Aduanas, en un plazo no mayor de TREINTA (30) días de la entrada en vigencia de la presente ley, un nuevo régimen de jerarquización. Dicho régimen no podrá afectar un porcentaje superior al CERO CON CUARENTA CENTESIMOS POR CIENTO (0,40 %) del importe de la recaudación de los gravámenes cuya percepción efectúe dicha repartición.
+ARTICULO 78. — El Poder Ejecutivo nacional dictará para el personal de la Administración Nacional de Aduanas, en un plazo no mayor de treinta (30) días de la entrada en vigencia de la presente ley, un nuevo régimen de jerarquización. Dicho régimen podrá afectar un porcentaje no superior al cero con sesenta centésimos por ciento (0,60 %) del importe de la recaudación de los gravámenes, a criterio del Administrador Nacional de Aduanas.
+(Artículo sustituido por art. 43 de la Ley Nº 24.191 B.O. 30/12/1992)
+(Nota Infoleg: Por art. 32 de la Ley Nº 24.764 B.O. 02/01/1997 se establece que los porcentajes de los Fondos de Jerarquización a que alude el presente incluyen los importes de las contribuciones patronales.)
 ARTICULO 79. — Las funciones y facultades que la ley 11.683, texto ordenado en 1978 y sus modificaciones, y las leyes 22.091 y 22.415, asignan a la Secretaría de Hacienda o a la Secretaría de Estado de Hacienda, integrarán la competencia de la Secretaría de Ingresos Públicos.
 ARTICULO 80. — Modifícase el artículo 1º de la ley 20.630, de la forma que se indica a continuación:
 Quedan sujetos al gravamen de emergencia de la presente ley los premios ganados en juegos de sorteo (loterías, rifas y similares), así como en concursos de apuestas de pronósticos deportivos distintos de las apuestas de carreras hípicas, organizados en el país por entidades oficiales o por entidades privadas con la autorización pertinente.
 No están alcanzados por el gravamen de la presente ley los premios de juegos de quiniela y aquellos que, por ausencia de terceros beneficiarios, queden en poder de la entidad organizadora.
 ARTICULO 81. — Comuníquese al Poder Ejecutivo. — ALBERTO R. PIERRI. — EDUARDO DUHALDE.
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS SIETE DIAS DEL MES DE DICIEMBRE DEL AÑO MIL NOVECIENTOS OCHENTA Y NUEVE.
