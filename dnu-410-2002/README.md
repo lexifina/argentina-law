@@ -7,5 +7,6 @@ Sancionada: 2002-03-01 · Boletín Oficial: 2002-03-08 (N° 29854) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2002-03-08 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/70000-74999/72761/norma.htm> |
+| texto actualizado (InfoLEG) | 2003-01-23 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/70000-74999/72761/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
