@@ -1,4 +1,3 @@
-Ir al texto actualizado.
 PROMOCION INDUSTRIAL
 Decreto 1729/2004
 Convalídanse disposiciones de los Decretos Nros. 179/2004 y 207/2004 y su modificatorio, dictados por el Poder Ejecutivo de la provincia de La Rioja, en relación con beneficios promocionales a ser transferidos a las firmas Unisol S.A. y Supertex S.A., cuyos montos serán determinados por la Administración Federal de Ingresos Públicos, en orden a las facultades que le fueron delegadas en el marco de los Decretos Nacionales Nros. 2054/ 92 y 1553/98 y sus normas reglamentarias y complementarias.
