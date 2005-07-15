@@ -1,0 +1,11 @@
+# Ley 26.039: MONEDA 25ª ANIVERSARIO GESTA DE MALVINAS
+
+ESTABLECESE QUE EL BANCO CENTRAL DE LA REPUBLICA ARGENTINA Y LA CASA DE MONEDA DISPONDRAN LO NECESARIO PARA LA IMPRESION DE UNA MONEDA DE CURSO LEGAL VIGENTE EN CONMEMORACION DEL 25º NIVERSARIO DE LA 'GESTA DE MALVINAS' Y EN HOMENAJE A LOS COMBATIENTES ARGENTINOS QUE PARTICIPARON EN EL CONFLICTO BELICO DEL ATLANTICO SUR.
+
+Sancionada: 2005-06-01 · Boletín Oficial: 2005-07-06 (N° 30689) · InfoLEG id 107590
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2005-07-15 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/105000-109999/107590/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
