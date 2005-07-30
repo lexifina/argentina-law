@@ -1,0 +1,24 @@
+EMPLEO PUBLICO NACIONAL
+Decreto 875/2005
+Homológase el Acta Acuerdo y Anexos de la Comisión Negociadora del Nivel Sectorial correspondiente al Sistema Nacional de la Profesión Administrativa (SINAPA) de fecha 7 de julio de 2005. Vigencia.
+Bs. As., 20/7/2005
+VISTO el Expediente Nº 1.124.479/2005 del Registro del MINISTERIO DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL, la Ley Complementaria Permanente de Presupuesto Nº 11.672 (texto ordenado por Decreto Nº 689/99) y sus modificatorias, la Ley Nº 24.185, la Ley Marco de Regulación de Empleo Público Nacional Nº 25.164, el Decreto Nº 447 del 17 de marzo de 1993, el Convenio Colectivo General de Trabajo para la Administración Pública Nacional homologado por el Decreto Nº 66 del 29 de enero de 1999, el Acta Acuerdo del 7 de julio de 2005 de la Comisión Negociadora Sectorial correspondiente al Sistema Nacional de la Profesión Administrativa aprobado por el Decreto Nº 993 del 27 de mayo de 1991 (T.O. 1995) y sus modificatorios, y
+CONSIDERANDO:
+Que por imperio de la mencionada Ley Nº 24.185 y sus modificatorias y complementarias, se estableció el régimen aplicable a las negociaciones colectivas entre la Administración Pública Nacional y sus empleados.
+Que el artículo 26 del Anexo a la Ley Nº 25.164 determinó que el Sistema Nacional de la Profesión Administrativa (S.I.N.A.P.A.) vigente podrá ser revisado, adecuado y modificado, de ser procedente, en el ámbito de la negociación colectiva con excepción de las materias reservadas a la potestad reglamentaria del Estado por la citada Ley Nº 24.185.
+Que, en cumplimiento del mecanismo establecido por la Ley Nº 24.185 y el Anexo II del Convenio Colectivo General de Trabajo para la Administración Pública Nacional homologado por el Decreto Nº 66/99, como asimismo de las prescripciones del precitado artículo 26 del Anexo a la Ley Marco de Regulación del Empleo Público Nacional Nº 25.164, se ha constituido la Comisión Negociadora Sectorial correspondiente al Sistema Nacional de la Profesión Administrativa aprobado por el Decreto Nº 993 del 27 de mayo de 1991 (T.O. 1995) y sus modificatorios.
+Que, las partes, en el marco previsto por el artículo 6º de la Ley Nº 24.185, reglamentado por el artículo 4º del Decreto Nº 447/93 y resoluciones complementarias, arribaron a un acuerdo de nivel sectorial para la modificación del régimen retributivo del personal comprendido en dicho Sistema Nacional, concretado a través del Acta Acuerdo de fecha 7 de julio de 2005 de la referida Comisión Negociadora Sectorial.
+Que el mencionado acuerdo cumple con los requisitos del artículo 11 de la Ley Nº 24.185.
+Que se han cumplimentado las intervenciones prescriptas por los artículos 67, segundo párrafo y 69, inciso 2, del Convenio Colectivo de Trabajo General para la Administración Pública Nacional homologado por el Decreto Nº 66/99.
+Que asimismo ha emitido el correspondiente dictamen la Comisión Técnica Asesora de Política Salarial del Sector Público, señalando que, en atención a las prescripciones del artículo 12 de la Ley Complementaria Permanente de Presupuesto Nº 11.672 (texto ordenado por Decreto Nº 689/99) y sus modificatorias y a la cláusula décima del Acuerdo que dispone su vigencia, corresponde que su instrumentación por parte del PODER EJECUTIVO NACIONAL se formalice en el marco del artículo 99, inciso 3, de la CONSTITUCION NACIONAL.
+Que el MINISTERIO DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL ha tomado la intervención prevista en los artículos 7º, 10 y concordantes de la Ley Nº 24.185.
+Que las partes solicitaron al PODER EJECUTIVO NACIONAL la adopción de las medidas conducentes para efectivizar la vigencia de las modificaciones acordadas, a partir del 1º de julio de 2005.
+Que el artículo 3º del Código Civil de la REPUBLICA ARGENTINA dispone que las leyes no tienen efecto retroactivo, sean o no de orden público, salvo disposición en contrario, por lo que resulta necesario el dictado de una norma que expresamente consagre la vigencia del Acta Acuerdo que se homologa por el presente, desde la fecha allí consignada.
+Que por similares motivos cabe hacer una excepción a lo dispuesto por el artículo 12 de la Ley Complementaria Permanente de Presupuesto Nº 11.672 (texto ordenado por Decreto Nº 689/99) y sus modificatorias, en este caso particular.
+Que, con relación a la vigencia temporal, el acuerdo alcanzado rige en todas sus cláusulas a partir del 1º de julio de 2005.
+Que la situación en la que se dicta esta medida configura una circunstancia excepcional que hace imposible seguir los trámites ordinarios previstos por la CONSTITUCION NACIONAL para la sanción de las leyes.
+Que la Dirección General de Asuntos Jurídicos del MINISTERIO DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL ha tomado la intervención que le compete.
+Que el presente se dicta en ejercicio de las atribuciones emergentes del artículo 99, inciso 3, de la CONSTITUCION NACIONAL.
+Por ello,
+EL PRESIDENTE DE LA NACION ARGENTINA EN ACUERDO GENERAL DE MINISTROS
+DECRETA:
