@@ -1,0 +1,11 @@
+# DNU 977/2005: REESTRUCTURACION DE ACREENCIAS
+
+INSTRUYESE AL CITADO FONDO A REESTRUCTURAR SUS ACREENCIAS CON LAS JURISDICCIONES PROVINCIALES VINCULADAS CON LA DEUDA INSTRUMENTADA EN OBLIGACIONES NEGOCIABLES EMITIDAS EN EL MARCO DE LA RESOLUCION Nº 502/2000 DEL EX MINISTERIO DE ECONOMIA, EN LAS CONDICIONES ESTABLECIDAS EN EL DECRETO Nº 1579/2002.
+
+Sancionada: 2005-08-18 · Boletín Oficial: 2005-08-22 (N° 30721) · InfoLEG id 108964
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2005-08-22 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/105000-109999/108964/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
