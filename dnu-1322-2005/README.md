@@ -1,0 +1,11 @@
+# DNU 1322/2005: DECRETOS 491/02, 601/02 Y 577/03 - EXCEPCION
+
+EXCEPTUASE A LA CITADA ENTIDAD AUTARQUICA EN EL AMBITO DEL MINISTERIO DE ECONOMIA Y PRODUCCION DE LO DISPUESTO EN LOS DECRETOS NROS. 491/2002, 601/2002 Y 577/2003, A FIN DE FACILITAR EL EJERCICIO EFICIENTE DE SUS FACULTADES Y ASEGURAR QUE SUS DECISIONES OPEREN CON LA SUFICIENTE FLEXIBILIDAD Y EJECUTIVIDAD.
+
+Sancionada: 2005-10-26 · Boletín Oficial: 2005-10-28 (N° 30769) · InfoLEG id 110861
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2005-11-06 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/110000-114999/110861/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
