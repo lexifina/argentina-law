@@ -1,0 +1,11 @@
+# DNU 1599/2005: LEY NRO. 23.928 - MODIFICACION
+
+MODIFICASE LA LEY NRO. 23.928, CON LA FINALIDAD DE ESTABLECER QUE LAS RESERVAS QUE EXCEDAN EL RESPALDO DEL CIEN POR CIENTO DE LA BASE MONETARIA PUEDAN SER DESTINADAS AL PAGO DE OBLIGACIONES CONTRAIDAS CON ORGANISMOS FINANCIEROS INTERNACIONALES, SIEMPRE QUE ESAS OPERACIONES RESULTEN DE UN EFECTO MONETARIO NEUTRO.
+
+Sancionada: 2005-12-15 · Boletín Oficial: 2005-12-16 (N° 30803) · InfoLEG id 112207
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2005-12-16 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/110000-114999/112207/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
