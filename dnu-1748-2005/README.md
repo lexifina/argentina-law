@@ -1,0 +1,11 @@
+# DNU 1748/2005: SU MODIFICACION
+
+MODIFICASE EL PRESUPUESTO DE LA ADMINISTRACION NACIONAL PARA EL EJERCICIO 2005, RESPECTO DE LOS CREDITOS VIGENTES DE LA JURISDICCION 91 OBLIGACIONES A CARGO DEL TESORO Y A EFECTOS DEREGISTRAR LAS COLOCACIONES DE TITULOS PUBLICOS EMITIDOS COMO CONSECUENCIA DEL PROGRAMA DE REORDENAMIENTO DEL SISTEMA FINANCIERO.
+
+Sancionada: 2005-12-29 · Boletín Oficial: 2006-01-16 (N° 30824) · InfoLEG id 113087
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2006-01-25 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/110000-114999/113087/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
