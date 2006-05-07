@@ -1,0 +1,11 @@
+# DNU 516/2006: PROGRAMA DE ASISTENCIA AL EMPLEO DE LOS TRABAJADORES DE LA INDUSTRIA DE LA CARNE - CREACION
+
+CREASE EL PROGRAMA DE ASISTENCIA AL EMPLEO DE LOS TRABAJADORES QUE SE DESEMPEÑEN EN LAS UNIDADES PRODUCTIVAS DE LA INDUSTRIA DE LA CARNE Y SUS DERIVADOS, ALCANZADAS POR LA MEDIDA DISPUESTA POR LA RESOLUCION NRO. 114/2006 Y SU MODIFICATORIA. OBJETIVOS DEL PROGRAMA.
+
+Sancionada: 2006-04-27 · Boletín Oficial: 2006-04-28 (N° 30895) · InfoLEG id 115941
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2006-05-07 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/115000-119999/115941/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
