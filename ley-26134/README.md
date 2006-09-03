@@ -1,0 +1,11 @@
+# Ley 26.134: DEJASE SIN EFECTO EL CARACTER SECRETO O RESERVADO
+
+DEJASE SIN EFECTO EL CARACTER SECRETO O RESERVADO DE TODA LEY QUE HAYA SIDO SANCIONADA CON TAL CONDICION. ORDENASE LA PUBLICACION DE LAS MENCIONADAS LEYES EN EL BOLETIN OFICIAL. PROHIBESE EL DICTADO DE LEYES DE CARACTER SECRETO O RESERVADO. ALCANCES. VIGENCIA. ABROGANSE LA LEY 'S' 18.302 Y EL DECRETO LEY 'S' 5315/56.
+
+Sancionada: 2006-08-16 · Boletín Oficial: 2006-08-25 (N° 30976) · InfoLEG id 119160
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2006-09-03 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/115000-119999/119160/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
