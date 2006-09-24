@@ -1,0 +1,11 @@
+# Ley 19.896: PROMOCION - EXCEPCION
+
+DISPENSAR DE LO ESTABLECIDO EN EL ARTICULO 29, DE LA LEY PARA EL PERSONAL MILITAR (LEY NRO. 19.101), COMO EXIGENCIA PARTICULAR PARA LA CONFIRMACION EN SU ACTUAL GRADO Y ASCENSO AL GRADO INMEDIATO SUPERIOR, CON FECHA 31 DE DICIEMBRE DE 1971, A LOS TENIENTES MEDICOS RESIDENTES 'EN COMISION' D. PABLO RAMON CANEPA, D. MARIO HORACIO ALESON Y D. NORBERTO JORGE CASAIS.
+
+Sancionada: 1972-10-17 · Boletín Oficial: 2006-09-15 (N° 30991) · InfoLEG id 119816
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2006-09-24 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/115000-119999/119816/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
