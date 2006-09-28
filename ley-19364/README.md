@@ -1,0 +1,11 @@
+# Ley 19.364: ANTICIPO FINANCIERO
+
+AUTORIZASE AL PODER EJECUTIVO A OTORGAR A LA ADMINISTRACION GENERAL DE EMISORAS COMERCIALES DE RADIO Y TELEVISION UN ANTICIPO CON CARGO DE REINTEGRO DE NUEVE MILLONES OCHOCIENTOS OCHENTA Y CINCO MIL PESOS ($ 9.885.000) DESTINADO A ATENDER, PARCIALMENTE, LOS DEFICIT DE EXPLOTACION DE LAS EMPRESAS ADMINISTRADAS POR LA CITADA ENTIDAD.
+
+Sancionada: 1971-12-14 · Boletín Oficial: 2006-09-19 (N° 30993) · InfoLEG id 119931
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2006-09-28 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/115000-119999/119931/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
