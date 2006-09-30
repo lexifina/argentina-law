@@ -1,0 +1,14 @@
+Ley "S" 19.137
+Ministerio del Interior
+Bs. As., 22/7/1971
+EXCELENTISIMO SEÑOR PRESIDENTE DE LA NACION:
+Tengo el honor de dirigirme al Primer Magistrado sometiendo a su consideración el adjunto proyecto de ley, por el que se exceptúaa la Policía Federal Argentina, con relación al plan de reequipamiento de material y elementos, de las normas de la ley número 18.875, denominado de Compre Nacional, y de distintas disposiciones de la Ley de Contabilidad y del régimen de contrataciones del Estado.
+Obedece la iniciativa adjunta a la necesidad de excepcionar a la mencionada repartición, de las trabas que supone la aplicación rígida de las normas vigentes que regulan el sistema de adquisiciones para el Estado, e instrumentar el régimen legal a que deberá someterse la repartición mencionada, a fin de posibilitar el rápido fortalecimiento de su esquema de seguridad, ante la situación de emergencia en que vive el país dado el creciente avance de los grupos subversivos y elementos disolventes organizados, que sortean los escollos defensivos merced a operativos que basan su éxito en la celeridad de su accionar.
+En tal sentido, entre las medidas propuestas, se faculta al Ministro del Interior a aprobar el Plan de Reequipamiento de la Policía Federal Argentina y sus sucesivas modificaciones, erigiéndolo en órgano fiscalizador del gasto, ante quien deberán efectuarse las rendiciones pertinentes, ampliándose al mismo tiempo, las facultades otorgadas por el decreto número 911/70 al titular de la repartición mencionada, en lo que respecta al monto de las contrataciones necesarias para la ejecución del plan a que se refiere el proyecto adjunto.
+Con respecto al material a adquirir, por tratarse de elementos que hacen a la seguridad y a la defensa y no ser conveniente su divulgación, se prevé su encuadre dentro de las previsiones del artículo 56o., apartado 3o. Inciso c) de la Ley de Contabilidad, y disposiciones concordantes, excepcionándose asimismo a la Policía Federal Argentina de las disposiciones contenidas en la ley número 18.875, respecto de la adquisición de elementos, materiales, equipos, etc., de origen extranjero, tanto por la carencia de producción en el país de muchos de los elementos a incorporar como por la calidad y precio de los producidos en el extranjero, y siempre teniendo en cuenta la finalidad perseguida ante las circunstancias especiales en que vive el país, como se expresó precedentemente.
+Por otra parte, la iniciativa en proyecto se encuadra en las Políticas Nacionales números 126, 131 y 134 ítem a), relacionadas con la Seguridad Nacional, aprobadas por decreto número 46 de la Junta de Comandantes en Jefe.
+Dios guarde a Vuestra Excelencia.
+Firmas
+Bs. As., 22/7/1971
+En uso de las atribuciones conferidas por el artículo 5° del Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA DE LEY:
