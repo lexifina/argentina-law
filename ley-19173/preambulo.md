@@ -1,0 +1,4 @@
+LEY 19.173
+Bs. As., 13/8/1971
+En uso de las atribuciones conferidas por el Artículo 5º del Estatuto de la Revolución Argentina,
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA DE LEY:
