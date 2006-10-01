@@ -1,0 +1,11 @@
+# Ley 19.083: PERSONAL - INCORPORACION
+
+FACULTASE AL SEÑOR SECRETARIO DE INFORMACIONES DE ESTADO, A INCORPORAR AL PLANTEL BASICO DE LA SECRETARIA DE INFORMACIONES DE ESTADO, EN EL CUADRO, SUBCUADRO Y CATEGORIA (IN) QUE POR SU REMUNERACION ACTUAL LE CORRESPONDA AL PERSONAL DE LA EMPRESA NACIONAL DE TELECOMUNICACIONES QUE PRESTA SERVICIOS EN CARACTER DE ADSCRIPTO.
+
+Sancionada: 1971-06-16 · Boletín Oficial: 2006-09-22 (N° 30996) · InfoLEG id 120103
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2006-10-01 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/120103/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
