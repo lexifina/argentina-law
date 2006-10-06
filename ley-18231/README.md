@@ -1,0 +1,11 @@
+# Ley 18.231: DONACION
+
+AUTORIZASE AL PODER EJECUTIVO NACIONAL A DONAR A LA FUERZA AEREA BOLIVIANA TRES AVIONES DOUGLAS DC-3 MATRICULAS T-02, T-12 Y T-26, EN CONDICIONES DE SERVICIO Y EQUIPADOS DE ACUERDO AL ANEXO I ADJUNTO, PROCEDENTES DEL COMANDO EN JEFE DE LA FUERZA AEREA Y CUYO VALOR PATRIMONIAL TOTAL ASCIENDE A LA SUMA DE VEINTIOCHO MILLONES SETECIENTOS MIL PESOS MONEDA NACIONAL (M$N 28.700.000,00).
+
+Sancionada: 1969-05-28 · Boletín Oficial: 2006-09-27 (N° 30999) · InfoLEG id 120257
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2006-10-06 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/120257/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
