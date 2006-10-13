@@ -1,0 +1,11 @@
+# Ley 13.564: CREDITOS PARA SU EQUIPAMIENTO Y MODERNIZACION
+
+EL PODER EJECUTIVO DISPONDRA LA UNIFICACION DE LOS SALDOS NO COMPROMETIDOS AL DIA 31 DE DICIEMBRE DE 1947 DE LOS CREDITOS AUTORIZADOS POR LAS LEYES NOS. 11.266, 12.672 Y 12.913 (DECRETOS NUMEROS 16.065/43 Y 16.268/44). DEROGANSE LAS DISPOSICIONES DE LAS LEYES NOS. 11.266, 12.672 Y 12.913 (DECRETOS NOS. 16.065/43 Y 16.268/44) QUE SE OPONGAN A LA PRESENTE.
+
+Sancionada: 1949-09-16 · Boletín Oficial: 2006-10-04 (N° 31004) · InfoLEG id 120508
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2006-10-13 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/120508/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
