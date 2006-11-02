@@ -1,0 +1,11 @@
+# Ley 26.148: CONVENIO DE SANTA CRUZ DE LA SIERRA CONSTITUTIVO DE LA SECRETARIA GENERAL IBEROAMERICANA
+
+APRUEBASE EL CONVENIO DE SANTA CRUZ DE LA SIERRA CONSTITUTIVO DE LA SECRETARIA GENERAL IBEROAMERICANA, SUSCRIPTO EN LA PAZ, REPUBLICA DE BOLIVIA Y EL ESTATUTO DE LA SECRETARIA GENERAL IBEROAMERICANA, APROBADO EN SAN JOSE DE COSTA RICA, REPUBLICA DE COSTA RICA.
+
+Sancionada: 2006-09-27 · Boletín Oficial: 2006-10-24 (N° 31017) · InfoLEG id 121226
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2006-11-02 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/121226/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
