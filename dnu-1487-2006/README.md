@@ -1,0 +1,11 @@
+# DNU 1487/2006: ACTA ACUERDO - HOMOLOGACION - VALES ALIMENTARIOS
+
+HOMOLOGASE UN ACTA ACUERDO DE LA COMISION NEGOCIADORA SECTORIAL CORRESPONDIENTE AL SISTEMA NACIONAL DE LA PROFESION ADMINISTRATIVA DECRETO NRO. 993/91 - T.O. 1995 Y SUS MODIFICATORIOS, DE FECHA 5 DE SEPTIEMBRE DE 2006. VALES ALIMENTARIOS POR HASTA UN MONTO DE PESOS CIENTO CINCUENTA ($ 150) MENSUALES.
+
+Sancionada: 2006-10-20 · Boletín Oficial: 2006-10-30 (N° 31021) · InfoLEG id 121462
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2006-11-08 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/121462/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
