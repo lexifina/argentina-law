@@ -1,0 +1,11 @@
+# Ley 26.200: IMPLEMENTACION ESTATUTO DE ROMA - LEY 25390
+
+LEY DE IMPLEMENTACION DEL ESTATUTO DE ROMA, APROBADO POR LA LEY Nº 25390 Y RATIFICADO EL 16 DE ENERO DE 2001, DE LA CORTE PENAL INTERNACIONAL. DISPOSICIONES GENERALES PENAS Y PRINCIPIOS GENERALES. DELITOS CONTRA LA ADMINISTRACION DE JUSTICIA DE LA CORTE PENAL INTERNACIONAL. RELACIONES CON LA CORTE PENAL INTERNACIONAL.
+
+Sancionada: 2006-12-13 · Boletín Oficial: 2007-01-09 (N° 31069) · InfoLEG id 123921
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2007-01-18 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/123921/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
