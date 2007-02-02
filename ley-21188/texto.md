@@ -7,9 +7,13 @@ POR CUANTO:
 EL SENADO Y LA CAMARA DE DIPUTADOS DE LA NACION ARGENTINA
 REUNIDOS EN CONGRESO, ETC.,
 SANCIONAN CON FUERZA DE LEY:
-ARTICULO. 1º -- Créase en Presidencia Roque Sáenz Peña, provincia del Chaco, un juzgado federal, una fiscalía y una defensoría general. Como dotación para el funcionamiento del juzgado se designarán dos secretarios y seis empleados administrativos, y para las tareas vinculadas con los ministerios públicos se designarán dos empleados administrativos.
-ARTICULO. 2º-- Los gastos que demanden la creación y funcionamiento de este tribunal, serán imputados a "Rentas generales" para el presente ejercicio fiscal.
-ARTICULO. 3º-- Comuníquese al Poder Ejecutivo.
+ARTICULO. 1º — Créanse en Presidencia Roque Sáenz Peña, provincia del Chaco, un juzgado federal, una fiscalía y una defensoría general.
+Como dotación del juzgado federal se asignarán CUATRO (4) secretarías y TREINTA (30) cargos de empleados administrativos y técnicos, según detalle obrante en el anexo I de la presente ley.
+Para las tareas vinculadas a los ministerios públicos se asignará, en forma adicional a los cargos creados por la Ley 25.967, la dotación de empleados que se detalla en el anexo II de la presente ley.
+Las secretarías creadas por la presente ley tendrán competencia criminal y correccional; civilcomercial; laboral; de la seguridad social y contencioso-administrativo y otra de ejecución fiscal.
+(Artículo sustituido por art. 1° de la Ley N° 26.218 B.O. 24/1/2007)
+ARTICULO. 2º — Los gastos que demanden la creación y funcionamiento de este tribunal, serán imputados a "Rentas generales" para el presente ejercicio fiscal.
+ARTICULO. 3º — Comuníquese al Poder Ejecutivo.
 Dada en la Sala de Sesiones del Congreso Argentino, en Buenos Aires a los treinta días del mes de setiembre del año mil novecientos setenta y cinco.
 A. GARCIA N. SANCHEZ TORANZO
 I.S. de Cesaretti.
