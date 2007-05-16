@@ -1,0 +1,11 @@
+# Ley 26.238: TRANSFERENCIA GRATUITA
+
+TRANSFIERESE A TITULO GRATUITO Y CON CARGO A FAVOR DE LA MUNICIPALIDAD DE LOS CHARRUAS, PROVINCIA DE ENTRE RIOS, EL DOMINIO DEL INMUEBLE PROPIEDAD DEL ESTADO NACIONAL  ADMINISTRACION GENERAL DE FERROCARRILES DEL ESTADO DEL DEPARTAMENTO CONCORDIA, DISTRITO SUBURBIOS, PLANTA URBANA DE LOS CHARRUAS, TOMO 3, FOLIO 11 Nº 35 DEL AÑO 1932.
+
+Sancionada: 2007-04-11 · Boletín Oficial: 2007-05-07 (N° 31149) · InfoLEG id 127839
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2007-05-16 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/125000-129999/127839/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
