@@ -1,0 +1,11 @@
+# DNU 1067/2007: PERSONAL DE ORGANISMOS DE LA AUTORIDAD AERONAUTICA - SUPLEMENTO POR APOYO A LA SEGURIDAD OPERACIONAL
+
+ESTABLECESE EL 'SUPLEMENTO POR APOYO A LA SEGURIDAD OPERACIONAL PARA EL PERSONAL CON FUNCIONES EN ORGANISMOS DE LA AUTORIDAD AERONAUTICA'. REQUISITOS, EXIGENCIAS, NIVELES Y MONTOS PARA LA PERCEPCION DEL MENCIONADO SUPLEMENTO. VIGENCIA.
+
+Sancionada: 2007-08-07 · Boletín Oficial: 2007-08-09 (N° 31214) · InfoLEG id 131008
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2007-08-18 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/130000-134999/131008/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
