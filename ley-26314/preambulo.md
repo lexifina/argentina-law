@@ -1,0 +1,14 @@
+REGIMEN REGULATORIO DE LA INDUSTRIA Y COMERCIALIZACION DE GAS LICUADO DE PETROLEO
+Ley 26.314
+Ley Nº 26.020. Modificación.
+Sancionada: Noviembre 21 de 2007
+Promulgada de Hecho: Diciembre 12 de 2007
+El Senado y Cámara de Diputados
+de la Nación Argentina reunidos en Congreso,
+etc. sancionan con fuerza de
+Ley:
+LEY Nº 26.020. MODIFICACION
+PRECIO REGIONAL DIFERENCIAL DEL GLP
+PARA LAS PROVINCIAS DE CORRIENTES,
+CHACO, FORMOSA, MISIONES Y NORTE DE
+LA PROVINCIA DE SANTA FE
