@@ -1,0 +1,11 @@
+# Ley 26.304: INMUEBLE - TRANSFERENCIA
+
+TRANSFIERESE A TITULO GRATUITO, A FAVOR DE LA MUNICIPALIDAD DE LOS CONQUISTADORES, DEPARTAMENTO FEDERACION, PROVINCIA DE ENTRE RIOS, UN INMUEBLE PROPIEDAD DEL ESTADO NACIONAL, CON CARGO A QUE LA BENEFICIARIA DESTINE EL INMUEBLE A LA CONSTRUCCION DE OFICINAS PUBLICAS, VIVIENDAS Y ASIMISMO UN PARQUE RECREATIVO.
+
+Sancionada: 2007-11-14 · Boletín Oficial: 2007-12-19 (N° 31306) · InfoLEG id 135905
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2007-12-28 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/135000-139999/135905/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
