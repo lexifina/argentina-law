@@ -1,0 +1,11 @@
+# Ley 26.311: CONVENIO DE ASISTENCIA ADMINISTRATIVA MUTUA - REP. ARGENTINA - REP. FRANCESA
+
+APRUEBASE EL CONVENIO DE ASISTENCIA ADMINISTRATIVA MUTUA ENTRE EL GOBIERNO DE LA REPUBLICA ARGENTINA Y EL GOBIERNO DE LA REPUBLICA FRANCESA PARA LA PREVENCION, INVESTIGACION Y SANCION DE ILICITOS ADUANEROS, SUSCRIPTO EN PARIS - REPUBLICA FRANCESA, EL 31 DE ENERO DE 2001.
+
+Sancionada: 2007-11-14 · Boletín Oficial: 2007-12-19 (N° 31306) · InfoLEG id 135912
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2007-12-28 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/135000-139999/135912/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
