@@ -1,0 +1,11 @@
+# Ley 26.350: PERIODO INVERNAL - HORA OFICIAL
+
+ESTABLECESE COMO HORA OFICIAL DURANTE EL PERIODO INVERNAL, LA DEL HUSO HORARIO TRES HORAS AL OESTE DEL MERIDIANO DE GREENWICH Y DURANTE EL PERIODO ESTIVAL, LA DEL HUSO HORARIO DOS HORAS AL OESTE DEL MERIDIANO DE GREENWICH, EN TODO EL TERRITORIO NACIONAL. FIJASE EL PERIODO ESTIVAL CORRESPONDIENTE AL AÑO 2007/2008. DEROGASE LA LEY N° 25.155.
+
+Sancionada: 2007-12-26 · Boletín Oficial: 2007-12-28 (N° 31312) · InfoLEG id 136191
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2007-12-29 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/135000-139999/136191/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
