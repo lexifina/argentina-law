@@ -1,0 +1,3 @@
+ARTICULO 19 BIS: — La ablación podrá efectuarse respecto de toda persona capaz mayor de DIECIOCHO (18) años que no haya dejado constancia expresa de su oposición a que después de su muerte se realice la extracción de sus órganos o tejidos, la que será respetada cualquiera sea la forma en la que se hubiere manifestado.
+Este artículo entrará en vigencia transcurridos NOVENTA (90) días de ejecución de lo establecido en el artículo 13 de esta ley, que modifica el artículo 62 de la ley 24.193.
+(Artículo incorporado por art. 5° de la Ley N° 26.066 B.O. 22/12/2005. Vigencia: a los TREINTA (30) días de su publicación en el Boletín Oficial).
