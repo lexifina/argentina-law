@@ -1,0 +1,11 @@
+# Ley 26.324: DEUDAS DEL TESORO NACIONAL
+
+CONSIDERANSE COMO DEUDAS DEL TESORO NACIONAL LAS DEVENGADAS AL 31 DE DICIEMBRE DE 2006, POR DICHO CONCEPTO. FACULTASE AL MINISTERIO DE ECONOMIA Y PRODUCCION, A INICIAR NEGOCIACIONES CON LOS ORGANISMOS INTERNACIONALES INVOLUCRADOS, A FIN DE OBTENER QUITAS SOBRE EL MONTO TOTAL Y/O CONVENIR PLANES DE FACILIDADES DE PAGO A MEDIANO PLAZO.
+
+Sancionada: 2007-11-28 · Boletín Oficial: 2007-12-26 (N° 31310) · InfoLEG id 136119
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2008-01-04 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/135000-139999/136119/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
