@@ -4,7 +4,7 @@ Régimen Penal y Contravencional para la violencia en los citados eventos. Respo
 Sancionada: Mayo 30 de 1985.
 Promulgada: Junio 21 de 1985.
 EL SENADO Y CÁMARA DE DIPUTADOS DE LA NACION ARGENTINA REUNIDOS EN CONGRESO, ETC., SANCIONAN CON FUERZA DE LEY:
-REGIMEN PENAL Y CONTRAVENCIONAL PARA LA VIOLENCIA EN ESPECTACULOS DEPORTIVOS
-RESPONSABILIDAD CIVIL
+Texto según Ley N° 24.192 B.O. 26/3/1993
+Régimen Penal y Contravencional para la Prevención y Represión de la Violencia en Espectáculos Deportivos
 CAPITULO I
-REGIMEN PENAL
+Régimen penal
