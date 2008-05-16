@@ -1,0 +1,11 @@
+# Ley 26.367: INSTITUTO NACIONAL JUAN DOMINGO PERON DE ESTUDIOS E INVESTIGACIONES HISTORICAS, SOCIALES Y POLITICAS
+
+DECLARASE MONUMENTO HISTORICO NACIONAL AL EDIFICIO DONDE FUNCIONA EL INSTITUTO NACIONAL JUAN DOMINGO PERON DE ESTUDIOS E INVESTIGACIONES HISTORICAS, SOCIALES Y POLITICAS, UBICADO EN LA CIUDAD AUTONOMA DE BUENOS AIRES.
+
+Sancionada: 2008-04-09 · Boletín Oficial: 2008-05-07 (N° 31399) · InfoLEG id 140273
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2008-05-16 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140273/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
