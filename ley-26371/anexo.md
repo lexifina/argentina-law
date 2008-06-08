@@ -1,0 +1,33 @@
+ANEXO I
+PODER JUDICIAL DE LA NACION
+MAGISTRATURA
+Juez de Cámara de Casación:
+DIEZ
+(10)
+Secretario General:
+UNO
+(1)
+Secretario de Cámara:
+TRES
+(3)
+Prosecretario de Cámara:
+CUATRO
+(4)
+SUBTOTAL: DIECIOCHO (18)
+PERSONAL ADMINISTRATIVO Y TECNICO
+Prosecretario Administrativos
+DIEZ
+(10)
+Auxiliar:
+DOCE
+(12)
+Auxiliar Administrativo:
+OCHO
+(8)
+SUBTOTAL: TREINTA (30)
+PERSONAL DE SERVICIO, OBRERO Y MAESTRANZA
+Ayudante:
+OCHO
+(8)
+SUBTOTAL: OCHO (8)
+TOTAL: CINCUENTA Y SEIS (56)
