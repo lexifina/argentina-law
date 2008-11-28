@@ -1,0 +1,12 @@
+ANEXO 1
+CONDICIONES ESPECIALES PARA LA INCORPORACION DE LA REPUBLICA ARGENTINA COMO PAIS MIEMBRO DE LA CORPORACION ANDINA DE FOMENTO
+1. Términos para la incorporación como País Miembro. La incorporación de la República Argentina como País Miembro de la Corporación, en las condiciones especiales que se señalan en este Anexo, estará sujeta a que:
+a. La República Argentina haya pagado por lo menos la mitad de la suscripción de acciones a que se refiere el Artículo 2 de este Acuerdo;
+b. La República Argentina haya suscrito al Capital de Garantía de la Corporación, en la Serie C, un monto de ciento veintiséis millones de dólares de los Estados Unidos de América (US$ 126.000.000,00);
+c. La República Argentina haya sometido a la Cancillería de la República Bolivariana de Venezuela evidencia de su adhesión al Convenio Constitutivo de la Corporación, y
+d. La Asamblea de Accionistas de la Corporación haya determinado que se cumplieron satisfactoriamente los términos para la incorporación de la República Argentina como País Miembro en las condiciones especiales señaladas.
+2. Cumplimiento de condiciones especiales. Una vez que la República Argentina haya dado cumplimiento a los compromisos señalados en el punto 1, literales a, b, y c de este Anexo, la Corporación recomendará a su Directorio y Asamblea de Accionistas que determinen que se han cumplido los términos para la incorporación de la República Argentina como País Miembro en las condiciones especiales mencionadas.
+3. Gobernabilidad. Con la determinación de la Asamblea de Accionistas de que se han cumplido los términos para su incorporación como País Miembro en condiciones especiales, la República Argentina tendrá derecho a designar un Director y su Suplente por la Serie A en el Directorio de la Corporación, una vez que:
+a. La República Argentina haya suscrito y pagado una acción de la Serie A, con un valor de un millón doscientos mil dólares de los Estados Unidos de América (US$ 1.200.000,00);
+b. La Corporación haya efectuado el canje de las acciones de la Serie C, en poder de los accionistas de la República Argentina, por acciones de la Serie B y el saldo pendiente de pago de la suscripción de acciones de la Serie C por suscripción de acciones de la Serie B, y
+c. La Corporación haya efectuado el canje de la suscripción de la República Argentina al Capital de Garantía en la Serie C, por una suscripción al Capital de Garantía en la Serie B.
