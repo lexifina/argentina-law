@@ -7,5 +7,6 @@ Sancionada: 1971-05-13 · Boletín Oficial: 1971-05-28 (N° 22184) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1971-06-06 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16081/norma.htm> |
+| texto actualizado (InfoLEG) | 2008-11-30 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16081/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
