@@ -1,0 +1,2 @@
+Art 17 bis.- El INSSJP, a los fines de garantizar la correcta ejecución de su presupuesto y de compatibilizar los resultados esperados con los recursos disponibles deberá alcanzar el equilibrio entre sus gastos operativos y los recursos previstos en su presupuesto, programando a tal fin la ejecución física y financiera del mismo.
+(Artículo incorporado por art. 13 de la Ley N°25.615 B.O. 23/7/2002)
