@@ -1,0 +1,11 @@
+# Ley 26.424: ENTRADA DE TROPAS EXTRANJERAS AL TERRITORIO NACIONAL Y LA SALIDA FUERA DE EL DE FUERZAS NACIONALES
+
+AUTORIZASE LA ENTRADA DE TROPAS EXTRANJERAS AL TERRITORIO NACIONAL Y LA SALIDA FUERA DE EL DE FUERZAS NACIONALES, SEGUN CORRESPONDA, PARA QUE PARTICIPEN DEL PROGRAMA DE EJERCITACIONES COMBINADAS DESDE EL 1º DE SEPTIEMBRE DE 2008 HASTA EL 31 DE AGOSTO DE 2009.
+
+Sancionada: 2008-11-06 · Boletín Oficial: 2008-12-03 (N° 31545) · InfoLEG id 147989
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2008-12-12 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/147989/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
