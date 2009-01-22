@@ -1,0 +1,11 @@
+# Ley 26.437: COOPERACION BILATERAL PARA INVESTIGACION Y DESARROLLO INDUSTRIAL EN EL SECTOR PRIVADO
+
+APRUEBASE EL ACUERDO ENTRE EL GOBIERNO DE LA REPUBLICA ARGENTINA Y EL GOBIERNO DEL ESTADO DE ISRAEL SOBRE LA COOPERACION BILATERAL PARA INVESTIGACION Y DESARROLLO INDUSTRIAL EN EL SECTOR PRIVADO, SUSCRIPTO EN JERUSALEN ESTADO DE ISRAEL, EL 16 DE NOVIEMBRE DE 2006.
+
+Sancionada: 2008-12-03 · Boletín Oficial: 2009-01-13 (N° 31571) · InfoLEG id 149284
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2009-01-22 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/149284/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
