@@ -1,0 +1,11 @@
+# DNU 206/2009: CREACION
+
+CREASE EL FONDO FEDERAL SOLIDARIO, CON LA FINALIDAD DE FINANCIAR, EN PROVINCIAS Y MUNICIPIOS, OBRAS QUE CONTRIBUYAN A LA MEJORA DE LA INFRAESTRUCTURA SANITARIA, EDUCATIVA, HOSPITALARIA, DE VIVIENDA O VIAL EN AMBITOS URBANOS O RURALES, CON EXPRESA PROHIBICION DE UTILIZAR LAS SUMAS QUE LO COMPONGAN PARA EL FINANCIAMIENTO DE GASTOS CORRIENTES.
+
+Sancionada: 2009-03-19 · Boletín Oficial: 2009-03-20 (N° 31619) · InfoLEG id 151520
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2009-03-20 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/150000-154999/151520/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
