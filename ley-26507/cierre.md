@@ -1,0 +1,28 @@
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS CINCO DIAS DEL MES DE AGOSTO DEL AÑO DOS MIL NUEVE.
+— REGISTRADO BAJO EL Nº 26.507 —
+JULIO C. C. COBOS. — EDUARDO A. FELLNER. — Enrique Hidalgo. — Juan H. Estrada.
+NOMINA ANEXA
+APELLIDO Y NOMBRE
+PAIS
+ALVAREZ SAGASTI, Gabriel Fabio
+España
+IZAGUIRRE, Jorge Alberto
+España
+SANCHEZ ORTIZ, Castor
+España
+PULLISAAR, PEET
+Estonia
+CASSINA, Italo Juan
+Italia
+TSOLIS, Pablo Joaquín
+Malta
+KOPROWSKI, Enrique Juan
+Polonia
+MOSZORO, Bartolomé Estanislao
+Polonia
+AGOSTINI, Leonardo Horacio
+San Marino
+BENVENUTI, Juan Carlos
+San Marino
+LOEB, Raúl Simón
+Singapur
