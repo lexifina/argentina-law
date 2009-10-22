@@ -1,0 +1,11 @@
+# DNU 1458/2009: SUSTITUYESE DENOMINACION DEL MINISTERIO DE INDUSTRIA POR MINISTERIO DE INDUSTRIA Y TURISMO
+
+SUSTITUYESE LA DENOMINACION DEL MINISTERIO DE INDUSTRIA POR LA DE MINISTERIO DE INDUSTRIA Y TURISMO, DEBIENDO CONSIDERARSE MODIFICADA TAL DENOMINACION CADA VEZ QUE SE HACE REFERENCIA A LA CARTERA MINISTERIAL CITADA EN PRIMER TERMINO.
+
+Sancionada: 2009-10-08 · Boletín Oficial: 2009-10-13 (N° 31757) · InfoLEG id 158636
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2009-10-22 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/155000-159999/158636/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
