@@ -7,5 +7,6 @@ Sancionada: 1990-04-26 · Boletín Oficial: 1990-05-15 (N° 26884) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1990-05-24 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/176/norma.htm> |
+| texto actualizado (InfoLEG) | 2009-12-20 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/176/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
