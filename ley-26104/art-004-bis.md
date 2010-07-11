@@ -1,0 +1,2 @@
+ARTICULO 4º Bis — Toda publicidad contenida en medios electrónicos, cuyas imágenes exhiban atractivos turísticos, deberá indicar la información ordenada por el artículo 1º de la presente ley con caracteres tipográficos no inferiores a DOS MILIMETROS (2 mm) de altura. La misma deberá tener un sentido de escritura idéntico y contraste de colores equivalente al de la imagen reproducida, debiendo ser fácilmente legible.
+(Artículo incorporado por art. 1° de la Ley N° 26.601 B.O. 2/7/2010)
