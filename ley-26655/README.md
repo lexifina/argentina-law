@@ -1,0 +1,11 @@
+# Ley 26.655: SALIDA DEL TERRITORIO NACIONAL - AUTORIZACION
+
+AUTORIZASE LA SALIDA DEL TERRITORIO NACIONAL DE MEDIOS, PERSONAL MILITAR Y DE SEGURIDAD, COMO TAMBIEN PERSONAL DESTINADO A ACTIVIDADES DE AYUDA HUMANITARIA Y DE DESARROLLO INSTITUCIONAL, SOCIAL Y DE INFRAESTRUCTURA PARA QUE PARTICIPEN EN LA MISION DE ESTABILIZACION DE LAS NACIONES UNIDAS EN HAITI.
+
+Sancionada: 2010-11-10 · Boletín Oficial: 2010-11-25 (N° 32035) · InfoLEG id 175474
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2010-12-04 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/175000-179999/175474/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
