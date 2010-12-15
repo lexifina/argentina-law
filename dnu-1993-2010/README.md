@@ -1,0 +1,11 @@
+# DNU 1993/2010: CREACION MINISTERIO DE SEGURIDAD - MODIFICACION LEY DE MINISTERIOS
+
+CREASE EL MINISTERIO DE SEGURIDAD. MODIFICASE LA LEY DE MINISTERIOS (TEXTO ORDENADO POR DECRETO Nº 438/92) Y SUS MODIFICATORIAS. SUSTITUYESE EL ARTICULO 2º DEL ESTATUTO DE LA POLICIA FEDERAL DECRETO LEY Nº 333 DEL 14 DE ENERO DE 1958. SUSTITUYESE EN EL TEXTO DE LA LEY Nº 24.059, SUS MODIFICATORIAS Y COMPLEMENTARIAS.
+
+Sancionada: 2010-12-14 · Boletín Oficial: 2010-12-15 (N° 32048) · InfoLEG id 176543
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2010-12-15 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/175000-179999/176543/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
