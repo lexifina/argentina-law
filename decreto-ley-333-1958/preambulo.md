@@ -1,7 +1,7 @@
 ES APROBADA LA LEY ORGANICA PARA LA POLICIA FEDERAL
 DECRETO-LEY NÂº 333
 Bs. As. 14 de enero de 1958
-VISTO el proyecto de Ley OrgÃ¡nica para la PolicÃ­a Federal, elevado por el Ministerio del Interior â€“PolicÃ­a Federalâ€“ y
+VISTO el proyecto de ley orgÃ¡nica para la policÃ­a federal, elevado por el Ministerio del Interior â€“PolicÃ­a Federalâ€“ y
 CONSIDERANDO:
 Que el programa de gobierno de la RevoluciÃ³n Libertadora estableciÃ³ la necesidad de desmantelar estructuras totalitarias para la esencia real democrÃ¡tica de las instituciones argentinas y propender a la recuperaciÃ³n del equilibrio armonÃ­a y mutuo respeto dentro del marco de nuestras instituciones fundamentales;
 Que los decretos leyes dictados por el gobierno provisional modificatorios de prescripciones contenidas en la Ley nÃºmero 13.030 establecen la necesidad de concretar medidas para un rÃ©gimen normativo de la funciÃ³n policial;
