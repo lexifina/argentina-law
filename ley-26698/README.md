@@ -1,0 +1,11 @@
+# Ley 26.698: PROGRAMA TRANSITORIO DE RETENCION Y REPOSICION DE VIENTRES OVINOS Y CAPRINOS
+
+ESTABLECESE UN PROGRAMA TRANSITORIO DE RETENCION Y REPOSICION DE VIENTRES OVINOS Y CAPRINOS PARA PEQUEÑOS Y MEDIANOS PRODUCTORES. CONDONACION DE CAPITAL E INTERESES DE CREDITOS OTORGADOS A PRODUCTORES AFECTADOS POR LA SEQUIA Y CENIZAS VOLCANICAS.
+
+Sancionada: 2011-08-03 · Boletín Oficial: 2011-08-24 (N° 32219) · InfoLEG id 185837
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2011-09-02 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/185000-189999/185837/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
