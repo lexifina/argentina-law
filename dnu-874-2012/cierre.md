@@ -1,0 +1,9 @@
+Bs. As., 8/8/2012
+Señora Presidenta de la Nación.
+Tengo el honor de dirigirme a la señora Presidenta, comunicándole que esta H. Cámara ha aprobado, en sesión de la fecha, la siguiente resolución.
+LA CAMARA DE DIPUTADOS DE LA NACION
+RESUELVE:
+Artículo 1° — Declarar la validez del Decreto 874 de fecha 6 de junio de 2012.
+Art. 2° — Comuníquese al Poder Ejecutivo Nacional.
+Dios guarde a la señora Presidenta.
+Julián A. Domínguez. — Gervasio Bozzano.
