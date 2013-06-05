@@ -7,5 +7,6 @@ Sancionada: 1968-10-18 · Boletín Oficial: 1968-10-31 (N° 21553) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1968-11-09 | <https://www.argentina.gob.ar/normativa/nacional/196094/texto> |
+| texto actualizado (InfoLEG) | 2013-06-05 | <https://www.argentina.gob.ar/normativa/nacional/196094/actualizacion> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
