@@ -1,0 +1,11 @@
+# Ley 26.858: PERSONAS CON DISCAPACIDAD ACOMPAÑADAS POR PERRO GUIA O DE ASISTENCIA
+
+LA PRESENTE LEY TIENE POR OBJETO ASEGURAR EL DERECHO AL ACCESO, DEAMBULACION Y PERMANENCIA A LUGARES PUBLICOS Y PRIVADOS DE ACCESO PUBLICO Y A LOS SERVICIOS DE TRANSPORTE PUBLICO, EN SUS DIVERSAS MODALIDADES, DE TODA PERSONA CON DISCAPACIDAD, ACOMPAÑADA POR UN PERRO GUIA O DE ASISTENCIA.
+
+Sancionada: 2013-05-22 · Boletín Oficial: 2013-06-14 (N° 32661) · InfoLEG id 216286
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2013-06-23 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/216286/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
