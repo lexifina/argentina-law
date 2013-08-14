@@ -1,0 +1,11 @@
+# Ley 26.874: CONSEJO FEDERAL DE LEGISLADORES COMUNALES DE LA REPUBLICA ARGENTINA - CREACION
+
+CREASE EL CONSEJO FEDERAL DE LEGISLADORES COMUNALES DE LA REPUBLICA ARGENTINA, ORGANIZACION QUE A PARTIR DE LA SANCION DE LA PRESENTE LEY CONTARA CON PERSONERIA JURIDICA PARA ADQUIRIR DERECHOS Y CONTRAER OBLIGACIONES, ACTUANDO COMO ENTIDAD PUBLICA NO ESTATAL.
+
+Sancionada: 2013-07-03 · Boletín Oficial: 2013-08-05 (N° 32694) · InfoLEG id 218100
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2013-08-14 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/218100/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
