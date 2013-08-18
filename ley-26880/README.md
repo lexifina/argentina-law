@@ -1,0 +1,11 @@
+# Ley 26.880: ACUERDO DE SEDE ENTRE EL GOBIERNO DE LA REP ARG Y LA CORTE PERMANENTE DE ARBITRAJE - APROBACION
+
+APRUEBASE EL ACUERDO DE SEDE ENTRE EL GOBIERNO DE LA REPUBLICA ARGENTINA Y LA CORTE PERMANENTE DE ARBITRAJE, SUSCRIPTO EN LA HAYA - REINO DE LOS PAISES BAJOS-, EL 12 DE MAYO DE 2009, QUE CONSTA DE DIECISIETE (17) ARTICULOS, CUYA FOTOCOPIA AUTENTICADA FORMA PARTE DE LA PRESENTE LEY.
+
+Sancionada: 2013-07-03 · Boletín Oficial: 2013-08-09 (N° 32698) · InfoLEG id 218310
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2013-08-18 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/218310/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
