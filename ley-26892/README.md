@@ -1,0 +1,11 @@
+# Ley 26.892: OBJETO, PRINCIPIOS Y OBJETIVOS
+
+LA PRESENTE LEY ESTABLECE LAS BASES PARA LA PROMOCION, INTERVENCION INSTITUCIONAL Y LA INVESTIGACION Y RECOPILACION DE EXPERIENCIAS SOBRE LA CONVIVENCIA ASI COMO SOBRE EL ABORDAJE DE LA CONFLICTIVIDAD SOCIAL EN LAS INSTITUCIONES EDUCATIVAS DE TODOS LOS NIVELES Y MODALIDADES DEL SISTEMA EDUCATIVO NACIONAL.
+
+Sancionada: 2013-09-11 · Boletín Oficial: 2013-10-04 (N° 32737) · InfoLEG id 220645
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2013-10-13 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/220000-224999/220645/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
