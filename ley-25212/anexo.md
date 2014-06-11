@@ -6,7 +6,7 @@ a) Impulsar las políticas generales en la materia bajo los principios de coordi
 b) Recabar información, prestar y recibir asesoramiento y formular propuestas ante los cuerpos legislativos y organismos administrativos, nacionales o provinciales, en materia de su competencia o interés.
 c) Vincularse con organismos internacionales por intermedio del Ministerio de Trabajo y Seguridad Social y participar en eventos que se realicen en el exterior.
 d) Fortalecer las administraciones del trabajo especialmente su equipamiento y capacitación profesional, pudiendo requerir para ello la asistencia de sus propios miembros o de organismos públicos o privados, del país o del exterior.
-e) Ejercer las funciones de autoridad central de la inspección del trabajo, prevista en los convenios Nros. 81 y 129 de la Organización Internacional del Trabajo.
+e) (Inciso derogado por Ley N° 25.250 B.O.2/6/2000. Ratificada la derogación por art. 42 de la Ley N° 25.877 B.O. 19/3/2004)
 f) Efectuar o encomendar estudios e investigaciones de interés común, asegurando además un completo, regular y actualizado intercambio de documentación oficial, informes, estadísticas y publicaciones, entre sus miembros.
 g) Participar en el diseño de los programas de promoción del empleo y de capacitación laboral y proponer criterios para su financiamiento, procurando su adecuación a las necesidades regionales, evitando tanto exclusiones como superposiciones con programas de otras áreas.
 h) Realizar las demás actividades necesarias para el cumplimiento de sus objetivos.
@@ -50,15 +50,17 @@ e) La violación de las normas relativas a trabajo de menores.
 f) La violación por cualquiera de las partes de las resoluciones dictadas con motivo de los procedimientos de conciliación obligatoria y arbitraje en conflictos colectivos.
 g) Las acciones u omisiones del artículo 3º, inciso h) que deriven en riesgo grave e inminente para la salud de los trabajadores.
 ARTICULO 5º — De las sanciones
-1. — Las infracciones leves se sancionarán de acuerdo a la siguiente graduación:
-a) Apercibimiento, para la primera infracción leve, de acuerdo a los antecedentes y circunstancias de cada caso, evaluadas por la autoridad administrativa de aplicación.
-b) Multas de PESOS OCHENTA ($ 80) a PESOS DOSCIENTOS CINCUENTA ($ 250).
-2. — Las infracciones graves se sancionarán con multa de PESOS DOSCIENTOS CINCUENTA ($ 250) a PESOS MIL ($ 1.000) por cada trabajador afectado por la infracción.
-3. — Las infracciones muy graves serán sancionadas con multa de PESOS MIL ($ 1.000) a PESOS CINCO MIL ($ 5.000) por cada trabajador afectado por la infracción.
-4. — En casos de reincidencia respecto de las infracciones previstas en los incisos c, d, y h del artículo 3º, la autoridad administrativa podrá adicionar a los montos máximos de la multa una suma que no supere el DIEZ POR CIENTO (10%) del total de las remuneraciones que se hayan devengado en el establecimiento en el mes inmediatamente anterior al de la constatación de la infracción.
-5. — En los supuestos de reincidencia en infracciones muy graves:
-a) Se podrá clausurar el establecimiento hasta un máximo de diez (10) días, manteniéndose entre tanto el derecho de los trabajadores al cobro de las remuneraciones. En caso de tratarse de servicios públicos esenciales, deberán garantizarse los servicios mínimos.
-b) El empleador quedará inhabilitado por un año para acceder a licitaciones públicas y suspendido de los registros de proveedores o aseguradores de los estados nacional y provinciales y de la Ciudad Autónoma de Buenos Aires.
+1. Las infracciones leves se sancionarán de acuerdo a la siguiente graduación:
+a) Apercibimiento, para la primera infracción leve, de acuerdo a los antecedentes y circunstancia de cada caso, evaluadas por la autoridad administrativa de aplicación.
+b) Multa del veinticinco por ciento (25%) al ciento cincuenta por ciento (150%) del valor mensual del Salario Mínimo, Vital y Móvil vigente al momento de la constatación de la infracción.
+2. Las infracciones graves se sancionarán con multa del treinta por ciento (30%) al doscientos por ciento (200%) del valor mensual del Salario Mínimo, Vital y Móvil vigente al momento de la constatación de la infracción, por cada trabajador afectado.
+3. Las infracciones muy graves serán sancionadas con multa del cincuenta por ciento (50%) al dos mil por ciento (2.000%) del valor mensual del Salario Mínimo, Vital y Móvil vigente al momento de la constatación de la infracción, por cada trabajador afectado.
+4. En casos de reincidencia respecto de las infracciones previstas en los incisos c), d) y h) del artículo 3°, la autoridad administrativa podrá adicionar a los montos máximos de la multa una suma que no supere el diez por ciento (10%) del total de las remuneraciones que se hayan devengado en el establecimiento en el mes inmediato anterior al de la constatación de la infracción.
+Las sanciones previstas en el punto 3 del presente artículo por las conductas tipificadas en el inciso f) del artículo 4° del presente régimen, se aplicarán por cada uno de los trabajadores integrantes de la nómina del establecimiento o de los establecimientos involucrados.
+5. En los supuestos de reincidencia en infracciones muy graves:
+a) Se podrá clausurar el establecimiento hasta un máximo de diez (10) días, manteniéndose, entre tanto, el derecho de los trabajadores al cobro de las remuneraciones. En caso de tratarse de servicios públicos esenciales, deberán garantizarse los servicios mínimos.
+b) El empleador quedará inhabilitado por un (1) año para acceder a licitaciones públicas y será suspendido de los registros de proveedores o aseguradores de los Estados nacional y provinciales y de la Ciudad Autónoma de Buenos Aires.
+(Artículo sustituido por art. 1° de la Ley N° 26.941 B.O. 02/06/2014)
 CAPITULO 3
 Del procedimiento sancionatorio
 ARTICULO 6º —
@@ -80,9 +82,10 @@ d) Tendrán las demás facultades que le reconocen las leyes.
 CAPITULO 4
 Disposiciones comunes
 ARTICULO 8º — Obstrucción
-1. — La obstrucción a la actuación de las autoridades administrativas del trabajo que la impidan, perturben o retrasen de cualquier manera será sancionada, previa intimación, con multa de PESOS DOSCIENTOS ($ 200) a PESOS CINCO MIL ($ 5.000).
-En casos de especial gravedad y contumacia, la autoridad administrativa podrá adicionar a los montos máximos de la multa una suma que no supere el DIEZ POR CIENTO (10%) del total de las remuneraciones que se hayan devengado en el establecimiento en el mes inmediatamente anterior al de la constatación de la infracción.
-2. — Sin perjuicio de la penalidad establecida, la autoridad administrativa del trabajo podrá compeler la comparecencia de quienes hayan sido debidamente citados a una audiencia mediante el auxilio de la fuerza pública, el que será prestado como si se tratara de un requerimiento judicial.
+1. La obstrucción que de cualquier manera impida, perturbe o retrase la actuación de las autoridades administrativas del trabajo será sancionada, previa intimación, con multa del cien por ciento (100%) al cinco mil por ciento (5000%) del valor mensual del Salario Mínimo, Vital y Móvil, vigente al momento de la constatación de la infracción.
+En casos de especial gravedad y contumacia, la autoridad administrativa podrá adicionar a los montos máximos de la multa, una suma que no supere el diez por ciento (10%) del total de las remuneraciones que se hayan devengado en el establecimiento en el mes inmediatamente anterior al de la constatación de la infracción.
+2. Sin perjuicio de la penalidad establecida, la autoridad administrativa del trabajo podrá compeler la comparecencia de quienes hayan sido debidamente citados a una audiencia mediante el auxilio de la fuerza pública, el que será prestado como si se tratara de un requerimiento judicial.
+(Artículo sustituido por art. 2° de la Ley N° 26.941 B.O. 02/06/2014)
 ARTICULO 9º — Criterios de graduación de las sanciones
 La autoridad administrativa del trabajo, al graduar la sanción tendrá en cuenta:
 a) El incumplimiento de advertencias o requerimientos de la inspección.
