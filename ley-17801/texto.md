@@ -4,20 +4,27 @@ En uso de las atribuciones conferidas por el artÃ­culo 5Âº del Estatuto de l
 El Presidente de la NaciÃ³n Argentina Sanciona y Promulga con fuerza de Ley:
 CAPITULO I
 Registro de la Propiedad Inmueble. Objeto. Documentos registrales
-ArtÃ­culo 1Âº - QuedarÃ¡n sujetos al rÃ©gimen de la presente ley los registros de la propiedad inmueble existentes en cada provincia, en la Capital Federal y Territorio Nacional de Tierra del Fuego, AntÃ¡rtida e Islas del AtlÃ¡ntico Sur.
-ArtÃ­culo 2Âº - De acuerdo con lo dispuesto por los artÃ­culos 2505, 3135 y concordantes del CÃ³digo Civil, para su publicidad, oponibilidad a terceros y demÃ¡s previsiones de esta ley, en los mencionados registros se inscribirÃ¡n o anotarÃ¡n, segÃºn corresponda, los siguientes documentos:
+ArtÃ­culo 1Âº - QuedarÃ¡n sujetos al rÃ©gimen de la presente ley los registros de la propiedad inmueble existentes en cada provincia y en la CAPITAL FEDERAL.
+(ArtÃ­culo sustituido por punto 1.1 del Anexo II de la Ley NÂ° 26.994 B.O. 08/10/2014 Suplemento. Vigencia: 1Â° de agosto de 2015, texto segÃºn art. 1Â° de la Ley NÂ° 27.077 B.O. 19/12/2014)
+ArtÃ­culo 2Âº - De acuerdo con lo dispuesto por los artÃ­culos 1890, 1892, 1893 y concordantes del CODIGO CIVIL Y COMERCIAL DE LA NACION, para su publicidad, oponibilidad a terceros y demÃ¡s previsiones de esta ley, en los mencionados registros se inscribirÃ¡n o anotarÃ¡n, segÃºn corresponda, los siguientes documentos:
 a) Los que constituyan, transmitan, declaren, modifiquen o extingan derechos reales sobre inmuebles;
 b) Los que dispongan embargos, inhibiciones y demÃ¡s providencias cautelares;
 c) Los establecidos por otras leyes nacionales o provinciales.
+(ArtÃ­culo sustituido por punto 1.2 del Anexo II de la Ley NÂ° 26.994 B.O. 08/10/2014 Suplemento. Vigencia: 1Â° de agosto de 2015, texto segÃºn art. 1Â° de la Ley NÂ° 27.077 B.O. 19/12/2014)
+(Nota Infoleg: por art. 1Â° de la DisposiciÃ³n NÂ° 5/2021 del Registro de la Propiedad Inmueble de la Capital Federal B.O. 30/7/2021 se dispone que a partir del 9 de agosto de 2021 los documentos comprendidos en el Art. 2Â° de la ley 17801 podrÃ¡n presentarse de manera digital. Ver norma de referencia. Vigencia: a partir del 9 de agosto de 2021.)
 ArtÃ­culo 3Âº - Para que los documentos mencionados en el artÃ­culo anterior puedan ser inscriptos o anotados, deberÃ¡n reunir los siguientes requisitos:
 a) Estar constituidos por escritura notarial o resoluciÃ³n judicial o administrativa, segÃºn legalmente corresponda;
 b) Tener las formalidades establecidas por las leyes y estar autorizados sus originales o copias por quien estÃ© facultado para hacerlo;
 c) Revestir el carÃ¡cter de autÃ©nticos y hacer fe por sÃ­ mismo o con otros complementarios en cuanto al contenido que sea objeto de la registraciÃ³n, sirviendo inmediatamente de tÃ­tulo al dominio, derecho real o asiento practicable.
 Para los casos de excepciÃ³n que establezcan las leyes, podrÃ¡n ser inscriptos o anotados los instrumentos privados, siempre que la firma de sus otorgantes estÃ© certificada por escribano pÃºblico, juez de paz o funcionario competente.
+(Nota Infoleg: VÃ©ase arts. 80 y 81 de la Ley NÂ° 24.441 B.O. 16/1/1995 que introducen modificaciones al RÃ©gimen Registral)
+ArtÃ­culo 3Â° bis - No se inscribirÃ¡n o anotarÃ¡n los documentos mencionados en el artÃ­culo 2Â° inciso a), si no constare la clave o cÃ³digo de identificaciÃ³n de las partes intervinientes otorgado por la AdministraciÃ³n Federal de Ingresos PÃºblicos o por la AdministraciÃ³n Nacional de la Seguridad Social, de corresponder.
+(ArtÃ­culo incorporado por art. 4Â° de la Ley NÂ° 25.345 B.O. 17/11/2000).
 CAPITULO II
 De la inscripciÃ³n. Plazos. Procedimientos y efectos
 ArtÃ­culo 4Âº - La inscripciÃ³n no convalida el tÃ­tulo nulo ni subsana los defectos de que adoleciere segÃºn las leyes.
-ArtÃ­culo 5Âº - Las escrituras pÃºblicas, con excepciÃ³n de las de hipoteca, que se presenten dentro del plazo de cuarenta y cinco dÃ­as contando desde su otorgamiento, se considerarÃ¡n registradas a la fecha de su instrumentaciÃ³n.
+ArtÃ­culo 5Âº - Las escrituras pÃºblicas que se presenten dentro del plazo de 45 dÃ­as contados desde su otorgamiento, se considerarÃ¡n registradas a la fecha de su instrumentaciÃ³n.
+(ArtÃ­culo sustituido por artÃ­culo 2Â° de la Ley NÂ° 20.089 B.O. 22/1/1973. Vigencia: Ver art. 3Â° de la misma norma).
 ArtÃ­culo 6Âº - La situaciÃ³n registral sÃ³lo variarÃ¡ a peticiÃ³n de:
 a) El autorizante del documento que se pretende inscribir o anotar, o su reemplazante legal;
 b) Quien tuviere interÃ©s en asegurar el derecho que se ha de registrar.
@@ -51,7 +58,8 @@ b) Cuando los herederos declarados o sus sucesores transmitieren o cedieren bien
 c) Cuando el mismo sea consecuencia de actos relativos a la particiÃ³n de bienes hereditarios;
 d) Cuando se trate de instrumentaciones que se otorguen en forma simultÃ¡nea y se refieran a negocios jurÃ­dicos que versen sobre el mismo inmueble, aunque en las respectivas autorizaciones hayan intervenido distintos funcionarios.
 En todos estos casos el documento deberÃ¡ expresar la relaciÃ³n de los antecedentes del dominio o de los derechos motivo de la transmisiÃ³n o adjudicaciÃ³n, a partir del que figure inscripto en el Registro, circunstancia que se consignarÃ¡ en el folio respectivo.
-ArtÃ­culo 17. - Inscripto o anotado un documento, no podrÃ¡ registrarse otro de igual o anterior fecha que se le oponga o sea incompatible, salvo que el presentado en segundo tÃ©rmino se hubiere instrumentado durante el plazo de vigencia de la certificaciÃ³n a que se refieren los artÃ­culos 22 y concordantes y se lo presente dentro del plazo establecido en el artÃ­culo 5Âº o, si se trata de hipoteca, dentro del plazo fijado en el artÃ­culo 3137 del CÃ³digo Civil.
+ArtÃ­culo 17. - Inscripto o anotado un documento, no podrÃ¡ registrarse otro de igual o anterior fecha que se le oponga o sea incompatible, salvo que el presentado en segundo tÃ©rmino se hubiere instrumentado durante el plazo de vigencia de la certificaciÃ³n a que se refieren los artÃ­culos 22 y concordantes y se lo presente dentro del plazo establecido en el artÃ­culo 5Â°.
+(ArtÃ­culo sustituido por punto 1.3 del Anexo II de la Ley NÂ° 26.994 B.O. 08/10/2014 Suplemento. Vigencia: 1Â° de agosto de 2015, texto segÃºn art. 1Â° de la Ley NÂ° 27.077 B.O. 19/12/2014)
 ArtÃ­culo 18. - No obstante lo dispuesto en el artÃ­culo anterior y a los efectos a que hubiere lugar por derecho, el Registro procederÃ¡ de la siguiente forma:
 a) DevolverÃ¡ los documentos que resulten rechazados, dejando constancia de su presentaciÃ³n, tanto en el Registro como en el documento mismo. La forma y tiempo de duraciÃ³n de esta anotaciÃ³n serÃ¡n los que rigen respecto de la inscripciÃ³n provisional;
 b) Si al solicitarse la inscripciÃ³n o anotaciÃ³n existieren otras de carÃ¡cter provisional, o certificaciones vigentes, o estÃ© corriendo respecto de Ã©stas el plazo previsto en el artÃ­culo 5Âº, aquÃ©lla se practicarÃ¡ con advertencia de la circunstancia que la condiciona;
@@ -72,6 +80,8 @@ Esta certificaciÃ³n producirÃ¡ los efectos de anotaciÃ³n preventiva a favo
 ArtÃ­culo 26. - En los casos de escrituras simultÃ¡neas o cuando deban mediar referencias de expedientes, la relaciÃ³n que se harÃ¡ respecto a los antecedentes del acto que se instrumenta, se podrÃ¡ verificar directamente en los documentos originales o en sus testimonios. En lo que se refiere a las constancias de la certificaciÃ³n registral en escrituras simultÃ¡neas, la que se autorice como consecuencia podrÃ¡ utilizar la informaciÃ³n que al respecto contenga la que antecede.
 ArtÃ­culo 27. - Aparte de la certificaciÃ³n a que se refiere el artÃ­culo 23, el Registro expedirÃ¡ copia autenticada de la documentaciÃ³n registral y los informes que se soliciten de conformidad con la reglamentaciÃ³n local.
 ArtÃ­culo 28. - En todo documento que se presente para que en su consecuencia se practique inscripciÃ³n o anotaciÃ³n, inmediatamente despuÃ©s que se hubiere efectuado, el Registro le pondrÃ¡ nota que exprese la fecha, especie y nÃºmero de orden de la registraciÃ³n practicada, en la forma que determine la reglamentaciÃ³n local. Quien expida o disponga se expida segundo o ulterior testimonio de un documento ya registrado, deberÃ¡ solicitar al Registro ponga nota de la inscripciÃ³n que habÃ­a correspondido al original. El Registro harÃ¡ constar en las inscripciones o anotaciones pertinentes, la existencia de los testimonios que le fueren presentados.
+(Nota Infoleg: por art. 1Â° de la DisposiciÃ³n TÃ©cnico Registral NÂ° 1/2013 del Registro de la Propiedad Inmueble de la Capital Federal B.O. 29/1/2013 se amplÃ­a el artÃ­culo 1Â° de la DisposiciÃ³n TÃ©cnico Registral NÂ° 9, del 24 de agosto de 1977, en el sentido que, deberÃ¡ consignarse la leyenda â€œLitis Ley 21.499â€� en la nota prevista por el artÃ­culo 28 de la presente Ley.
+Por art. 3Â° de la misma norma se establece: En los casos de las anotaciones de litis dispuestas en los procesos de expropiaciÃ³n de la Ley 238 L.C.A.B.A., deberÃ¡ consignarse la leyenda â€œLitis Ley 238 (L.C.A.B.A.)â€� en el Rubro 1 de la solicitud de anotaciÃ³n, en el asiento registral que se practique y, asimismo, en la nota prevista por el artÃ­culo 28 de la Ley 17.801)
 ArtÃ­culo 29. - El asiento registral servirÃ¡ como prueba de la existencia de la documentaciÃ³n que lo originara en los casos a que se refiere el artÃ­culo 1011 del CÃ³digo Civil.
 CAPITULO VI
 Registro de anotaciones personales
@@ -104,6 +114,9 @@ ArtÃ­culo 38. - La organizaciÃ³n, funcionamiento y nÃºmero de los Registro
 ArtÃ­culo 39. - La guarda y conservaciÃ³n de la documentaciÃ³n registral estarÃ¡ a cargo de quien dirija el Registro, quien deberÃ¡ tomar todas las precauciones necesarias a fin de impedir el dolo o las falsedades que pudieren cometerse en ella.
 ArtÃ­culo 40. - El Registro, por los procedimientos tÃ©cnicos que disponga la reglamentaciÃ³n local, llevarÃ¡ un sistema de ordenamiento diario donde se anotarÃ¡ la presentaciÃ³n de los documentos por orden cronolÃ³gico, asignÃ¡ndoles el nÃºmero correlativo que les corresponda.
 ArtÃ­culo 41. - No podrÃ¡ restringirse o limitarse la inmediata inscripciÃ³n de los tÃ­tulos en el Registro mediante normas de carÃ¡cter administrativo o tributario.
+ArtÃ­culo 41 bis: CrÃ©ase el Consejo Federal de Registros de la Propiedad Inmueble el que estarÃ¡ integrado por todos los registros provinciales y de la Ciudad AutÃ³noma de Buenos Aires, el que dictarÃ¡ las normas para su organizaciÃ³n y funcionamiento y tendrÃ¡ como misiÃ³n coadyuvar al cumplimiento de la presente ley.
+El Consejo Federal de Registros de la Propiedad Inmueble propenderÃ¡ a la aplicaciÃ³n integral y uniforme de la Ley Nacional de Registros de la Propiedad Inmueble, al desarrollo y modernizaciÃ³n de dichos registros en el marco de su mÃ¡s efectiva coordinaciÃ³n tÃ©cnica y jurÃ­dica, y al mejoramiento del servicio de la publicidad registral inmobiliaria en todo el territorio del paÃ­s.
+(ArtÃ­culo incorporado por art. 1Â° de la Ley NÂ° 26.387 B.O. 20/6/2008)
 CAPITULO XI
 Disposiciones complementarias y transitorias
 ArtÃ­culo 42. - La presente ley es complementaria del CÃ³digo Civil y comenzarÃ¡ a regir el 1Âº de julio de 1968.
