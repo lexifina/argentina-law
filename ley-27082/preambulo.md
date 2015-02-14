@@ -1,0 +1,7 @@
+INMUEBLES
+Ley 27.082
+Transfiérase a título gratuito a la provincia del Chubut el dominio de determinados inmuebles del Estado Nacional.
+Sancionada: Diciembre 16 de 2014
+Promulgada de Hecho: Enero 28 de 2015
+El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de
+Ley:
