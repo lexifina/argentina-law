@@ -1,0 +1,20 @@
+ADMINISTRACIÓN PÚBLICA NACIONAL
+Decreto 441/2015
+Ley de Ministerios. Modificación.
+Bs. As., 25/3/2015
+VISTO el Expediente N° S01:0054798/2015 del Registro del MINISTERIO DE ECONOMÍA Y FINANZAS PÚBLICAS, y la Ley de Ministerios (texto ordenado por Decreto N° 438 del 12 de marzo de 1992), y sus modificatorias, y
+CONSIDERANDO:
+Que la experiencia acumulada demuestra la necesidad de continuar realizando políticas orientadas al desarrollo de aquellas áreas que tienen especial importancia con la calidad de vida de los ciudadanos y con el objeto de dar respuesta a las demandas sociales.
+Que con el fin de perfeccionar el uso de los recursos públicos incrementando la calidad de la acción estatal, corresponde efectuar un reordenamiento estratégico que permita concretar las metas políticas diagramadas, así como racionalizar y tornar más eficiente la gestión pública.
+Que, entre los cometidos asignados al MINISTERIO DEL INTERIOR Y TRANSPORTE, se encuentran, en particular, entender en todo lo relacionado con el transporte fluvial y marítimo, así como en su regulación y coordinación; en la elaboración, aplicación y fiscalización del régimen de flotas mercante, fluvial, de cabotaje y ultramar; en la organización, dirección y fiscalización del registro de inscripción, fijación de capacidades y calificación de las empresas vinculadas a la industria y reparación naval así como en todo lo relacionado con la construcción, habilitación, administración y fiscalización de puertos y vías navegables.
+Que, en este orden de ideas, considerando la trascendencia que el transporte fluvial y marítimo en su conjunto, así como su regulación y coordinación constituyen para el progreso y el desarrollo nacional y de la población en su conjunto, configurando un aspecto vital para tal desarrollo los aspectos vinculados a las relaciones y cuestiones de competitividad, resulta aconsejable transferir dichas competencias del ámbito del MINISTERIO DEL INTERIOR Y TRANSPORTE, a la órbita del MINISTERIO DE ECONOMÍA Y FINANZAS PÚBLICAS.
+Que en función de las consideraciones vertidas precedentemente la modificación proyectada permitirá profundizar el desarrollo, eficiencia y competitividad del transporte fluvial y marítimo en su conjunto, así como maximizar la coordinación y participación de los distintos sectores involucrados, tendientes a la integración y complementación funcional del sector en cuestión.
+Que una de las premisas del ESTADO NACIONAL es lograr el perfeccionamiento de la utilización de los recursos públicos, favoreciendo resultados colectivamente provechosos, y que tengan en mira criterios de racionalidad y eficiencia que posibiliten una rápida respuesta a las demandas de la sociedad.
+Que la urgencia en la adopción de la presente medida hace imposible seguir los trámites ordinarios previstos por la CONSTITUCIÓN NACIONAL para la sanción de las leyes.
+Que la Ley N° 26.122, regula el trámite y los alcances de la intervención del HONORABLE CONGRESO DE LA NACIÓN respecto de los decretos de necesidad y urgencia dictados por el PODER EJECUTIVO NACIONAL, en virtud de lo dispuesto por el artículo 99, inciso 3, de la CONSTITUCIÓN NACIONAL.
+Que la citada ley determina que la Comisión Bicameral Permanente tiene competencia para pronunciarse respecto de la validez o invalidez de los decretos de necesidad y urgencia, así como elevar el dictamen al plenario de cada Cámara para su expreso tratamiento, en el plazo de DIEZ (10) días hábiles.
+Que el artículo 22 de la Ley N° 26.122 dispone que las Cámaras se pronuncien mediante sendas resoluciones y que el rechazo o aprobación de los decretos deberá ser expreso conforme lo establecido en el artículo 82 de la CONSTITUCIÓN NACIONAL.
+Que la presente medida se dicta de acuerdo a las facultades emergentes del artículo 99, incisos 1 y 3, de la CONSTITUCIÓN NACIONAL, el artículo 8° de la Ley de Ministerios —t.o. 1992— y los artículos 2°, 19 y 20 de la Ley N° 26.122.
+Por ello,
+LA PRESIDENTA DE LA NACIÓN ARGENTINA EN ACUERDO GENERAL DE MINISTROS
+DECRETA:
