@@ -1,0 +1,11 @@
+# Ley 27.130: LEY NACIONAL DE PREVENCION DEL SUICIDIO
+
+DECLARASE DE INTERES NACIONAL EN TODO EL TERRITORIO DE LA REPUBLICA ARGENTINA, LA ATENCION BIOPSICOSOCIAL, LA INVESTIGACION CIENTIFICA Y EPIDEMIOLOGICA, LA CAPACITACION PROFESIONAL EN LA DETECCION Y ATENCION DE LAS PERSONAS EN RIESGO DE SUICIDIO Y LA ASISTENCIA A LAS FAMILIAS DE VICTIMAS DEL SUICIDIO.
+
+Sancionada: 2015-03-11 · Boletín Oficial: 2015-04-08 (N° 33103) · InfoLEG id 245618
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2015-04-17 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/245000-249999/245618/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
