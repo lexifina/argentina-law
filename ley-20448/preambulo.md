@@ -1,0 +1,7 @@
+LEYES SECRETAS Y RESERVADAS
+Ley S 20.448
+Publicación conforme lo establecido por la Ley N° 26.134.
+Bs. As., 22/5/1973
+En uso de las atribuciones conferidas por el artículo 5° del Estatuto de la Revolución Argentina:
+EL PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA DE
+LEY:
