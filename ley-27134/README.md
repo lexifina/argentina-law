@@ -1,0 +1,11 @@
+# Ley 27.134: RECONOCIMIENTO
+
+RECONOCESE COMO SIMBOLO PATRIO HISTORICO, LA 'BANDERA NACIONAL DE LA LIBERTAD CIVIL' CREADA POR EL GENERAL MANUEL BELGRANO, HECHA BENDECIR Y ENTREGADA POR EL AL CABILDO DE JUJUY, EL 25 DE MAYO DE 1813, COMO GRATIFICACION POR LOS VALORES Y SACRIFICIOS COMPROMETIDOS POR LA POBLACION DE ESA JURISDICCION EN LA LUCHA POR LA EMANCIPACION.
+
+Sancionada: 2015-04-29 · Boletín Oficial: 2015-06-08 (N° 33145) · InfoLEG id 247735
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2015-06-17 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/245000-249999/247735/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
