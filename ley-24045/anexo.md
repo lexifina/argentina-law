@@ -1,4 +1,5 @@
 ANEXO I
+(Anexo sustituido por art. 2° de la Ley N° 27.141 B.O. 22/6/2015)
 Astilleros y Fábricas Navales del Estado Sociedad Anónima.
 Hierro Patagónico de Sierra Grande Sociedad Anónima Minera.
 Astillero Ministro Manuel Domecq García Sociedad Anónima.
@@ -11,21 +12,17 @@ Tanque Argentino Mediano Sociedad del Estado.
 Empresa de Desarrollos Especiales Sociedad Anónima.
 Sisteval Sociedad Anónima.
 Fábrica Militar General San Martín.
-Fábrica Militar de Vainas y Conductores Eléctricos - ECA -.
-Fábrica Militar de Acido Sulfúrico.
+Fábrica Militar de Vainas y Conductores Eléctricos —ECA—.
+Fábrica Militar de Ácidos Sulfúricos.
 Fábrica Militar Pilar.
 Fábrica Militar de Tolueno Sintético.
 Fábrica Militar de Armas Portátiles Domingo Matheu.
-Fábrica Militar Fray Luis Beltrán.
-Fábrica Militar de Pólvoras y Explosivos Villa María.
-Fábrica Militar Río Tercero.
 Fábrica Militar San Francisco.
 Administración Comirsa.
 Complejo Industrial Ramallo - San Nicolás.
 Centro de Exploración Geológico Minero.
-Fábrica Militar de Pólvoras y Explosivos Azul.
 Tecnología Aeroespacial Sociedad Anónima.
-Area Material Córdoba.
+Área Material Córdoba.
 ANEXO II
 Régimen de funcionamiento.
 Jurisdicción 45 - Ministerio de Defensa.
