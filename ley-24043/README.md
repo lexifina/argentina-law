@@ -7,5 +7,6 @@ Sancionada: 1991-11-27 · Boletín Oficial: 1992-01-02 (N° 27296) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1992-01-11 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/442/norma.htm> |
+| texto actualizado (InfoLEG) | 2015-07-03 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/442/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
