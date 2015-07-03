@@ -1,0 +1,2 @@
+ARTICULO 10 BIS. — La indemnización que estipula esta ley estará exenta de gravámenes como así también estarán exentas de tasas las tramitaciones judiciales o administrativas que tuvieren por finalidad la acreditación de las circunstancias o de vínculo, en jurisdicción nacional. La publicación de edictos en el Boletín Oficial será gratuita.
+(Artículo incorporado por art. 9º de la Ley Nº 24.823 B.O. 28/05/1997)
