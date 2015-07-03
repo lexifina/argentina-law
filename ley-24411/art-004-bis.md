@@ -1,0 +1,5 @@
+ARTICULO 4 BIS. — La persona, cuya ausencia por desaparición forzada se hubiera declarado judicialmente en los términos de la ley 24.321, percibirá dicha reparación pecuniaria a través de sus causahabientes, los cuales deberán acreditar tal carácter en sede judicial.
+El juez actuante en la causa de ausencia por desaparición forzada, será competente para dictar la declaración de causahabientes.
+Previo al dictado de la declaración de causahabientes del desaparecido se presenten a estar a derecho por el término de treinta días contados a partir de la última publicación. Finalizado dicho plazo, el juez, dentro de los treinta días declarará quienes son sus únicos causahabientes, mediante declaración que tendrá efectos análogos a los del artículo 700 del Código Procesal Civil y Comercial de la Nación.
+Baja pena de nulidad en lo pertinente, en ningún supuesto, el juez interviniente podrá declarar la muerte ni fijar fecha presunta de fallecimiento.
+(Artículo incorporado por art. 4º de la Ley Nº 24.823 B.O. 28/05/1997)
