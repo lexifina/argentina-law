@@ -1,0 +1,2 @@
+ARTICULO 2 BIS. — La indemnización establecida por la presente ley tiene el carácter de bien propio del desaparecido o fallecido. En el caso de desaparición y en tanto la ausencia permanezca, será distribuida haciendo aplicación analógica del orden de prelación establecido en los artículos 3545 y siguientes del Código Civil, sin perjuicio de los derechos que reconoce el artículo 4º de esta ley.
+(Artículo incorporado por art. 1º de la Ley Nº 24.823 B.O. 28/05/1997)
