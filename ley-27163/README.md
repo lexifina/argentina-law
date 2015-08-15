@@ -1,0 +1,11 @@
+# Ley 27.163: ACUERDO DE COOPERACION ECONOMICA BILATERAL - APROBACION
+
+APRUEBASE EL ACUERDO DE COOPERACION ECONOMICA BILATERAL ENTRE EL GOBIERNO DE LA REPUBLICA ARGENTINA Y EL GOBIERNO DE HUNGRIA, CELEBRADO EN LA CIUDAD DE BUENOS AIRES, EL 29 DE NOVIEMBRE DE 2013, QUE CONSTA DE NUEVE (9) ARTICULOS, CUYA COPIA AUTENTICADA, EN IDIOMAS ESPAÑOL E INGLES, FORMA PARTE DE LA PRESENTE LEY.
+
+Sancionada: 2015-07-15 · Boletín Oficial: 2015-08-06 (N° 33187) · InfoLEG id 250132
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2015-08-15 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/250000-254999/250132/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
