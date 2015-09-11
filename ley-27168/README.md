@@ -1,0 +1,11 @@
+# Ley 27.168: INMUEBLES CON DESTINO A LA UNIVERSIDAD NACIONAL ARTURO JAURETCHE (UNAJ)
+
+DECLARASE DE UTILIDAD PUBLICA Y SUJETO A EXPROPIACION, LOS INMUEBLES IDENTIFICADOS COMO PARTIDO: 32 FLORENCIO VARELA, NOMENCLATURA CATASTRAL: CIRCUNSCRIPCION 1, SECCION L, FRACCION 5, PARCELAS 1, 2, 3 Y 4, PROVINCIA DE BUENOS AIRES, CON DESTINO A LA UNIVERSIDAD NACIONAL ARTURO JAURETCHE (UNAJ).
+
+Sancionada: 2015-07-29 · Boletín Oficial: 2015-09-02 (N° 33205) · InfoLEG id 251325
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2015-09-11 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/250000-254999/251325/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
