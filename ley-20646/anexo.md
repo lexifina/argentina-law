@@ -14,12 +14,14 @@ CAPITULO III - ADMINISTRACION
 Artículo 5°
 Son órganos de administración de YACYRETA el Consejo de Administración y el Comité Ejecutivo.
 Artículo 6°
-1. El Consejo de Administración estará compuesto por doce Consejeros nombrados:
-a) Seis por el Gobierno argentino, de los cuales dos serán propuestos por A. y E.;
-b) Seis por el Gobierno paraguayo, de los cuales dos serán propuestos por ANDE.
-2. El Director Ejecutivo y el Director Ejecutivo Adjunto integrarán el Consejo, con voz pero sin voto.
-3. El Consejo de Administración designará de su seno un Presidente para presidir las reuniones, quien seguirá en funciones hasta la siguiente reunión ordinaria. La presidencia será desempeñada, en forma alternada, por un Consejero de nacionalidad argentina o paraguaya.
-4. El Consejo nombrará dos Secretarios, uno argentino y otro paraguayo, cuyas funciones serán determinadas en el Reglamento Interno.
+1. El Consejo de Administración estará compuesto por ocho Consejeros, nombrados:
+a) Cuatro por el Gobierno paraguayo, uno de los cuales será propuesto por la entidad paraguaya con participación en el capital de YACYRETÁ;
+b) Cuatro por el Gobierno argentino, uno de los cuales será propuesto por la entidad argentina con participación en el capital de YACYRETÁ.
+2. Los dos Directores integrarán el Consejo, deberán asistir a sus reuniones, con voz pero sin voto y conjuntamente podrán convocarlo a reuniones extraordinarias;
+3. El Consejo de Administración designará de su seno un Presidente para presidir las reuniones y eventualmente convocarlo en los casos previstos en el párrafo 1 del Artículo 8°:
+4. Las reuniones del Consejo serán presididas, alternativamente, por un Consejero de nacionalidad argentina o paraguaya y, rotativamente, por todos los miembros del Consejo;
+5. El Consejo nombrará dos Secretarios, uno argentino y otro paraguayo, cuyas funciones serán determinadas en el Reglamento Interno.
+(Artículo sustituido por art. 1° de la Ley N° 27.184 B.O. 19/10/2015)
 Artículo 7°
 1. Compete al Consejo de Administración:
 a) cumplir y hacer cumplir el Tratado y sus Anexos;
@@ -41,13 +43,13 @@ Artículo 9
 2. En cualquier momento los Gobiernos podrán substituir los Consejeros que hubieren nombrado.
 3. Al ocurrir vacancia definitiva de un cargo de Consejero, el respectivo Gobierno nombrará al substituto que ejercerá el mandato por el plazo restante.
 Artículo 10
-1. El Comité Ejecutivo, constituido por igual número de nacionales de ambos países, se compondrá del Director Ejecutivo, Director Jurídico, Director Técnico, Director Administrativo, Director Financiero y Director de Coordinación.
-2. A cada Director corresponderá un Director Adjunto de nacionalidad argentina o paraguaya, diferente de la del titular.
-3. Los Directores y los Directores Adjuntos serán nombrados por los respectivos Gobiernos, a propuesta de A. y E. y de ANDE, según corresponda, y atendiendo al principio de la alternancia.
-4. Los Directores y los Directores Adjuntos ejercerán sus funciones por un período de cinco años, pudiendo ser reelegidos.
-5. En cualquier momento los Gobiernos podrán substituir los Directores y los Directores Adjuntos que hubieren nombrado.
-6. En caso de ausencia o impedimento temporal de un Director, A. y E. o ANDE, según corresponda, designarán al substituto de entre los demás Directores, quien tendrá también derecho al voto del Director substituido.
-7. Al ocurrir vacancia definitiva de un cargo de Director, el respectivo Gobierno nombrará, a propuesta de A. y E. o de ANDE, al reemplazante que ejercerá el mandato por el plazo restante.
+1. El Comité Ejecutivo estará constituido por dos Directores, uno paraguayo y otro argentino, quienes asumirán los títulos de Director Ejecutivo Paraguayo y Director Ejecutivo Argentino, con la misma competencia y jerarquía, y con igualdad de atribuciones y responsabilidades;
+2. Los Directores Ejecutivos serán nombrados por los respectivos Gobiernos, a propuesta de las entidades de cada Estado que tengan participación en YACYRETÁ, según corresponda;
+3. Los Directores Ejecutivos ejercerán sus funciones por un período de cinco años, pudiendo ser reelegidos;
+4. En cualquier momento los Gobiernos podrán sustituir a los Directores Ejecutivos que hubiesen nombrado;
+5. En caso de ausencia, licencia o impedimento temporal de un Director Ejecutivo, será reemplazado en forma provisional por el Consejero más antiguo de la misma nacionalidad, hasta tanto se produzca su reintegro o la vacancia definitiva del cargo, quien tendrá derecho al voto del Director Ejecutivo reemplazado;
+6. Al ocurrir vacancia definitiva de un cargo de Director Ejecutivo, el respectivo Gobierno nombrará, a propuesta de las entidades con participación en YACYRETÁ del Estado que corresponda, al reemplazante que ejercerá el mandato por el plazo restante.
+(Artículo sustituido por art. 1° de la Ley N° 27.184 B.O. 19/10/2015)
 Artículo 11
 Son atribuciones y deberes del Comité Ejecutivo:
 a) Dar cumplimiento al Tratado y sus Anexos, y a las decisiones del Consejo de Administración;
@@ -66,13 +68,19 @@ YACYRETA solamente podrá asumir obligaciones o constituir apoderados con la fir
 Artículo 14
 Los honorarios de los Consejeros de los Directores y de los Directores Adjuntos serán fijados, anualmente, por A. y E. y por ANDE de común acuerdo.
 Artículo 15
-El Director Ejecutivo es el responsable de la coordinación, organización y dirección de las actividades de YACYRETA. La representará en juicio o fuera de él, realizará los actos de administración ordinarios, con exclusión de los atribuidos al Consejo de Administración y al Comité Ejecutivo, y efectuará la designación y terminación de funciones del personal; todo ello con arreglo a las directivas fundamentales que adopte el Consejo de Administración.
+Las decisiones del Consejo de Administración y del Comité Ejecutivo que se vinculen con la operación de la Central Hidroeléctrica Yacyretá serán ejecutadas por los dos Directores Ejecutivo en forma conjunta, quienes serán individualmente responsables de la coordinación, organización y dirección de las actividades de YACYRETÁ en sus respectivos países. La representarán en juicio o fuera de él y realizarán los actos administrativos ordinarios, con exclusión de los atribuidos al Consejo de Administración y al Comité Ejecutivo.
+Cada Director Ejecutivo tendrá a su cargo las relaciones con las autoridades y con las entidades públicas y privadas, como así también la representación de YACYRETÁ en eventuales juicios en sus países, respectivamente.
+La designación, suspensión y terminación de funciones del personal será efectuada conjuntamente por los dos Directores Ejecutivos, con excepción del Personal Superior previsto en el Reglamento Interno, que será efectuada con acuerdo del Consejo de Administración.
+Las decisiones del Consejo de Administración tomadas a propuesta del Comité Ejecutivo sólo podrán ser modificadas por el mismo procedimiento.
+(Artículo sustituido por art. 1° de la Ley N° 27.184 B.O. 19/10/2015)
 Artículo 16
-Los deberes y atribuciones de los Directores serán establecidos en el Reglamento Interno.
+Los deberes y atribuciones de los Directores Ejecutivos serán establecidos en el Reglamento Interno.
+En la formulación de la estructura organizacional de YACYRETÁ, definida en el Reglamento Interno dictado por el Consejo de Administración, sus revisiones y modificaciones, se observará el principio de cogestión paritaria binacional, sin restricciones ni excepción alguna.
+A los efectos del cumplimiento de la presente disposición, el Consejo de Administración de YACYRETÁ dictará una resolución por la cual se modificará el Reglamento Interno de YACYRETÁ en el plazo de 30 (treinta) días a partir de la entrada en vigencia de la presente Nota.
+(Artículo sustituido por art. 1° de la Ley N° 27.184 B.O. 19/10/2015)
 Artículo 17
-1. Los Directores Adjuntos tendrán las atribuciones fijadas por el Reglamento Interno.
-2. Los Directores Adjuntos se mantendrán informados de los asuntos de las respectivas Direcciones e informarán la marcha de aquellos que le fueren confiados.
-3. Los Directores Adjuntos asistirán a las reuniones del Comité Ejecutivo, con voz pero sin voto.
+Los dos Directores Ejecutivos se mantendrán informados de la ejecución de todos los actos de YACYRETÁ, a cuyo efecto cualquiera de ellos podrá requerir, en todos los niveles, información y documentación de cualquier naturaleza.
+(Artículo sustituido por art. 1° de la Ley N° 27.184 B.O. 19/10/2015)
 CAPITULO IV - EJERCICIO FINANCIERO
 Artículo 18
 1. El ejercicio financiero se cerrará el 31 de diciembre de cada año.
@@ -83,7 +91,8 @@ CAPITULO V - DISPOSICIONES GENERALES
 Artículo 19
 Serán incorporados por YACYRETA, como integración de capital por parte de A. y E. y de ANDE, los gastos e inversiones realizados por la Comisión Mixta Técnica argentino-paraguaya de Yacyretá-Apipé en los trabajos de su cometido.
 Artículo 20
-Los Consejeros, Directores, Directores Adjuntos y demás funcionarios y empleados no podrán ejercer funciones de dirección administración o consulta en empresas abastecedoras o contratistas de cualesquiera materiales y servicios utilizados por YACYRETA.
+Los Consejeros, Directores Ejecutivos y demás funcionarios y empleados no podrán ejercer funciones de dirección, administración o consulta en empresas abastecedoras o contratistas de cualesquiera materiales y servicios utilizados por YACYRETÁ.
+(Artículo sustituido por art. 1° de la Ley N° 27.184 B.O. 19/10/2015)
 Artículo 21
 Podrán prestar servicios a YACYRETA los funcionarios públicos, empleados de entes autárquicos y de economía mixta, argentinos o paraguayos, sin pérdida del vínculo original ni de los beneficios tanto de jubilación como de seguridad social, teniéndose en cuenta las respectivas legislaciones nacionales.
 Artículo 22
