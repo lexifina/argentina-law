@@ -1,0 +1,11 @@
+# Ley 27.241: ACUERDO DE COOPERACION TECNICA - APROBACION
+
+APRUEBASE EL ACUERDO SOBRE COOPERACION TECNICA ENTRE LA REPUBLICA ARGENTINA Y SAN CRISTOBAL Y NIEVES, CELEBRADO EN LA CIUDAD DE BASSETERRE FEDERACION DE SAN CRISTOBAL Y NIEVES EL 18 DE JUNIO DE 2013, QUE CONSTA DE TRECE (13) ARTICULOS, CUYA COPIA AUTENTICADA, EN IDIOMA ESPAÑOL E INGLES, FORMA PARTE DE LA PRESENTE LEY.
+
+Sancionada: 2015-11-26 · Boletín Oficial: 2015-12-22 (N° 33281) · InfoLEG id 257145
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2015-12-31 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/255000-259999/257145/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
