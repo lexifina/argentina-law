@@ -1,0 +1,11 @@
+# Ley 27.245: ACUERDO DE COOPERACION ECONOMICA - APROBACION
+
+APRUEBASE EL ACUERDO ENTRE EL GOBIERNO DE LA REPUBLICA ARGENTINA Y EL GOBIERNO DE LA REPUBLICA DE CROACIA SOBRE COOPERACION ECONOMICA, SUSCRIPTO EN LA CIUDAD DE BUENOS AIRES REPUBLICA ARGENTINA EL 9 DE ENERO DE 2014, QUE CONSTA DE SIETE (7) ARTICULOS, CUYA COPIA AUTENTICADA, EN IDIOMA ESPAÑOL E INGLES, FORMA PARTE DE LA PRESENTE LEY.
+
+Sancionada: 2015-11-26 · Boletín Oficial: 2015-12-22 (N° 33281) · InfoLEG id 257136
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2015-12-31 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/255000-259999/257136/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
