@@ -1,0 +1,11 @@
+# Ley 27.220: RESERVA GEOLOGICA, PALEONTOLOGICA Y ARQUEOLOGICA PROVINCIAL PEHUEN-CO - MONTE HERMOSO
+
+DECLARASE LUGAR HISTORICO NACIONAL, EN LOS TERMINOS DE LA LEY 12.665, A LA RESERVA GEOLOGICA, PALEONTOLOGICA Y ARQUEOLOGICA PROVINCIAL PEHUEN-CO - MONTE HERMOSO, LOCALIZADA EN LOS MUNICIPIOS DE CORONEL DE MARINA LEONARDO ROSALES Y MONTE HERMOSO, PROVINCIA DE BUENOS AIRES.
+
+Sancionada: 2015-11-25 · Boletín Oficial: 2015-12-23 (N° 33282) · InfoLEG id 257207
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2016-01-01 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/255000-259999/257207/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
