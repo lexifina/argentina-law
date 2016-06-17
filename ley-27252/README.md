@@ -1,0 +1,11 @@
+# Ley 27.252: PROTOCOLO RELATIVO AL CONVENIO SOBRE TRABAJO FORZOSO
+
+APRUEBASE EL PROTOCOLO RELATIVO AL CONVENIO SOBRE EL TRABAJO FORZOSO, 1930, SUSCRIPTO EN LA CIUDAD DE GINEBRA CONFEDERACION SUIZA EL 11 DE JUNIO DE 2014, QUE CONSTA DE DOCE (12) ARTICULOS, CUYAS COPIAS AUTENTICADAS EN IDIOMAS INGLES Y FRANCES Y LAS DE SU TRADUCCION AL ESPAÑOL, FORMAN PARTE DE LA PRESENTE LEY.
+
+Sancionada: 2016-06-01 · Boletín Oficial: 2016-06-08 (N° 33395) · InfoLEG id 262148
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2016-06-17 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/260000-264999/262148/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
