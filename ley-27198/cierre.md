@@ -3,3 +3,4 @@ DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINT
 AMADO BOUDOU. — JULIÁN A. DOMÍNGUEZ. — Juan H. Estrada. — Lucas Chedrese.
 NOTA: El/los Anexo/s que integra/n este(a) Ley se publican en la edición web del BORA —www.boletinoficial.gob.ar— y también podrán ser consultados en la Sede Central de esta Dirección Nacional (Suipacha 767 - Ciudad Autónoma de Buenos Aires).
 (Nota Infoleg: Los anexos referenciados en la presente norma han sido extraídos de la edición web de Boletín Oficial. Los mismos pueden consultarse en el siguiente link: Anexos)
+(Nota Infoleg: las modificaciones a los Anexo que se hayan publicado en Boletín Oficial pueden consultarse clickeando en el enlace "Esta norma es complementada o modificada por X norma(s).")
