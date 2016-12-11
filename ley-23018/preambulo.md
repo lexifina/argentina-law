@@ -4,4 +4,5 @@ Condiciones.
 LEY N° 23.018
 Buenos Aires, 7 de diciembre de 1983.
 En uso de las atribuciones conferidas por el Artículo 5° del Estatuto para el Proceso de Reorganización Nacional,
-El PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA DE LEY:
+El PRESIDENTE DE LA NACION ARGENTINA SANCIONA Y PROMULGA CON FUERZA DE
+LEY:
