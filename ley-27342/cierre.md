@@ -1,0 +1,4 @@
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS TREINTA DIAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL DIECISEIS.
+— REGISTRADA BAJO EL N° 27342 —
+MARTA G. MICHETTI. — EMILIO MONZÓ. — Eugenio Inchausti. — Juan P. Tunessi.
+(Nota Infoleg: por art. 86 de la Ley N° 27.541 B.O. 23/12/2019 se establece que durante el período de vigencia de la norma de referencia, y dada la excepcionalidad de la coyuntura económica, se reestablecerán los límites para realizar reestructuraciones presupuestarias, dispuestos originalmente para el ejercicio 2017 mediante el artículo 1° de la Ley 27.342, modificatoria del artículo 37 de la Ley 24.156 de Administración Financiera y Sistemas de Control del Sector Público Nacional. Vigencia: a partir del día de su publicación en el Boletín Oficial de la República Argentina)
