@@ -7,5 +7,6 @@ Sancionada: 2010-11-02 · Boletín Oficial: 2010-11-03 (N° 32020) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2010-11-03 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/170000-174999/174389/norma.htm> |
+| texto actualizado (InfoLEG) | 2017-02-10 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/170000-174999/174389/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
