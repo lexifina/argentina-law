@@ -7,3 +7,5 @@ Artículo 1° — Declarar la validez del decreto 1.584 de fecha 2 de noviembre 
 Art. 2° — Comuníquese al Poder Ejecutivo nacional.
 Dios guarde a la señora Presidenta.
 JULIAN A. DOMINGUEZ. — Gervasio Bozzano.
+Antecedentes Normativos:
+- Artículo 4º sustituido por art. 3° del Decreto N° 52/2017 B.O. 23/1/2017. Vigencia: a partir del día siguiente al de su publicación en el Boletín Oficial.
