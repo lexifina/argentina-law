@@ -1,0 +1,11 @@
+# DNU 160/2017: PROCEDIMIENTO
+
+ESTABLECESE, POR EL TERMINO DE UN (1) AÑO CONTADO A PARTIR DEL 12 DE MARZO DE 2017 Y CON CARACTER EXCEPCIONAL, PRORROGABLE POR UN (1) AÑO MAS, UN REGIMEN ADMINISTRATIVO PARA LA INSCRIPCION DE NACIMIENTOS DE NIÑOS RECIEN NACIDOS Y DE HASTA DOCE (12) AÑOS DE EDAD, EN LOS CASOS EN QUE NO HUBIESE SIDO INSCRIPTO SU NACIMIENTO O CUYA INSCRIPCION ESTUVIESE AUN EN TRAMITE.
+
+Sancionada: 2017-03-09 · Boletín Oficial: 2017-03-10 (N° 33582) · InfoLEG id 272452
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2017-03-19 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/270000-274999/272452/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
