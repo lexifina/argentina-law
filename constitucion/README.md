@@ -153,3 +153,5 @@ CN · 1 versions, from 1994-08-24 (latest in force: 1994-08-24) · <https://serv
 | Disposición transitoria decimosexta | [disp-transitoria-16.md](disp-transitoria-16.md) | 0 |  |
 | Disposición transitoria decimoséptima | [disp-transitoria-17.md](disp-transitoria-17.md) | 0 |  |
 | Preámbulo | [preambulo.md](preambulo.md) | 0 |  |
+
+Estado y notas: notes.json registra la nulidad del artículo 99, inciso 4, párrafo tercero declarada en «Fayt» (1999) y dejada sin efecto en «Schiffrin» (28 de marzo de 2017), y las notas de la Ley 24.430 que ordena el texto oficial.

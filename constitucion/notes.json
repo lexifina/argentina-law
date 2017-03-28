@@ -1,0 +1,30 @@
+{
+  "status": [
+    {
+      "provision": "Artículo 99, inciso 4, párrafo tercero",
+      "state": "annulled",
+      "by": "Corte Suprema de Justicia de la Nación, causa «Fayt» (Fallos 322:1616)",
+      "date": "1999",
+      "until": "2017-03-28",
+      "until_by": "Corte Suprema de Justicia de la Nación, causa «Schiffrin, Leopoldo Héctor c/ Poder Ejecutivo Nacional», que abandonó la doctrina «Fayt» y devolvió la validez a la norma",
+      "source": "https://www.csjn.gov.ar/archivo-cij/nota-25386-La-Corte-Suprema--por-mayor-a--reconoci--las-facultades-de-la-Convenci-n-Constituyente-de-1994-y-restableci--el-l-mite-constitucional-de-75-a-os-de-edad-para-la-funci-n-judicial.html"
+    }
+  ],
+  "notes": [
+    {
+      "provision": "Texto oficial (Ley 24.430)",
+      "note": "Ley Nº 24.430 Ordénase la publicación del texto oficial de la Constitución Nacional (sancionada en 1853 con las reformas de los años 1860, 1866, 1898, 1957 y 1994). Sancionada: Diciembre 15 de 1994. Promulgada: Enero 3 de 1995.",
+      "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm"
+    },
+    {
+      "provision": "Artículo 77, segunda parte (Ley 24.430, artículo 2)",
+      "note": "ARTICULO 2º.- El texto transcripto en el Artículo 1º de la presente ley incluye todas las disposiciones constitucionales sancionadas por la Convención Nacional Constituyente reunida en las ciudades de Santa Fe y Paraná en el año 1994, comprendiendo como Artículo 77, segunda parte, la aprobada en la sesión del primero de agosto de 1994 que expresa: \"Los proyectos de ley que modifiquen el régimen electoral y de partidos políticos deberán ser aprobados por mayoría absoluta del total de los miembros de las Cámaras\".",
+      "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm"
+    },
+    {
+      "provision": "Artículo 99, inciso 4, párrafo tercero",
+      "note": "Con este pronunciamiento, la Corte Suprema abandonó lo decidido en el fallo “Fayt” en 1999. En ese caso, este Tribunal -con otra composición- había declarado que era nulo el artículo 99, inciso 4°, tercer párrafo introducido por la reforma constitucional de 1994. El párrafo señalado exige a los jueces que pretendan seguir en funciones después de cumplir la edad de 75 años la necesidad de que obtengan un nuevo acuerdo del Senado de la Nación y un nuevo nombramiento del Presidente de la Nación para mantenerse en el cargo. Al revocar la doctrina del caso “Fayt”, la decisión de esta Corte en el presente caso “Schiffrin” devuelve la validez a la única norma de la Constitución Nacional que fue declarada nula -en toda la historia constitucional de la Argentina- por la Corte Suprema de Justicia de la Nación.",
+      "source": "https://www.csjn.gov.ar/archivo-cij/nota-25386-La-Corte-Suprema--por-mayor-a--reconoci--las-facultades-de-la-Convenci-n-Constituyente-de-1994-y-restableci--el-l-mite-constitucional-de-75-a-os-de-edad-para-la-funci-n-judicial.html"
+    }
+  ]
+}
