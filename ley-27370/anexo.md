@@ -1,0 +1,23 @@
+ANEXO I
+CONVENIO DE SUSCRIPCION DE ACCIONES DE CAPITAL ORDINARIO
+SERIE "B"
+Entre la República Argentina, en adelante denominado "el Suscriptor", por intermedio del Ministerio de Hacienda y Finanzas Pdblicas, representado por el señor Alfonso de Prat Gay, Ministro de Hacienda y Finanzas Públicas, y la Corporación Andina de Fomento, en adelante "CAF", representada en este acto por su Presidente Ejecutivo, señor L. Enrique García, conjuntamente "las Partes", se ha convenido celebrar el presente en los términos y condiciones que a continuación se señalan:
+1. Mediante la Resolución N° 2132/2015, numeral 1, del 27 de noviembre de 2015. el Directorio de CAF resolvió poner a disposición de los accionistas de la Serie "B" de CAF la suscripción de nuevas acciones de Capital Ordinario, cuya cantidad, distribución y cfonograma de pagos deberá hacerse en forma similar a la opción de consenso propuesta en el Documento D.CLV.D.3/2015 presentado por la Administración,
+2. El Suscriptor, por el presente acto, suscribe cuarenta mil doscientas ochenta y cinco (40.285) acciones nominativas de la Serie "B", correspondientes al Capital Ordinario de CAF, cada una con un valor patrimonial a la fecha del presente de catorce mil doscientos dólares de los Estados Unidos de América (USS 14.200,00), por un total de quinientos setenia y dos millones cuarenta y siete mi) dólares de los Estados Unidos de América (USÍ 572.047.000,00), cantidad que se pagará en cuotas anuales y consecutivas de la siguiente manera:
+a) En el año 2017, un monto de cuarenta y un millones setecientos cuarenta y ocho mil dólares de los Estados Unidos de América (US$ 41.748.000,00) correspondientes a dos mil novecientos cuarenta (2.940) acciones de la Serie "B";
+b) En el año 2018, un monto de ochenta y ocho millones trescientos noventa y cinco mil dólares de los Estados Unidos de América (US$ 83.395.000,00) correspondientes a seis mil doscientos veinticinco (6.225) acciones de la Serie "B";
+c) En el año 2019, un monto de ochenta y ocho millones trescientos noventa y cinco mi! dólares de los Estados Unidos de América (US$ 83.395.000,00) correspondientes a seis mil doscientos veinticinco (6.225) acciones de la Serie "B";
+d) En el año 2020, un monto de ochenta y ocho millones trescientos noventa y cinco mil dólares de los Estados Unidos de América (US$ 83.395.000,00) correspond¡entes a seis mil doscientos veinticinco (6.225) acciones de la Serie "B";
+e) En el año 2021, un monto de ochenta y ocho millones trescientos noventa y cinco mil dólares de los Estados Unidos de América (US$ 88.395.000,00) correspondientes a seis mil doscientos veinticinco (6.225) acciones de la Serie "B";
+f) En el año 2022, un momo de ochenta y ocho millones trescientos noventa y cinco mil dólares de los Estados Unidos de América (US$ 88.395.000,00) correspondiente; a seis mil doscientos veinticinco (6.225) acciones de la Serie "B"; y
+g) En el año 2023, un monto de ochenta y ocho millones trescientos veinticuatro mil dólares de tos Estados Unidos de América (US$ 88.324.000,00) correspondientes a seis mil doscientos veinte (6.220) acciones de la Serie "B".
+3. Los pagos a que se refiere el numeral 2 serán efectuados antes del 30 de septiembre de cada año calendario. El último de los pagos no podrá efectuarse más allá del 30 de septiembre de 2023.
+4. Todos los pagos se realizarán en dólares de los Estados Unidos de América.
+5. CAF entregará al Suscriptcr los títulos correspondientes a las acciones que suscribe, a medida que éste efectúe los pagos señalados en el numeral 2 y por la cantidad de acciones que en el mismo, en cada caso, se menciona.
+ó En caso de mora en el cumplimiento del pago de cualquiera de las cuotas mencionadas en el numeral 2, se procederá de conformidad con lo dispuesto por el Artículo 18 del Convenio Constitutivo de CAF.
+7. Las controversias que pudieren suscitarse en relación con el presente Convenio, serán resueltas, en primer lugar, mediante conversaciones entre las Partes y, en caso de no arribarse a un acuerdo dentro de un plazo razonable, mediante el mecanismo previsto en el Artículo 45 del Convenio Constitutivo de CAF.
+8. Las Partes reconocen que la participación de la República Argentina en esta suscripción se encuentra sujeta a la aprobación del Poder Legislativo Nacional de la República Argentina.
+9. El presente convenio entrará en vigor en la fecha en que el Suscriptor comunique a CAF que ha cumplido con todos los requisitos que resultaren necesarios para tal fin.
+En prueba de conformidad, se firman dos ejemplares de igual tenor y a un mismo efecto, en la Ciudad de Panamá, República de Panamá, a los quince (15) días del mes de marzo de dos mil dieciséis.
+ACUERDO MHYFP N° 8/16
+IF-2017-12023720-APN-SSRFI#MF
