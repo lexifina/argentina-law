@@ -1,0 +1,11 @@
+# Ley 27.371: FONPLATA - AUMENTO DE RECURSOS DE CAPITAL
+
+APRUEBASE EL AUMENTO DE RECURSOS DE CAPITAL DEL FONDO FINANCIERO PARA EL DESARROLLO DE LA CUENCA DEL PLATA FONPLATA, DE CONFORMIDAD CON LA RESOLUCION AG-154/2016 DE FECHA 28 DE ENERO DE 2016 DE LA ASAMBLEA DE GOBERNADORES DEL MENCIONADO FONDO QUE EN COPIA AUTENTICADA FORMA PARTE INTEGRANTE DE LA PRESENTE LEY COMO ANEXO I.
+
+Sancionada: 2017-05-31 · Boletín Oficial: 2017-06-26 (N° 33652) · InfoLEG id 276154
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2017-07-05 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/275000-279999/276154/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
