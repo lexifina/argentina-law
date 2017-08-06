@@ -1,0 +1,11 @@
+# Ley 27.373: PROTOCOLO DE ENMIENDA DEL ACUERDO DE MARRAKECH
+
+APRUEBASE EL PROTOCOLO DE ENMIENDA DEL ACUERDO DE MARRAKECH POR EL QUE SE ESTABLECE LA ORGANIZACION MUNDIAL DEL COMERCIO, HECHO EN LA CIUDAD DE GINEBRA CONFEDERACION SUIZA EL 27 DE NOVIEMBRE DE 2014, QUE CONSTA DE SEIS (6) ARTICULOS Y UN (1) ANEXO, CUYA COPIA AUTENTICADA EN IDIOMA ESPAÑOL FORMA PARTE DE LA PRESENTE LEY.
+
+Sancionada: 2017-07-05 · Boletín Oficial: 2017-07-28 (N° 33676) · InfoLEG id 277447
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2017-08-06 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/275000-279999/277447/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
