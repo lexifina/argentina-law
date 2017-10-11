@@ -1,0 +1,11 @@
+# Ley 27.381: DECLARACION
+
+DECLARASE COMO PARTE INTEGRANTE DEL PATRIMONIO INMATERIAL DE LA REPUBLICA ARGENTINA, EN LOS TERMINOS DE LA LEY 26.118, A LA FERIA DE LAS ARTESANIAS Y TRADICIONES POPULARES ARGENTINAS, CONOCIDA CON EL NOMBRE DE FERIA DE MATADEROS, QUE SE CELEBRA ININTERRUMPIDAMENTE EN EL BARRIO DE MATADEROS DE LA CIUDAD AUTONOMA DE BUENOS AIRES DESDE 1986.
+
+Sancionada: 2017-09-07 · Boletín Oficial: 2017-10-02 (N° 33721) · InfoLEG id 280205
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2017-10-11 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/280000-284999/280205/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
