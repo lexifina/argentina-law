@@ -1,0 +1,11 @@
+# Ley 27.425: LEY N° 24.449 - MODIFICACION
+
+SUSTITUYASE EL INCISO B) DEL ARTICULO 30 DE LA LEY 24.449, POR EL SIGUIENTE: B) PARAGOLPES Y GUARDABARROS O CARROCERIA QUE CUMPLA TALES FUNCIONES. SE EXCEPTUA A LOS VEHICULOS TRACTORES DE LA OBLIGACION DE INCORPORAR EL PARAGOLPES TRASERO. LA REGLAMENTACION ESTABLECERA LA UNIFORMIDAD DE LAS DIMENSIONES Y ALTURAS DE LOS PARAGOLPES. DEROGASE LA LEY 25.456.
+
+Sancionada: 2017-11-30 · Boletín Oficial: 2017-12-22 (N° 33777) · InfoLEG id 305055
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2017-12-23 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/305000-309999/305055/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
