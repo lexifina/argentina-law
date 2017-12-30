@@ -1,0 +1,11 @@
+# Ley 27.432: LEYES Nº 25.413 Y Nº 23.427 - VIGENCIAS - PRORROGAS
+
+SUSTITUYESE EL ARTICULO 3° DE LA LEY 25.413 Y SUS MODIFICACIONES. PRORROGASE HASTA EL 31 DE DICIEMBRE DE 2022, INCLUSIVE, EL PLAZO DE VIGENCIA DE DETERMINADAS NORMAS. SUSTITUYESE EN EL ARTICULO 6° DE LA LEY 23.427 Y SUS MODIFICACIONES. DEROGASE EL ARTICULO 104 DE LA LEY DE IMPUESTO A LAS GANANCIAS, TEXTO ORDENADO EN 1997 Y SUS MODIFICACIONES.
+
+Sancionada: 2017-12-27 · Boletín Oficial: 2017-12-29 (N° 33781) · InfoLEG id 305264
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2017-12-30 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/305000-309999/305264/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
