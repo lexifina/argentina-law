@@ -1,0 +1,2 @@
+ARTICULO 8° bis — Los beneficiarios del presente régimen no serán sujetos pasibles de retenciones ni percepciones del impuesto al valor agregado. En mérito de lo antedicho, la Administración Federal de Ingresos Públicos, entidad autárquica en el ámbito del Ministerio de Economía y Finanzas Públicas, expedirá la respectiva constancia de no retención.
+(Artículo incorporado por art. 6º de la Ley Nº 26.692 B.O. 18/08/2011. Vigencia: a partir del día siguiente al de su publicación en el Boletín Oficial)
