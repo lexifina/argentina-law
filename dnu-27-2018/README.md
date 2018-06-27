@@ -7,5 +7,6 @@ Sancionada: 2018-01-10 · Boletín Oficial: 2018-01-11 (N° 33789) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2018-01-12 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/305000-309999/305736/norma.htm> |
+| texto actualizado (InfoLEG) | 2018-06-27 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/305000-309999/305736/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
