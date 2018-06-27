@@ -7,5 +7,6 @@ Sancionada: 2013-09-18 · Boletín Oficial: 2013-09-19 (N° 32726) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2013-09-19 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/220000-224999/220038/norma.htm> |
+| texto actualizado (InfoLEG) | 2018-06-27 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/220000-224999/220038/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
