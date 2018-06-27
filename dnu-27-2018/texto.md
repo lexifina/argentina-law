@@ -380,3 +380,71 @@ EL PRESIDENTE DE LA NACIÓN ARGENTINA EN ACUERDO GENERAL DE MINISTROS
 DECRETA:
 CAPÍTULO I
 SENASA
+(Capítulo I -Artículo 1°- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO II
+SOCIEDADES
+(Capítulo II -Artículos 2° a 20- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO III
+FONDO FIDUCIARIO PARA EL DESARROLLO DE CAPITAL EMPRENDEDOR
+MiPyMEs
+(Capítulo III -Artículos 20 a 27- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO IV
+ACTIVIDADES PORTUARIAS
+(Capítulo IV -Artículos 28 a 33- derogado por art. 33 de la Ley N° 27.445 B.O. 18/06/2018)
+CAPÍTULO V
+AVIACIÓN CIVIL
+(Capítulo V -Artículos 34 a 47- derogado por art. 33 de la Ley N° 27.445 B.O. 18/06/2018)
+CAPÍTULO VI
+TRÁNSITO Y SEGURIDAD VIAL
+(Capítulo VI -Artículos 48 a 60- derogado por art. 33 de la Ley N° 27.445 B.O. 18/06/2018)
+CAPÍTULO VII
+SISTEMA MÉTRICO LEGAL
+(Capítulo VII -Artículos 61 a 67- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO VIII
+MARCAS Y PATENTES
+(Capítulo VIII -Artículos 68 a 111- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO IX
+FONDO DE GARANTÍA ARGENTINO
+(Capítulo IX -Artículos 112 a 116- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO X
+SOCIEDADES DE GARANTÍA RECÍPROCA
+(Capítulo X -Artículos 117 a 121- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO XI
+FIRMA DIGITAL
+(Capítulo XI -Artículos 122 a 129- derogado por art. 14 de la Ley N° 27.446 B.O. 18/06/2018)
+CAPÍTULO XII
+ENERGÍA
+(Capítulo XII -Artículos 130 a 133- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO XIII
+OBRAS DE ARTE
+(Capítulo XIII -Artículos 134 a 143- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO XIV
+PROMOCIÓN DEL TRABAJO
+(Capítulo XIV -Artículos 144 a 147- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO XV
+ADMINISTRACIÓN DE BIENES DEL ESTADO
+(Capítulo XV -Artículos 148 a 152- derogado por art. 14 de la Ley N° 27.446 B.O. 18/06/2018)
+CAPÍTULO XVI
+FONDO DE GARANTÍA DE SUSTENTABILIDAD
+(Capítulo XVI -Artículos 153 a 154- derogado por art. 14 de la Ley N° 27.446 B.O. 18/06/2018)
+CAPÍTULO XVII
+LICITACIONES EN OBRAS PÚBLICAS
+(Capítulo XVII -Artículo 155- derogado por art. 33 de la Ley N° 27.445 B.O. 18/06/2018)
+CAPÍTULO XVIII
+INDUSTRIA
+(Capítulo XVIII -Artículos 156 a 157- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO XIX
+SEGUROS
+(Capítulo XIX -Artículos 158 a 159- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO XX
+UNIDAD DE INFORMACIÓN FINANCIERA
+(Capítulo XX -Artículos 160 a 164- derogado por art. 14 de la Ley N° 27.446 B.O. 18/06/2018)
+CAPÍTULO XXI
+FONDO FIDUCIARIO DE CAPITAL SOCIAL
+(Capítulo XXI -Artículos 165 a 167- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+CAPÍTULO XXII
+ACCESO AL CRÉDITO - INCLUSIÓN FINANCIERA
+(Capítulo XXII -Artículos 168 a 192- derogado por art. 134 de la Ley N° 27.444 B.O. 18/06/2018)
+e. 11/01/2018 N° 1865/18 v. 11/01/2018
+Antecedentes Normativos:
+- Artículo 183 sustituido por art. 33 del Decreto N° 95/2018 B.O. 02/02/2018. Vigencia: a partir del día de su publicación en el Boletín Oficial.
