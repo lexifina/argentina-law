@@ -1,0 +1,11 @@
+# Ley 27.447: DISPOSICIONES GENERALES
+
+LA PRESENTE LEY TIENE POR OBJETO REGULAR LAS ACTIVIDADES VINCULADAS A LA OBTENCION Y UTILIZACION DE ORGANOS, TEJIDOS Y CELULAS DE ORIGEN HUMANO, EN TODO EL TERRITORIO DE LA REPUBLICA ARGENTINA, INCLUYENDO LA INVESTIGACION, PROMOCION, DONACION, EXTRACCION, PREPARACION, DISTRIBUCION, EL TRASPLANTE Y SU SEGUIMIENTO. DEROGUESE LA LEY 24193.
+
+Sancionada: 2018-07-04 · Boletín Oficial: 2018-07-26 (N° 33919) · InfoLEG id 312715
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2018-08-04 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/310000-314999/312715/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
