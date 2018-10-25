@@ -7,5 +7,6 @@ Sancionada: 1983-11-03 · Boletín Oficial: 1983-11-08 (N° 25295) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1983-11-17 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/150000-154999/153537/norma.htm> |
+| texto actualizado (InfoLEG) | 2018-10-25 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/150000-154999/153537/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
