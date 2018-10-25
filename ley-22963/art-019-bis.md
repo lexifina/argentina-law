@@ -1,0 +1,2 @@
+ARTICULO 19 bis. — La publicación de cualquier documento cartográfico, folleto o mapa que haya sido aprobado por el Instituto Geográfico Nacional de acuerdo a las normas establecidas en esta ley, deberá llevar una inscripción al pie del mismo, en forma visible y clara, que exprese "Aprobado por el Instituto Geográfico Nacional" con su correspondiente número de expediente de aprobación.
+(Artículo incorporado por art. 1° de la Ley N° 24.943 B.O. 1/4/1998)
