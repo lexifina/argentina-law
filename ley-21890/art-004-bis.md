@@ -1,0 +1,3 @@
+ARTICULO 4° BIS - Cuando razones de funcionalidad del organismo así lo requieran, el Ministerio de Justicia y Derechos Humanos de la Nación, a propuesta del escribano general, podrá designar escribanos adscriptos transitorios, por el lapso que se considere conveniente, con la misma competencia de los escribanos adscriptos. Respecto de los escribanos adscriptos transitorios el plazo fijado en el artículo 5º se reducirá a dos (2) años.
+(Artículo incorporado por art. 17 de la Ley N° 27.453 B.O. 29/10/2018. Vigencia: a partir del día siguiente al de su publicación en el Boletín Oficial)
+Requisitos
