@@ -1,5 +1,5 @@
 DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS DIECISEIS DIAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL CUATRO.
 — REGISTRADA BAJO EL N° 25.989—
 EDUARDO O. CAMAÑO. — MARCELO A. GUINLE. — Eduardo D. Rollano. — Juan H. Estrada.
-–––––––––––––
-NOTA: El texto en negrita fue observado.
+Antecedentes Normativos:
+- Artículo 9° observado por art. 1° del Decreto 2011/2004 B.O. 06/01/2005.
