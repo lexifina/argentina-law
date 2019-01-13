@@ -7,5 +7,6 @@ Sancionada: 1998-01-16 · Boletín Oficial: 1999-01-19 (N° 29066) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1999-01-28 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/55000-59999/55596/norma.htm> |
+| texto actualizado (InfoLEG) | 2019-01-13 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/55000-59999/55596/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
