@@ -101,7 +101,8 @@ TITULO I
 GENDARMERIA NACIONAL
 CAPITULO I
 Disposiciones BÃ¡sicas
-ArtÃ­culo 1Â° - La GendarmerÃ­a Nacional es un cuerpo militarizado de seguridad, estructurado en base a las leyes y reglamentaciones del EjÃ©rcito, siendo su jurisdicciÃ³n, misiones y competencia las que se determinan en la presente Ley.
+ArtÃ­culo 1Â° - GendarmerÃ­a Nacional es un cuerpo militar auxiliar, de seguridad, integrante de la Fuerza EjÃ©rcito, sometido a las leyes y reglamentaciones de Ã©sta en lo que le sean aplicables y en lo especÃ­fico a las disposiciones de la presente ley.
+(ArtÃ­culo sustituido por art. 1 Inciso 1) de la Ley NÂ° 15.901 B.O. 30/10/1961)
 ArtÃ­culo 2Â° - ActÃºa en la siguiente jurisdicciÃ³n territorial:
 1) En caso de conflicto internacional:
 a) En las zonas ele operaciones: en los lugares y formas que determine oportunamente el Comandante en Jefe del EjÃ©rcito, y
@@ -142,7 +143,7 @@ ArtÃ­culo 10. - EstarÃ¡ constituida por:
 3) Inspecciones, Cuartel Maestre, Direcciones Generales, Agrupaciones, Escuadrones, Institutos necesarios para la formaciÃ³n y perfeccionamiento de sus cuadros y demÃ¡s organismos que resulten necesarios para sus funciones.
 ArtÃ­culo 11. - EstarÃ¡ integrada por:
 1) Los cuadros permanentes, constituidos por:
-a) El personal cuyo estado de gendarme se ha originado por su ingreso voluntario a la InstituciÃ³n y se encuentra en situaciÃ³n de actividad, y
+a) El personal que ha ingresado voluntariamente a la instituciÃ³n y se encuentra en situaciÃ³n de actividad y (Apartado sustituido por art. 1 Inciso 2) de la Ley NÂ° 15.901 B.O. 30/10/1961)
 b) El personal que obligatoriamente se encontrare incorporado, para cumplir el servicio de conscripciÃ³n territorial.
 2) Los cuadros de reserva constituidos por:
 a) El personal procedente de los cuadros permanentes, que encontrÃ¡ndose en situaciÃ³n de retiro o baja, conserve su aptitud, y
@@ -155,13 +156,12 @@ De los Tribunales de Honor
 ArtÃ­culo 15. - El Poder Ejecutivo crearÃ¡ con carÃ¡cter permanente y reglamentarÃ¡ la competencia, composiciÃ³n y procedimientos de los Tribunales de Honor, a los cuales estarÃ¡ sujeto todo el personal superior que tenga derecho al uso del uniforme y al tÃ­tulo del grado.
 ArtÃ­culo 16. - El Poder Ejecutivo podrÃ¡, previo parecer de un Tribunal de Honor, privar del goce del tÃ­tulo del grado y uso del uniforme al personal superior, cuando a su juicio, asÃ­ convenga al decoro de la jerarquÃ­a.
 CAPITULO IV
-Del estado de Gendarme
-ArtÃ­culo 17. - Gendarme es la denominaciÃ³n genÃ©rica del personal que tiene dicho estado sin distinciÃ³n de jerarquÃ­a.
-ArtÃ­culo 18. - El estado de Gendarme estÃ¡ dado por el conjunto de deberes y derechos que la presente ley prescribe para el personal de GendarmerÃ­a. Dicho estado se pierde por baja y ademÃ¡s, para el personal de reserva, por pase a situaciÃ³n fuera del servicio.
-Tiene ese estado el personal:
-1) De los cuadros permanentes;
-2) De retirados, y
-3) De los cuadros de reserva incorporados.
+Gendarme
+(DenominaciÃ³n sustituida por art. 1 Inciso 3) de la Ley NÂ° 15.901 B.O. 30/10/1961)
+ArtÃ­culo 17. - Gendarme es la denominaciÃ³n genÃ©rica del personal que, sin distinciÃ³n de jerarquÃ­as, integra el cuadro permanente de GendarmerÃ­a Nacional y su reserva incorporada, y el que proveniente de su cuadro permanente se encuentra en situaciÃ³n de retiro.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 4) de la Ley NÂ° 15.901 B.O. 30/10/1961)
+ArtÃ­culo 18. -Â El estado militar se pierde por baja, y, ademÃ¡s, para el personal de la reserva incorporada, por pase a situaciÃ³n de fuera de servicio, salvo que en este caso mantenga la situaciÃ³n de retirado.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 5) de la Ley NÂ° 15.901 B.O. 30/10/1961)
 ArtÃ­culo 19. - Grado es cada uno de los tramos que en su conjunto constituyen la escala jerÃ¡rquica.
 ArtÃ­culo 20. - JerarquÃ­a: es el conjunto de gracias que puede ocupar el Gendarme.
 ArtÃ­culo 21. - Escala jerÃ¡rquica es el conjunto de grados que puede ocupar su personal en los respectivos escalafones.
@@ -202,7 +202,7 @@ CAPITULO II
 Conceptos Generales
 ArtÃ­culo 28. - Destino es la unidad, organismo o dependencia donde revista el gendarme.
 ArtÃ­culo 29. - Cargo es la funciÃ³n del servicio a desempeÃ±ar dentro del destino dispuesto.
-ArtÃ­culo 30. - Mando es el conjunto de facultades propias del personal con estado de gendarme, en la relaciÃ³n con sus subalternos y ejercido por todo el personal segÃºn lo prescripto por el artÃ­culo 22Â°, inciso 2).
+ArtÃ­culo 30. - Mando es el conjunto de facultades propias del gendarme, en la relaciÃ³n con sus subalternos y ejercido por todo el personal segÃºn lo prescripto por el artÃ­culo 22Â°, inciso 2). (Frase 'Personal con estado de' suprimida por art. 1Â° Inciso 6) de la Ley NÂ° 15.901 B.O. 30/10/1961)
 ArtÃ­culo 31. - La sucesiÃ³n del mando se produce en forma automÃ¡tica siguiendo el orden jerÃ¡rquico o de antigÃ¼edad, y en la forma que lo prescriba la presente Ley.
 ArtÃ­culo 32. - Superioridad es la que tiene un gendarme con respecto a otro, por razones de jerarquÃ­a, cargo o antigÃ¼edad. Dicha superioridad involucra el respeto del subalterno y el ejercicio de las facultades disciplinarias que se determinen en la reglamentaciÃ³n de esta Ley. La superioridad puede ser:
 1) jerÃ¡rquica o de grado, que es la que se tiene con respecto a otro por el hecho de poseer un grado mÃ¡s elevado. A tales fines la sucesiÃ³n de los grados es la establecida en los anexos I y II.
@@ -273,34 +273,40 @@ ArtÃ­culo 51. - RevistarÃ¡ en pasiva, el personal:
 ArtÃ­culo 52. - En las situaciones de los incisos 1), 2) y 7) del artÃ­culo anterior, se podrÃ¡ permanecer hasta completar con las mismas dos aÃ±os como mÃ¡ximo, al cabo de cuyo tiempo dicho personal serÃ¡ pasado de hecho a situaciÃ³n de retiro, salvo que con anterioridad hubiese solicitado su pase a servicio efectivo.
 No podrÃ¡ volverse a la situaciÃ³n de pasiva en iguales condiciones sino despuÃ©s de cuatro aÃ±os de haber salido de ella y nunca mientras permanezca en el mismo grado.
 ArtÃ­culo 53. - El tiempo pasado en situaciÃ³n de pasiva no se computarÃ¡ para el ascenso ni para el retiro. Esta medida no serÃ¡ aplicada a los procesados que fueran absueltos, sobreseÃ­dos del delito que motivara su procesamiento o al que le fuera impuesta menciÃ³n disciplinaria en las condiciones referidas en el ArtÃ­culo 73Â° inciso 2).
-CAPITULO VI
-Del haber mensual
-ArtÃ­culo 54. - El personal en situaciÃ³n de actividad gozarÃ¡ del sueldo mensual, suplementos generales, suplementos especiales, compensaciones e indemnizaciones que para cada caso determine expresamente cada ley y su reglamentaciÃ³n, de conformidad con la Ley de Presupuesto. La suma total que percibe el personal de GendarmerÃ­a por estos conceptos, se denomina 'haber mensual'.
-ArtÃ­culo 55. - El personal que preste servicios en el exterior, percibirÃ¡ su haber mensual con aplicaciÃ³n del 'coeficiente de conversiÃ³n' sobre el total o parte de Ã©l.
-CAPITULO VII
-De las compensaciones e indemnizaciones
-ArtÃ­culo 56. - El personal percibirÃ¡ en la forma y condiciones que le determine la reglamentaciÃ³n de la presente ley los siguientes suplementos generales:
-1) Por tiempo mÃ­nimo a partir del momento que cumpla los tiempos de servicios determinados en los anexos I y II:
-2) Por antigÃ¼edad de servicios, en cada grado;
-3) Para el Cuerpo Profesional, cuando alcance el grado mÃ¡ximo correspondiente en su escalafÃ³n respectivo y haya cumplido el tiempo mÃ­nimo que para el asenso en dicho grado se determina en el cuerpo de comando, la suma equivalente a la diferencia del sueldo de su grado con el grado inmediato superior de dicho cuerpo, sin perjuicio tambiÃ©n del indicado en el inciso 2).
-ArtÃ­culo 57. - El personal percibirÃ¡ en la forma y condiciones que lo determine la reglamentaciÃ³n de la presente ley, los siguientes suplementos especiales:
-1) Por actividad arriesgada, debiÃ©ndose establecer por reglamentaciÃ³n las condiciones que determinen tales funciones;
-2) Por tÃ­tulos universitarios: para todos los que hayan obtenido un tÃ­tulo universitario sin interrumpir la prestaciÃ³n de sus servicios o con anterioridad a su ingreso a la InstituciÃ³n, y siempre que pertenezca al escalafÃ³n afÃ­n con dicho tÃ­tulo;
-3) Por zonas geogrÃ¡ficas, lamen se reglamente.
-ArtÃ­culo 58. - El personal serÃ¡ compensado o indemnizado en las formas y condiciones que determine la reglamentaciÃ³n de la presente ley en las siguientes situaciones:
-1) Cuando tenga a su cargo tareas que signifiquen alta especializaciÃ³n y sean cumplidas sin perjuicio de las que por cuerpo y escalafÃ³n le correspondiere, o cuando desempeÃ±are sus tareas en ambientes insalubres o penosos;
-2) Cuando en razones de actividades del servicio deba realizar gastos extraordinarios.
-CAPITULO VII
-De la liquidaciÃ³n de haberes
-ArtÃ­culo 59. - SegÃºn sea la situaciÃ³n de revista del personal en actividad, percibirÃ¡ sus haberes por los conceptos y en la escala que a continuaciÃ³n se expresa:
-1) El personal que revista en servicio efectivo, percibirÃ¡ en concepto de haber mensual la totalidad de los emolumentos previstos en el artÃ­culo 54Â° que para cada caso particular correspondan y segÃºn las exigencias y condiciones que determine la reglamentaciÃ³n de esta ley;
-2) El personal que reviste en disponibilidad, percibirÃ¡ en concepto de haber mensual, segÃºn las exigencias y condiciones que determine la reglamentaciÃ³n de esta Ley;
-a) Los comprendidos en los incisos 1), 2), 4) y 5) del artÃ­culo 48Â°, la totalidad de los, emolumentos previstos en el artÃ­culo 5Â°;
-b) Los comprendidos en el inciso 3Â° del artÃ­culo 48Â°, el 75% de la suma de sueldo y suplementos generales de su grado, con exclusiÃ³n de los demÃ¡s emolumentos previstos en el artÃ­culo 37Â°.
-3) El personal que reviste en pasiva, percibirÃ¡ en concepto de haber mensual segÃºn las exigencias y condiciones que determine la reglamentaciÃ³n de esta Ley;
-a) Los comprendidos en el inciso 1) del artÃ­culo 51Â°, la suma del sueldo y suplementos generales de su grado, con exclusiÃ³n de los demÃ¡s emolumentos previstos en el artÃ­culo 57Â°;
-b) Los comprendidos en el inciso 2) y 4) del artÃ­culo 51Â°, el 50% de la suma del sueldo y suplementos generales de su grado, con exclusiÃ³n de los demÃ¡s emolumentos previstos en el artÃ­culo 57Â°;
-c) Los comprendidos en los incisos 3), 5) y 6) del artÃ­culo 51Â°, el haber que determine la reglamentaciÃ³n de esta Ley, de acuerdo con lo que al respecto prescriba el CÃ³digo de Justicia Militar.
+CAPITULO V
+Haberes
+(CapÃ­tulos V, Del haber mensual, VI, De los suplementos, compensaciones e indemnizaciones y VII, De la liquidaciÃ³n de haberes, por el siguiente capÃ­tulo Ãºnico: 'CapÃ­tulo V. Haberes, sustituidos por art. 1Â° Inciso 7) de la Ley NÂ° 15.901 B.O. 30/10/1961)
+ArtÃ­culo 54. - El personal en situaciÃ³n de actividad gozarÃ¡ del sueldo, suplementos generales, suplementos particulares y compensaciones que para cada caso determine expresamente esta ley y su reglamentaciÃ³n, no pudiendo ser el monto de cada uno de dichos conceptos inferior al de los del personal militar del EjÃ©rcito, excepto el de aquellos suplementos particulares que fueren asignados en funciÃ³n de la actividad especÃ­fica de cada instituciÃ³n.
+A los efectos previstos en el pÃ¡rrafo precedente se tomarÃ¡n como base, en orden ascendente y grado a grado, las respectivas escalas jerÃ¡rquicas actuales, salvo en cuanto a los haberes iniciales del gendarme que serÃ¡n el noventa y cinco por ciento del sueldo y suplementos generales y el cien por ciento de los suplementos particulares y compensaciones del grado de cabo de GendarmerÃ­a.
+La suma total del sueldo, suplementos generales, suplementos particulares y de aquellas compensaciones que se abonen en forma mensual, se denominarÃ¡ 'haber mensual'. El personal que deba prestar servicio en el extranjero percibirÃ¡ su sueldo, suplementos generales, suplementos particulares y compensaciones, con aplicaciÃ³n del 'coeficiente de conversiÃ³n' sobre el total o parte de Ã©l segÃºn lo determine la reglamentaciÃ³n de esta ley.
+El personal subalterno que sea promovido a la categorÃ­a de personal superior, percibirÃ¡ en concepto de 'haber mensual', en caso de que el correspondiente a su nueva situaciÃ³n resultare inferior al que antes percibÃ­a, el correspondiente al grado de oficial cuyo monto sea igual o inmediatamente superior, mientras subsista tal diferencia.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 8) de la Ley NÂ° 15.901 B.O. 30/10/1961)
+ArtÃ­culo 55. - Sueldo. El sueldo correspondiente a cada grado serÃ¡ fijado anualmente por la Ley de Presupuesto General de la NaciÃ³n.
+Cualquier asignaciÃ³n que en el futuro resulte necesario otorgar al personal en actividad, de acuerdo con lo establecido en este capÃ­tulo de la ley, cuando dicha asignaciÃ³n revista carÃ¡cter general se acordarÃ¡, en todos los casos, con el concepto de 'sueldos'.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 9) de la Ley NÂ° 15.901 B.O. 30/10/1961)
+ArtÃ­culo 56. -Suplementos Generales. Los suplementos generales correspondientes al personal en actividad serÃ¡n:
+1. El suplemento por tiempo mÃ­nimo cumplido que lo percibirÃ¡ a partir del momento que cumpla el tiempo mÃ­nimo de servicio correspondiente para su grado y agrupamiento y en el porcentaje del sueldo de su grado que determine la reglamentaciÃ³n de esta ley.
+2. El suplemento por antigÃ¼edad de servicio: Que lo percibirÃ¡ en cada grado y segÃºn el porcentaje que determine la reglamentaciÃ³n de esta ley.
+3. El suplemento por grado mÃ¡ximo: Que lo percibirÃ¡ el personal que habiendo alcanzado el grado mÃ¡ximo permitido para su agrupamiento, excepto comandante general o suboficial mayor, haya cumplido el tiempo mÃ­nimo establecido para dicho grado al personal con funciones de comando. Este suplemento consistirÃ¡ en la diferencia del sueldo de su grado con la del inmediato superior y no anula la percepciÃ³n del seÃ±alado en el inciso 2 de este artÃ­culo.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 10) de la Ley NÂ° 15.901 B.O. 30/10/1961)
+ArtÃ­culo 57. - Suplementos particulares. Los suplementos particulares correspondientes al personal en actividad, serÃ¡n:
+1. El suplemento por actividad arriesgada: Que lo percibirÃ¡ quien desarrolle actividades que impliquen normalmente un riesgo y que serÃ¡ de la naturaleza, monto y condiciones que determine la reglamentaciÃ³n de esta ley.
+2. El suplemento por tÃ­tulo universitario: Que lo percibirÃ¡ quien para el desempeÃ±o de sus funciones, haya debido obtener un tÃ­tulo universitario afÃ­n con las actividades a desarrollar, costeado por sÃ­ mismo y sin interrumpir la prestaciÃ³n de sus servicios o con anterioridad a su ingreso a la instituciÃ³n. Este suplemento serÃ¡ del monto y condiciones que determine la reglamentaciÃ³n de esta ley.
+3. El suplemento por alta especializaciÃ³n o el suplemento por zona o ambiente insalubre o penoso: Que lo percibirÃ¡ quien tenga a su cargo tareas que signifiquen alta especializaciÃ³n y sean cumplidas sin perjuicio de las que por su agrupamiento le corresponda, o cuando desempeÃ±en sus tareas en ambientes o zonas insalubres o penosos. Estos suplementos serÃ¡n del monto y condiciones que determine la reglamentaciÃ³n de esta ley.
+4. El Poder Ejecutivo podrÃ¡ crear ademÃ¡s otros suplementos particulares en razÃ³n de las exigencias a que se vea sometido el personal como consecuencia de la evoluciÃ³n tÃ©cnica de los medios que equipan a la instituciÃ³n o por otros conceptos.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 11) de la Ley NÂ° 15.901 B.O. 30/10/1961)
+ArtÃ­culo 58. - Compensaciones. El personal que en razÃ³n de actividades propias del servicio deba realizar gastos extraordinarios serÃ¡ compensado en la forma y condiciones que determine la reglamentaciÃ³n de esta ley.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 11) de la Ley NÂ° 15.901 B.O. 30/10/1961)
+ArtÃ­culo 59. - LiquidaciÃ³n de haberes: El personal en actividad percibirÃ¡ sus haberes por los conceptos y en los porcentajes que a continuaciÃ³n se expresan, segÃºn sea su situaciÃ³n de revista:
+1. En servicio efectivo percibirÃ¡ en concepto de haber mensual la totalidad de los haberes previstos en el artÃ­culo 54 que para cada caso particular corresponda y segÃºn las exigencias y condiciones que determine la reglamentaciÃ³n de esta ley.
+2. En disponibilidad, percibirÃ¡ en concepto de haber mensual, segÃºn las exigencias y condiciones que determine la reglamentaciÃ³n de esta ley.
+a) El comprendido en el inciso 1, 2, 4 o 5 del artÃ­culo 48 , la totalidad de los haberes previstos en el artÃ­culo 54 que para cada caso particular corresponda.
+b) El comprendido en el inciso 3 del artÃ­culo 48 , o setenta y cinco por ciento de la suma del sueldo y suplementos generales de su grado, con exclusiÃ³n de los demÃ¡s haberes previstos en el artÃ­culo 54 .
+3. En pasiva percibirÃ¡ en concepto de haber mensual, segÃºn las exigencias y condiciones que determine la reglamentaciÃ³n de esta ley.
+a) El comprendido en el inciso 1, 4 o 7 del artÃ­culo 51 , la totalidad del sueldo y suplementos generales de su grado con exclusiÃ³n de los demÃ¡s haberes previstos en el artÃ­culo 54.
+b) El comprendido en el inciso 2 del artÃ­culo 51 , el 50% de la suma del sueldo y suplementos generales de su grado, con exclusiÃ³n de todo otro haber.
+c) El comprendido en el inciso 3, 5 o 6 del artÃ­culo 51 , el haber que determine la reglamentaciÃ³n de esta ley de acuerdo con lo que al respecto prescriba el CÃ³digo de Justicia Militar.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 12) de la Ley NÂ° 15.901 B.O. 30/10/1961)
 CAPITULO VIII
 De los Ascensos
 ArtÃ­culo 60. - El personal tendrÃ¡ un legajo individual con todos los documentos y antecedentes que se determinen por vÃ­a reglamentaria.
@@ -310,14 +316,13 @@ ArtÃ­culo 63. - Los ascensos del personal superior serÃ¡n acordados anualmen
 ArtÃ­culo 64. - Los ascensos del personal subalterno serÃ¡n otorgados por el Ministro de Guerra.
 ArtÃ­culo 65. - Dichos ascensos se producirÃ¡n normalmente el 31 de diciembre de cada aÃ±o.
 ArtÃ­culo 66. - Las aptitudes del personal serÃ¡n consideradas en informes de calificaciÃ³n confeccionados por las autoridades que correspondan, fijÃ¡ndose en cada caso el orden mÃ©rito de los calificados por jerarquÃ­a y especialidad en las formas y circunstancias que determine la reglamentaciÃ³n de esta ley.
-ArtÃ­culo 67. - La calificaciÃ³n de las aptitudes del personal que deba ser considerado a los efectos del ascenso o eliminaciÃ³n, estarÃ¡ a cargo de:
-1) Comisiones Informativas de MÃ©ritos;
-2) Juntas de Calificaciones para Personal Subalterno;
-3) Tribunal de Calificaciones para Personal de Oficiales y hasta Comandante Principal;
-4) Tribunal Superior de Calificaciones para los Comandantes Mayores y Comandantes Generales.
-ArtÃ­culo 68. - Las Comisiones Informativas de MÃ©ritos se constituirÃ¡n en las Direcciones, Divisiones, Agrupamientos e Institutos para establecer el orden de mÃ©rito correspondiente a todo el personal superior y subalterno que reviste en los mismos.
-ArtÃ­culo 69. Los Tribunales y Junta de Calificaciones para Personal Superior y Subalterno respectivamente, se constituirÃ¡n en la DirecciÃ³n Nacional, integradas con los Directores, Jefes de AgrupaciÃ³n y de DivisiÃ³n para fijar el orden de mÃ©rito general.
-ArtÃ­culo 70. - El Tribunal Superior de Calificaciones se constituirÃ¡ en la DirecciÃ³n Nacional presidido por el Director Nacional e integrada por el Subdirector Nacional, inspector General y Cuartel Maestre, actuando de Secretario el Director de Personal. Este tribunal actuarÃ¡ tambiÃ©n como Tribunal de ApelaciÃ³n en las decisiones del Tribuna y Juntas de CalificaciÃ³n.
+ArtÃ­culo 67. -La calificaciÃ³n de las aptitudes del personal que debe ser considerado a los fines del ascenso, eliminaciÃ³n y alta efectiva, estarÃ¡ a cargo de Juntas de CalificaciÃ³n las que actuarÃ¡n como organismos asesores de las instancias resolutivas correspondientes.
+Las Juntas de CalificaciÃ³n se integrarÃ¡n y actuarÃ¡n en la forma que determina la ReglamentaciÃ³n de esta Ley.
+Â
+(ArtÃ­culo sustituido por art. 1Â° de la Ley NÂ° 17.542 B.O. 23/11/1967)
+ArtÃ­culo 68. - (ArtÃ­culo derogado por art. 2Â° de la Ley NÂ° 17.542 B.O. 23/11/1967)
+ArtÃ­culo 69. (ArtÃ­culo derogado por art. 2Â° de la Ley NÂ° 17.542 B.O. 23/11/1967)
+ArtÃ­culo 70. - (ArtÃ­culo derogado por art. 2Â° de la Ley NÂ° 17.542 B.O. 23/11/1967)
 ArtÃ­culo 71. - El Personal del Cuerpo de Comando, deberÃ¡ cumplir en aÃ±os simples, los tiempos mÃ­nimos establecidos en los anexos I y II, y encontrarse incluido en la primera fracciÃ³n, ademÃ¡s de satisfacer las exigencias determinadas en esta Ley y su reglamentaciÃ³n. Asimismo deberÃ¡, en cada grado, prestar comicios efectivos en unidades de tropa durante la mitad del tiempo mÃ­nimo exigido para el ascenso segÃºn se determina en los anexos I y II.
 Para el personal del Cuerpo Profesional, dicho tiempo serÃ¡ cumplido en funciones que importen servicios en las unidades de tropa, segÃºn corresponda a la especialidad.
 Se considere que se ha llenado este requisito, cuando habiÃ©ndole solicitado no se le haya dado la oportunidad de cumplirlo.
@@ -332,7 +337,7 @@ En caso de no existir vacante el causante, ascenderÃ¡ como excedente, pero sie
 6) El que no haya prestado servicios en unidades de tropa durante la mitad del tiempo mÃ­nimo para el ascenso, segÃºn se determina en el artÃ­culo 71Â°.
 ArtÃ­culo 74. - El personal en el grado de gendarme que no cumpla con los requisitos determinados en el artÃ­culo 71Â°, inciso 4), y no pueda ascender, incrementarÃ¡ su haber mensual con el porcentaje indicado mÃ¡s abajo hasta su retiro de la InstituciÃ³n.
 Cuando cumpla con los requisitos citados y ascienda, dejarÃ¡ de percibir sus emolumentos en el momento que el haber mensual, correspondiente al grado alcanzado, sea equivalente o mayor al que poseÃ­a.
-ArtÃ­culo 75. - El personal que no hubiera ascendido, declarado disminuido en sus aptitudes o inepto para las funciones de su grado, podrÃ¡ reclamar dentro de los 10 dÃ­as de haber recibido la correspondiente comunicaciÃ³n.
+ArtÃ­culo 75. - El personal que no hubiera ascendido, declarado disminuido en sus aptitudes o NO APTO PARA PRESTAR LA FUNCIÃ“N DE GENDARME, podrÃ¡ reclamar dentro de los 10 dÃ­as de haber recibido la correspondiente comunicaciÃ³n. (TÃ©rmino â€œInepto para las funciones de su gradoâ€� sustituido por el de â€œNO APTO PARA PRESTAR LA FUNCIÃ“N DE GENDARMEâ€�, art. 1Â° del Decreto NÂ° 200/2018 B.O. 18/02/2019)
 Dentro del mismo tÃ©rmino podrÃ¡n reclamar el personal comprendido en el artÃ­culo 107Â°.
 ArtÃ­culo 76. - En tiempo de guerra y durante la movilizaciÃ³n para la misma, el ascenso del personal superior y subalterno del cuadro permanente y de la reserva se concederÃ¡ de acuerdo con las disposiciones que al efecto dicte el Poder Ejecutivo.
 ArtÃ­culo 77. - El personal en tiempo de paz, con motivo de acontecimientos extraordinarios que revisten el carÃ¡cter de funciÃ³n de guerra realice aislado o en ejercicio del mando un acto heroico, podrÃ¡n ser ascendidos al grado inmediato superior, aun cuando no haya cumplido en su grado el tiempo mÃ­nimo para el ascenso que determina esta Ley. En todos los casos, el mÃ©rito de extraordinario deberÃ¡ ser probado documentalmente en la terma que se reglamente.
@@ -354,7 +359,7 @@ ArtÃ­culo 81. - El personal de baja por las causas expresadas en el inciso 1) 
 2) Que el Poder Ejecutivo estime conveniente la reincorporaciÃ³n, y
 3) Que se hayan llenado las formalidades que para tal efecto establezca reglamentaciÃ³n de esta Ley.
 ArtÃ­culo 82. - El personal de baja por las causas expresadas en el inciso 5) del artÃ­culo 78Â°, que pruebe ante Tribunal competente que su condena fue motivada por un error, serÃ¡ reincorporado siempre que no hubiesen transcurrido mas de dos aÃ±os de su baja.
-ArtÃ­culo 83. - La reincorporaciÃ³n a que hace menciÃ³n el artÃ­culo 82Â°, serÃ¡ acordada en la fecha en que el causante fue dado de baja y con el grado y antigÃ¼edad que tenÃ­a en ese momento, debiÃ©ndosele abonar los haberes que le hubieren correspondido desde la fecha de la misma hasta la de su reincorporaciÃ³n. Sin perjuicio de ello, el Tribunal de Calificaciones respectivo determinarÃ¡ si las condiciones fÃ­sicas, intelectuales y profesionales del causante le permiten continuar desempeÃ±ando las funciones correspondientes a su grado y situaciÃ³n de revista. Caso contrario se le acordarÃ¡ el retiro en las condiciones que prescribe el artÃ­culo 84Â°.
+ArtÃ­culo 83. - La reincorporaciÃ³n a que hace menciÃ³n el artÃ­culo 82Â°, serÃ¡ acordada en la fecha en que el causante fue dado de baja y con el grado y antigÃ¼edad que tenÃ­a en ese momento, debiÃ©ndosele abonar los haberes que le hubieren correspondido desde la fecha de la misma hasta la de su reincorporaciÃ³n. Sin perjuicio de ello, el Organismos de Calificaciones respectivo determinarÃ¡ si las condiciones fÃ­sicas, intelectuales y profesionales del causante le permiten continuar desempeÃ±ando las funciones correspondientes a su grado y situaciÃ³n de revista. Caso contrario se le acordarÃ¡ el retiro en las condiciones que prescribe el artÃ­culo 84Â°. (Frase '... Tribunal de Calificaciones...'; debe decir: '... Organismos de CalificaciÃ³n...'sustituida por art. 3Â° de la Ley NÂ° 17.542 B.O. 23/11/1967)
 ArtÃ­culo 84. - Si la prueba del error motivo de la baja a que hace menciÃ³n el artÃ­culo 82Â° se produjere despuÃ©s del plazo de dos aÃ±os ya establecido, el Poder Ejecutivo acordara el retiro a los que se encontraban en actividad en el momento de ser dados de baja, cualquiera sea el tiempo de servicios prestados, liquidando como haber de retiro la totalidad del haber mensual correspondiente a su grado. AdemÃ¡s se les abonarÃ¡n los haberes que les hubiesen correspondido en servicio efectivo desde su baja basta la fecha de su pase a situaciÃ³n de retiro.
 TITULO III
 DE LOS RETIRADOS
@@ -396,17 +401,19 @@ ArtÃ­culo 92. - El cÃ³mputo de servicios prestados a los fines de establecer
 Para el personal que presta; servicios por convocatoria y que debe volver a la situaciÃ³n de retro, el tiempo cumplido en aquella situaciÃ³n darÃ¡ lugar a un nuevo cÃ³mputo de aÃ±os de servicios, que acrecentarÃ¡ su anterior haber de retiro.
 ArtÃ­culo 93. - El personal que se haga acreedor simultÃ¡neamente a mÃ¡s de una bonificaciÃ³n, se le computarÃ¡ Ãºnicamente la mayor.
 ArtÃ­culo 94. - Los servicios bonificados, serÃ¡n vÃ¡lidos, en el retiro obligatorio, solamente a partir del momento en que el ausente tenga computado diez aÃ±os simples de servicios en la InstituciÃ³n, excepto lo determinado en el artÃ­culo 84Â°. En el retiro voluntario, solamente a partir del momento en que el causante tenga computados veinte aÃ±os simples de servicios en la InstituciÃ³n.
-ArtÃ­culo 95. - Para establecer los aÃ±os de servicios, se computarÃ¡n los prestados por el personal desde su ingreso a la GendarmerÃ­a, hasta la fecha del decreto del retiro, o hasta la fecha que expresamente establezca dicho decreto. Los servicios civiles prestados en la AdministraciÃ³n Nacional antes del ingreso en la GendarmerÃ­a, serÃ¡n computados a los efectos del retiro desde el momento que el personal haya prestado quince aÃ±os simples de servicios en la InstituciÃ³n.
-Al personal del Cuerpo Profesional que tuviese que pasar a retiro obligatorio se le computarÃ¡ como aÃ±os simples de servirlos los aÃ±os que constituyeron el ciclo bÃ¡sico de su carrera universitaria, debiendo efectuarse dicho cÃ³mputo en la forma y extensiÃ³n que lo determine la reglamentaciÃ³n de esta Ley.
-No estarÃ¡n comprendidos por esta disposiciÃ³n los retiros (obligatorios impuestos por la aplicaciÃ³n del inciso 2) del artÃ­culo 106Â°, ni de los que deban pasar a retiro por consecuencia del artÃ­culo 51Â°, excepciÃ³n hecha de su inciso 1).
-ArtÃ­culo 96. - Cualquiera sea la situaciÃ³n de revista y el cargo que tuviere el personal en el momento de su pase a situaciÃ³n de retiro, el haber de retiro se le calcularÃ¡ sobre el total de la suma del sueldo y de todos los suplementos gravados con descuentos jubilatorios.
-Desde el momento de la presentaciÃ³n de su solicitud de retiro, el causante percibirÃ¡ un haber de retiro provisorio, no menor de un 80% al que le corresponde en base al cÃ¡lculo de aÃ±os de servicios que ha prestado en GendarmerÃ­a, haber que se otorgarÃ¡ en esas condiciones hasta la determinaciÃ³n del monto real del fijado con los suplementos generales que perciba el causante, en el momento de su pase a situaciÃ³n de retiro.
+ArtÃ­culo 95. - Para establecer los aÃ±os de servicio, se computarÃ¡n los prestados por el personal desde su ingreso a GendarmerÃ­a, hasta la fecha del decreto de retiro, o hasta la fecha que expresamente establezca dicho decreto. Los serviciosÂ civiles prestados en la AdministraciÃ³n PÃºblica antes del ingreso a la instituciÃ³n, serÃ¡n computados a los efectos del retiro, desde el momento que el personal haya prestado quince aÃ±os simples en gendarmerÃ­a. (Frase 'militares y/o' suprimida por art. 1Â° Inciso 1) de la Ley NÂ° 17.313 B.O. 28/06/1967)
+El personal del cuerpo profesional que para el desempeÃ±o de sus funciones haya debido obtener un tÃ­tulo universitario con anterioridad al ingreso a la instituciÃ³n, si pasare a la situaciÃ³n de retiro se le computarÃ¡n como aÃ±os simples de servicio en GendarmerÃ­a los que constituyeron los aÃ±os de su carrera universitaria. Dicho cÃ³mputo serÃ¡ vÃ¡lido en el retiro voluntario a partir del momento en que el causante tenga cumplidos veinte aÃ±os simples de servicio en GendarmerÃ­a y en el retiro obligatorio sÃ³lo a partir del momento en que el causante haya cumplido diez aÃ±os simples de servicio en la misma. El beneficio a que alude el presente pÃ¡rrafo no alcanzarÃ¡ a los comprendidos en el artÃ­culo 106 , inciso 6 excepto el encuadrado en el artÃ­culo 51 , inciso 1, de la presente ley orgÃ¡nica.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 14) de la Ley NÂ° 15.901 B.O. 30/10/1961)
+ArtÃ­culo 96. - Cualquiera sea la situaciÃ³n de revista y el cargo que tuviera el personal en el momento de su pase a situaciÃ³n de retiro, el haber de retiro se calcularÃ¡ sobre el total de la suma del sueldo y suplementos generales que para el grado del causante determine la reglamentaciÃ³n de esta ley. Este haber de retiro no podrÃ¡ ser, para el personal acreedor al 100% del haber de retiro, inferior al ochenta y dos por ciento del monto de las remuneraciones que en concepto de retribuciÃ³n de sus servicios percibe la generalidad del personal de igual grado, en actividad. En los casos de cÃ³mputos inferiores a dicho mÃ¡ximo, se aplicarÃ¡ la escala que prevÃ© el artÃ­culo 102 , sobre el 82% referido.
+Desde el momento de la presentaciÃ³n de la solicitud de retiro el causante percibirÃ¡ un haber de retiro provisorio, no menor de un 80% al que le corresponde en base al cÃ¡lculo de aÃ±os de servicio que ha prestado en GendarmerÃ­a, haber que se otorgarÃ¡ en esas condiciones hasta la determinaciÃ³n del monto definitivo.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 15) de la Ley NÂ° 15.901 B.O. 30/10/1961)
 ArtÃ­culo 97. - TendrÃ¡ derecho al haber de retiro:
-1) En el retiro obligatorio.
-a) El personal del cuadro permanente, cuando haya pasado a esta situaciÃ³n por inutilizaciÃ³n para el servicio:
-b) El comprendido en el artÃ­culo 84Â°, cualquiera sea el tiempo de servicios computados;
-c) El personal que haya pasado a esta situaciÃ³n por causas no expresadas en los apartados anteriores de este inciso, cuando tenga computados diez aÃ±os simples de servicios segÃºn lo determine la reglamentaciÃ³n de esta Ley.
-2) En el retiro voluntario: el personal superior la subalterno cuando tenga computados veinte; sea quince aÃ±os simples de servicios como mÃ­nimo, respectivamente.
+1. En el retiro obligatorio:
+a) El personal del cuadro permanente, cuando haya pasado a esta situaciÃ³n por inutilizaciÃ³n para el servicio;
+b) El comprendido en el artÃ­culo 84 , cualquiera sea el tiempo de servicios computados;
+c) El personal que haya pasado a esta situaciÃ³n por causas no expresadas en los apartados anteriores de este inciso y tenga computados diez aÃ±os simples de servicio en GendarmerÃ­a como mÃ­nimo.
+2. En el retiro voluntario: El personal superior y subalterno, cuando tenga computados veinte y quince aÃ±os simples de servicio en GendarmerÃ­a como mÃ­nimo, respectivamente.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 15) de la Ley NÂ° 15.901 B.O. 30/10/1961)
 ArtÃ­culo 98. - El derecho al haber de retiro se pierde indefectiblemente cuando el personal cualquiera sea su situaciÃ³n de revista, grado y tiempo de Servicios computados, es dado de baja.
 Si el causante se encontrara comprendido en lo dispuesto en el inciso 5) del artÃ­culo 78Â° y tuviere miembros de la familia con derecho a pensiÃ³n Ã©stos gozarÃ¡n del haber de pensiÃ³n que para tal caso determina el inciso 3) del artÃ­culo 128Â°.
 ArtÃ­culo 99. - Al personal del cuadro permanente en actividad que pase a situaciÃ³n de retiro, por alguna de las causas que se determinan a continuaciÃ³n, se les fijarÃ¡ el siguiente haber de retiro:
@@ -424,7 +431,8 @@ a) Para los alumnos de escuelas de reclutamiento de oficiales el sueldo mensual 
 b) Para los alumnos de escuelas de reclutamiento de personal subalterno: el sueldo mensual y suplementos generales correspondientes al grado de cabo.
 2) Si la disminuciÃ³n de aptitudes para el trabajo en la vida civil fuere menor del sesenta por ciento, el haber prescripto en el inciso anterior; pero reducido a la proporciÃ³n seÃ±alada en el inciso 2Â° del artÃ­culo 117Â°.
 ArtÃ­culo 102. - Cuando la graduaciÃ³n del haber de retiro del personal no se encuentre expresamente determinado en ningÃºn otro artÃ­culo de este capÃ­tulo, serÃ¡ proporcional al tiempo de servicios conforme a la siguiente escala y de acuerdo con lo que al respecto, prescribe el artÃ­culo 96Â°:
-ArtÃ­culo 103. - Cada vez que los sueldos y suplementos generales fijados para el personal en actividad, conforme a lo prescripto en el artÃ­culo 54Â° fueren modificados, en la misma forma lo serÃ¡n los haberes del personal en retiro, no pudiendo ser inferior al 82 por ciento de la diferencia entre el haber mensual del personal en actividad y el haber de retiro que le corresponde con arreglo al porcentaje que determina el artÃ­culo 102Â°.
+ArtÃ­culo 103. - El haber de retiro y el especificado en el artÃ­culo 101 , sufrirÃ¡n anualmente las variaciones que resulten como consecuencia de los aumentos o disminuciones que la Ley de Presupuesto General de la NaciÃ³n introduzca en los sueldos y suplementos generales del grado con que fueron calculados. El reajuste correspondiente se harÃ¡ mediante el procedimiento establecido en el artÃ­culo 96 , con arreglo a los porcentajes del artÃ­culo 102.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 17) de la Ley NÂ° 15.901 B.O. 30/10/1961)
 CAPITULO V
 De la antigÃ¼edad de los retirados
 ArtÃ­culo 104. - La antigÃ¼edad entre los retirados que posean el mismo grado, se establecerÃ¡ mientras permanezcan en esta situaciÃ³n, como sigue:
@@ -442,9 +450,9 @@ ArtÃ­culo 106. El personal del cuadro permanente serÃ¡ pasado a retiro oblig
 4) Comprendido en los artÃ­culos 83Â° u 84Â° que no pueda volver a la situaciÃ³n de actividad;
 5) Comprendido en el inciso 2) del artÃ­culo 46Â° que no pueda continuar en actividad;
 6) Comprendido en el artÃ­culo 51Â°, cuando de acuerdo con lo dispuesto en el mismo no vuelva al servicio efectivo, y
-7) Que hubiere sido postergado dos aÃ±os consecutivos en su grado.
+7)Â Los oficiales superiores y oficiales jefes que cumplan el tripe del tiempo mÃ­nimo de permanencia que para su grado y agrupamiento determina el anexo I de la presente Ley. (Inciso sustituido por art. 1Â° Inciso 1) del Decreto Ley NÂ° 8913/1963 B.O. 02/11/1963)
 ArtÃ­culo 107. - El trÃ¡mite de retiro obligatorio se detendrÃ¡ hasta tanto se resuelvan los reclamos presentados por las decisiones que originaron sus trÃ¡mites. En tal sentido, las instancias a quienes toque intervenir serÃ¡n las responsables de que se cumulan estrictamente los plazos establecidos para la resoluciÃ³n de los mismos.
-Articula 108. - El personal que fuera pasado a retiro obligatorio, tiene derecho al pedido de reconsideraciÃ³n y de revisiÃ³n que determina el Reglamento para el Servicio Interno (R. R. M. 30) en los nÃºmeros 500 y 501, ediciÃ³n 1956. En caso de ser resuelto favorablemente, serÃ¡ reintegrado a la situaciÃ³n de actividad siempre que no se hubieren cumplido dos aÃ±os a partir de la fecha en que se produjo su retiro y previo juicio del Tribunal Superior de Calificaciones que determine, si las condiciones fÃ­sicas, intelectuales y profesionales del causante, le permiten continuar prestando las funciones correspondientes a su grado y situaciÃ³n de revista.
+Articula 108. - El personal que fuera pasado a retiro obligatorio, tiene derecho al pedido de reconsideraciÃ³n y de revisiÃ³n que determina el Reglamento para el Servicio Interno (R. R. M. 30) en los nÃºmeros 500 y 501, ediciÃ³n 1956. En caso de ser resuelto favorablemente, serÃ¡ reintegrado a la situaciÃ³n de actividad siempre que no se hubieren cumplido dos aÃ±os a partir de la fecha en que se produjo su retiro y previo juicio la Junta Superior de CalificaciÃ³n respectiva que determine, si las condiciones fÃ­sicas, intelectuales y profesionales del causante, le permiten continuar prestando las funciones correspondientes a su grado y situaciÃ³n de revista. (Frase '... el Tribunal Superior de Calificaciones...', debe decir: '...la Junta Superior de CalificaciÃ³n respectiva...' sustituida por art. 4Â° de la Ley NÂ° 17.542 B.O. 23/11/1967)
 ArtÃ­culo 109. - Si la decisiÃ³n a que se refiere el artÃ­culo anterior se produjere despuÃ©s del plazo de dos aÃ±os, o si producida antes, el Tribunal Superior de Calificaciones no le considerare apto para reintegrarlo al servicio activo, continuarÃ¡ revistando en la SituaciÃ³n de retiro, efectuÃ¡ndose las aclaraciones rectificatorias que se determinen por reglamentaciÃ³n. Sin perjuicio de ello, dentro de la mencionada situaciÃ³n de revista, y con retroactividad a la fecha del retiro, se le conferirÃ¡ el ascenso al grado inmediato superior, si le correspondiere y fuere declarado apto por el tribunal calificador respectivo, debiÃ©ndose ajustar el haber de retiro de conformidad con la escala del artÃ­culo 102Â° y las diferencias de haberes resultantes.
 ArtÃ­culo 110. - El personal de alumnos, aspirantes y soldados conscriptos, no podrÃ¡ pasar a situaciÃ³n de retiro. Sin embargo, al ser dado de baja como tal por haber quedado inutilizado para el servicio y disminuido para el trabajo en la vida civil por actos del mismo servicio, recibirÃ¡ un haber en forma y cantidad que especifican los artÃ­culos 101Â° y 117Â°.
 TITULO IV
@@ -471,7 +479,7 @@ CAPITULO III
 De sus situaciones
 ArtÃ­culo 116. - El personal de la reserva sÃ³lo podrÃ¡ encontrarse en algunas de las siguientes situaciones:
 1) Incorporado por convocatoria, en cuyo caso revistarÃ¡ en situaciÃ³n de actividad, servicio efectivo;
-2) Fuera de servicio, en cuyo caso el personal de baja no posea estado de gendarme.
+2) Fuera de servicio, en cuyo caso el personal de baja no posea estado militar. (Frase 'De gendarme' por 'militar' sustituida por art. 1Â° Inciso 18) de la Ley NÂ° 15.901 B.O. 30/10/1961)
 CAPITULO IV
 De su haber de retiro por inutilizaciÃ³n
 ArtÃ­culo 117. - El personal de la reserva que estando incorporado quedare inutilizado como consecuencia de actos del servicio y resultare disminuido en sus aptitudes para el trabajo en la vida civil, gozarÃ¡ de un haber que serÃ¡ el siguiente:
@@ -544,7 +552,7 @@ TITULO VI
 DEL PERSONAL CIVIL
 CAPITULO I
 De su rÃ©gimen
-ArtÃ­culo 132. - El personal civil de la InstituciÃ³n no tendrÃ¡ estado de Gendarme y desempeÃ±arÃ¡ las actividades que se requieran.
+ArtÃ­culo 132. - El personal civil de la InstituciÃ³n no tendrÃ¡ estado militar y desempeÃ±arÃ¡ las actividades que se requieran. (Frase 'De gendarme' por 'militar' sustituida por art. 1Â° Inciso 19) de la Ley NÂ° 15.901 B.O. 30/10/1961)
 Dicho Personal se regirÃ¡ por el Estatuto del Personal Civil de las Fuerzas Armadas y su escalafonamiento podrÃ¡ establecerse de acuerdo a las necesidades orgÃ¡nicas de la misma.
 Los profesores civiles se regirÃ¡n por el Reglamento para Profesores dependientes del Ministerio de Guerra (R. R. M. 92) y demÃ¡s prescripciones que se reglamenten para ajustar sus servicios a las necesidades de la InstituciÃ³n.
 Con respecto a los profesores civiles que presten servicios en la Escuela y Cursos de EnseÃ±anza Superior de GendarmerÃ­a, los cuales se encuentran comprendidos en los Institutos especificados en el artÃ­culo 10Â°, inciso 3), se los declara como excepciÃ³n, no comprendidos dentro de las incompatibilidades establecidas en el decreto de fecha 23 de marzo de 1932, sus complementarias u otras disposiciones legales.
@@ -558,18 +566,21 @@ CAPITULO II
 De las disposiciones transitorias
 ArtÃ­culo 135. - Salvo en aquellos aspectos expresamente determinados en estas disposiciones transitorias, esta ley no alterarÃ¡ el carÃ¡cter y el efecto de los servicios ya prestados, ni los tiempos de servicios que se computen hasta el momento de entrar en vigencia los tÃ­tulos correspondientes.
 ArtÃ­culo 136. - Los oficiales superiores en actividad que a la fecha de la promulgaciÃ³n de esta ley posean un grado superior al mÃ¡ximo que para su cuerpo y escalafÃ³n determina esta ley y su reglamentaciÃ³n, podrÃ¡n continuar en tales situaciones hasta tanto se produzcan sus pases a situaciÃ³n de retiro por decisiÃ³n del Poder Ejecutivo o a solicitud de los mismos.
-ArtÃ­culo 137. - El haber de retiro de todo personal que haya pasado a tal situaciÃ³n con anterioridad a la fecha de promulgaciÃ³n de esta ley, estarÃ¡ sometido al siguiente rÃ©gimen de carÃ¡cter general:
-1) El por ciento fijado proporcionalmente al tiempo de servicios computados de acuerdo con las disposiciones legales vigentes en oportunidad del pase a retiro, permanecerÃ¡ inalterable.
-La escala que establece el artÃ­culo 102Â° no modificarÃ¡n los por cientos que proporcionalmente al tiempo de servicios computados establecÃ­an las leyes vigentes cuando se produjo el pace a retiro.
-2) El haber de retiro se calcularÃ¡ sobre el total de las sumas de sueldo y suplementos generales con aporte jubilatorio que para el grado del causante fije la reglamentaciÃ³n de esta ley;
-3) Cuando se dispongan aumentos sobre los sueldos y suplementos con aportes jubilatorios, el haber de retiro acrecerÃ¡ en la forma prescripta en el artÃ­culo 103Â°.
+ArtÃ­culo 137. -Â El haber de retiro de todo personal que haya pasado a tal situaciÃ³n con anterioridad a la fecha de promulgaciÃ³n de esta ley orgÃ¡nica, estarÃ¡ sometido al siguiente rÃ©gimen de carÃ¡cter general.
+1. El por ciento fijado proporcionalmente al tiempo de servicios computados de acuerdo con las disposiciones legales vigentes en oportunidad del pase a retiro, permanecerÃ¡ inalterable.
+La escala que establece el artÃ­culo 102 no modificarÃ¡ los por cientos que proporcionalmente al tiempo de servicio computados establecÃ­an las leyes vigentes cuando se produjo el pase a retiro.
+2. El haber de retiro se calcularÃ¡ sobre el total de las sumas de sueldo y suplementos generales que para el grado del causante fije la reglamentaciÃ³n de esta ley.
+3. Cuando se dispongan aumentos sobre los sueldos y suplementos generales el haber de retiro acrecerÃ¡ en la forma prescripta en el artÃ­culo 103 .
+(ArtÃ­culo sustituido por art. 1Â° Inciso 20) de la Ley NÂ° 15.901 B.O. 30/10/1961)
 ArtÃ­culo 138. - El haber de pensiÃ³n acordado con anterioridad a la fecha de promulgaciÃ³n de esta ley, estarÃ¡ sometido a las variaciones que determine la consideraciÃ³n de:
 1) El haber de retiro que resulte de la aplicaciÃ³n del artÃ­culo 137Â°;
 2) Los por cientos y casos previstos en el artÃ­culo 129Â° incisos 1), 2) y 4);
 3) La aplicaciÃ³n del artÃ­culo 133Â°.
 ArtÃ­culo 139. - Hasta tanto entren en vigencia las reglamentaciones de esta ley, el personal en actividad y en retiro, y los pensionistas continuarÃ¡n percibiendo sus respectivos haberes con arreglo a las disposiciones vigentes a la fecha de promulgaciÃ³n de esta ley. Si de la aplicaciÃ³n de las reglamentaciones citadas precedentemente surgieren diferencias en favor del personal citado y pensionistas, Ã©stas serÃ¡n acreditadas a los causantes para abonarles, en su oportunidad, las sumas correspondientes.
 ArtÃ­culo 140. - La presente ley rige para tolo el personal de GendarmerÃ­a. No obstante ello, aquel que se hallare prestando servicios a la promulgaciÃ³n de la misma, podrÃ¡ acogerse a los beneficios de las disposiciones de la Ley 14.050 en lo que concierne a los regÃ­menes de cÃ³mputos de servicios, retiros, haber de retiros y de las prescripciones de los artÃ­culos 103Â° e inciso 3) del artÃ­culo 137Â°.
-ArtÃ­culo 141. - Con respecto a los servicios que determina el artÃ­culo 92Â°, incisos 2) y 3), los mismos se le acreditarÃ¡n al personal por servicios prestados exclusivamente en GendarmerÃ­a Nacional.
+ArtÃ­culo 141. - Con respecto a los servicios que determina el artÃ­culo 92 , incisos 2), 3) y 5), los mismos se le acreditarÃ¡n al personal por servicios prestados exclusivamente en GendarmerÃ­a Nacional, los que serÃ¡n computados a partir de su ingreso a la InstituciÃ³n y en relaciÃ³n al inciso 3) en la forma que lo haya determinado el Poder Ejecutivo Nacional para las Fuerzas Armadas.
+En cuanto al personal retirado de acuerdo a las disposiciones de la Ley 12.913 y Ley 14.050 con anterioridad al 31 de diciembre de 1965, tendrÃ¡ derecho a modificar su respectivo cÃ³mputo de servicios a los efectos del haber de retiro acreditando en el mismo los tiempos bonificados determinados en el artÃ­culo 92 , siempre y cuando haya cumplido las exigencias para el retiro establecidas en la ley por la cual cada uno haya pasado a dicha situaciÃ³n, suprimiendo de dicho cÃ³mputo los servicios civiles no prestados en la AdministraciÃ³n PÃºblica.
+(ArtÃ­culo sustituido por art. 1Â° Inciso 2) de la Ley NÂ° 17.313 B.O. 28/06/1967)
 ArtÃ­culo 142. - Los oficiales y suboficiales procedentes del EjÃ©rcito, Armada o AeronÃ¡utica, podrÃ¡n percibir simultÃ¡neamente el haber de retiro que les corresponde por los servicios prestados en las referidas Instituciones armadas y el haber mensual inherente al grado que poseen en GendarmerÃ­a.
 De igual beneficio gozarÃ¡n los miembros de la InstituciÃ³n que, en situaciÃ³n de retiro, desempeÃ±en puestos en la AdministraciÃ³n nacional, provincial, municipal o privada, los que no se considerarÃ¡n incompatibles en consecuencia podrÃ¡n percibir simultÃ¡neamente el haber de retiro, los sueldos y otras asignaciones que por razones de su empleo nacional, provincial, municipal o privado les corresponda.
 ArtÃ­culo 143. - Hasta tanto el Poder Ejecutivo determine la creaciÃ³n de la Caja propia de Retiro, y Pensiones para el personal de la instituciÃ³n o su incorporaciÃ³n a otro Instituto, el personal de GendarmerÃ­a seguirÃ¡ aportando al Instituto Nacional de PrevisiÃ³n Social (Ley NÂ° 4.349) que continuarÃ¡ actuando como agente de retenciÃ³n de esos aportes.
@@ -578,9 +589,15 @@ ArtÃ­culo 144. - Los oficiales y suboficiales retirados del EjÃ©rcito, Armad
 Dicho personal, si computase 20 o mÃ¡s aÃ±os de servicios en las referidas Fuerzas Armadas, tendrÃ¡ derecho a retirarse con el tanto por ciento correspondiente al sueldo y suplementos con aporte jubilatorio del Ãºltimo grado alcanzado en GendarmerÃ­a cuando hubiese prestado servicios durante 5 aÃ±os. Si el cÃ³mputo fuese inferior a 20 aÃ±os gozarÃ¡n del tanto por ciento que le corresponda en relaciÃ³n a la Ãºltima jerarquÃ­a ocupada en GendarmerÃ­a una vez que prestare servicios en Ã©sta durante 10 aÃ±os. Se regirÃ¡n a los efectos del cÃ³mputo de servicios, haber de retiro y pensiones, por lo dispuesto en las leyes orgÃ¡nicas del EjÃ©rcito, Armada o AeronÃ¡utica, segÃºn sea el caso.
 Los que no hubieren alcanzado a cumplir en GendarmerÃ­a los tÃ©rminos seÃ±alados precedentemente, tendrÃ¡n derecho a bonificar sus haberes de retiro en forma proporcional a los aÃ±os de servicio prestados y de acuerdo con lo prescripto para el personal del EjÃ©rcito, Armada o AeronÃ¡utica, respectivamente.
 ArtÃ­culo 145. - De acuerdo con lo preceptuado con el artÃ­culo anterior, el 'Instituto de Ayuda Financiera para el pago de retiros y pensiones militares' efectuarÃ¡ los cargos y descuentos sobre el total del haber mensual con aportes jubilatorios correspondiente al grado que tenga en GendarmerÃ­a, el personal retirado procedente de dichas Instituciones cuando el sueldo del grado de GendarmerÃ­a sea mayor que el del grado militar.
-ArtÃ­culo 146. - Con respecto al cÃ³mputo que determina el artÃ­culo 95Â°, pÃ¡rrafo segundo, se acreditarÃ¡n tambiÃ©n y en la misma forma, los aÃ±os de estudios cursados en el Colegio Militar de la NaciÃ³n, Escuela Naval y Escuela de AviaciÃ³n Militar al personal incorporado a la InstituciÃ³n desde la fecha de su creaciÃ³n y hasta la de la publicaciÃ³n de esta ley.
+ArtÃ­culo 146. - Los servicios prestados en la ex PolicÃ­a Aduanera y Prefectura Nacional MarÃ­tima por el personal proveniente de las mismas que hubieren sido transferidos a GendarmerÃ­a en virtud de lo determinado en los Decretos NÂ° 285/1947 y 473/1947, serÃ¡n considerados aÃ±os simples de servicios, a los fines establecidos en el artÃ­culo 95 , pÃ¡rrafo 1, parte 1.
+Con respecto al cÃ³mputo que determina el pÃ¡rrafo 2 del citado artÃ­culo se acreditarÃ¡n tambiÃ©n en la misma forma, pero Ãºnicamente en el retiro obligatorio, los aÃ±os de estudios cursados en el Colegio Militar de la NaciÃ³n, Escuela Naval y Escuela de AviaciÃ³n Militar al personal incorporado a la instituciÃ³n desde la fecha de su creaciÃ³n y hasta la de la publicaciÃ³n de esta ley orgÃ¡nica.
+AsÃ­gnase el carÃ¡cter de servicios militares a todos aquellos prestados en GendarmerÃ­a Nacional por su personal desde la fecha de su incorporaciÃ³n a la misma. Queda excluido del presente rÃ©gimen el personal civil.
+AclÃ¡rase que los servicios prestados por el personal retirado proveniente de las Fuerzas Armadas serÃ¡n considerados como servicios militares desde la fecha de su incorporaciÃ³n a GendarmerÃ­a Nacional, a los efectos establecidos en el artÃ­culo 76, inciso 1), apartados a) y b) de la Ley 14.777, modificada por Ley 15.788 y con los alcances del artÃ­culo 2Â° de Ã©sta, debiendo tenerse en cuenta, a todos sus efectos, el grado alcanzado en GendarmerÃ­a Nacional y el sueldo, suplemento y bonificaciones asignados al mismo de acuerdo con lo determinado en el artÃ­culo 177 del Estatuto de GendarmerÃ­a Nacional- Ley 14.050 y en el artÃ­culo 144 de la presente ley, respectivamente. (Parrafo incorporado por art. 1Â° Inciso 2) del Decreto Ley NÂ° 8913/1963 B.O. 02/11/1963)
+En cuanto a los servicios militares prestados por el personal de GendarmerÃ­a Nacional en las Fuerzas Armadas, con anterioridad a su ingreso a la InstituciÃ³n y que no estuvieran comprendidos en las situaciones previstas por el artÃ­culo 144 , se computarÃ¡n como aÃ±os simples de servicio a partir del momento mismo del alta correspondiente y a los efectos establecidos en los artÃ­culos 56 inciso 2, 92, 94, 95 y 141 de la presente ley. (Parrafo incorporado por art. 1Â° Inciso 3) de la Ley NÂ° 17.313 B.O. 28/06/1967)
+(ArtÃ­culo sustituido por art. 1Â° Inciso 22) de la Ley NÂ° 15.901 B.O. 30/10/1961)
 ArtÃ­culo 147. - El Poder Ejecutivo dentro de los 90 dÃ­as de la promulgaciÃ³n de la presente ley, reglamentarÃ¡ el destino a darse a las fracciones de tierra que en virtud de lo prescripto en las Leyes 12.367 y 12.913 (Decreto 6.358/46) y 14.050 fueron adjudicadas oportunamente a GendarmerÃ­a.
 ArtÃ­culo 148. - La presente ley comenzarÃ¡ a regir a partir de la fecha de su publicaciÃ³n en el BoletÃ­n Oficial.
 DerÃ³guense las leyes 12.367, 12.913 (Decreto 6.358/46) y 14.050, y normas conexas a las mismas, en todo cuanto se oponga a las prescripciones de la presente ley.
 ArtÃ­culo 149. - El Poder Ejecutivo reglamentarÃ¡ esta ley, dentro de los 180 dÃ­as de promulgada.
 Â ARAMBURU. - Isaac Rojas. - Jorge H. Landaburu. - Teodoro Hartung. - Adalberto Krieger Vasena. - Carlos R. S. Alconada AramburÃº. - Acdel E. Salas.
+(ArtÃ­culo 141Â sustituido por art. 1Â° Inciso 21) de la Ley NÂ° 15.901 B.O. 30/10/1961)
