@@ -7,5 +7,6 @@ Sancionada: 1958-03-24 · Boletín Oficial: 1958-04-25 (N° 18632) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1958-04-26 | <https://www.argentina.gob.ar/normativa/nacional/47352/texto> |
+| texto actualizado (InfoLEG) | 2019-02-27 | <https://www.argentina.gob.ar/normativa/nacional/47352/actualizacion> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
