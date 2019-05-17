@@ -1,0 +1,5 @@
+LEY DE PROTECCIÓN INTEGRAL PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES
+Ley 27501
+Ley N° 26.485. Modificación. Incorporación como modalidad de violencia a la mujer al acoso callejero.
+El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley:
+MODIFICACIÓN A LA LEY DE PROTECCIÓN INTEGRAL PARA PREVENIR SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES. INCORPORACIÓN COMO MODALIDAD DE VIOLENCIA A LA MUJER AL ACOSO CALLEJERO
