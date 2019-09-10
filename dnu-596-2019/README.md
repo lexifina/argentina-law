@@ -7,5 +7,6 @@ Sancionada: 2019-08-28 · Boletín Oficial: 2019-08-29 (N° 34185) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2019-08-29 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/325000-329999/327357/norma.htm> |
+| texto actualizado (InfoLEG) | 2019-09-10 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/325000-329999/327357/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
