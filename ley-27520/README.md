@@ -1,0 +1,11 @@
+# Ley 27.520: DISPOSICIONES
+
+PRESUPUESTOS MINIMOS AMBIENTALES. LA PRESENTE LEY ESTABLECE LOS PRESUPUESTOS MINIMOS DE PROTECCION AMBIENTAL PARA GARANTIZAR ACCIONES, INSTRUMENTOS Y ESTRATEGIAS ADECUADAS DE ADAPTACION Y MITIGACION AL CAMBIO CLIMATICO EN TODO EL TERRITORIO NACIONAL EN LOS TERMINOS DEL ARTICULO 41 DE LA CONSTITUCION NACIONAL.
+
+Sancionada: 2019-11-20 · Boletín Oficial: 2019-12-20 (N° 34266) · InfoLEG id 333515
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2019-12-29 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/330000-334999/333515/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
