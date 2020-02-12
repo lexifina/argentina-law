@@ -1,0 +1,6 @@
+RESTAURACIÓN DE LA SOSTENIBILIDAD DE LA DEUDA PÚBLICA EMITIDA BAJO LEY EXTRANJERA
+Ley 27544
+Disposiciones.
+El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de
+Ley:
+RESTAURACIÓN DE LA SOSTENIBILIDAD DE LA DEUDA PÚBLICA EMITIDA BAJO LEY EXTRANJERA
