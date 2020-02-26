@@ -1,0 +1,11 @@
+# DNU 156/2020: DECRETO N° 34/2019 - DISPOSICIONES
+
+LAS DISPOSICIONES DEL DECRETO N° 34 DEL 13 DE DICIEMBRE DE 2019 NO RESULTAN APLICABLES EN EL AMBITO DEL SECTOR PUBLICO NACIONAL DEFINIDO EN EL ARTICULO 8° DE LA LEY N° 24.156 Y SUS MODIFICATORIAS, CON INDEPENDENCIA DEL REGIMEN JURIDICO AL QUE SE ENCUENTRE SUJETO EL PERSONAL DE LOS ORGANISMOS, SOCIEDADES, EMPRESAS O ENTIDADES QUE LO INTEGRAN.
+
+Sancionada: 2020-02-14 · Boletín Oficial: 2020-02-17 (N° 34309) · InfoLEG id 334503
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2020-02-26 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/330000-334999/334503/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
