@@ -1,0 +1,11 @@
+# DNU 274/2020: CORONAVIRUS (COVID-19) - DISPOSICIONES - PROHIBICION DE INGRESO AL TERRITORIO NACIONAL
+
+ESTABLECESE LA PROHIBICION DE INGRESO AL TERRITORIO NACIONAL, POR UN PLAZO DE QUINCE (15) DIAS CORRIDOS, DE PERSONAS EXTRANJERAS NO RESIDENTES EN EL PAIS, A TRAVES DE PUERTOS, AEROPUERTOS, PASOS INTERNACIONALES, CENTROS DE FRONTERA Y CUALQUIER OTRO PUNTO DE ACCESO.
+
+Sancionada: 2020-03-16 · Boletín Oficial: 2020-03-16 (N° 34330) · InfoLEG id 335479
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2020-03-16 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/335000-339999/335479/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
