@@ -1,0 +1,2 @@
+ARTICULO 5° bis – En caso de fallecimiento del titular, el derecho a percibir la pensión directa o pensión derivada se asignará conforme los requisitos y en las condiciones establecidas por los artículos 53 y 98 de la ley 24.241, sus normas modificatorias, complementarias y reglamentarias o la que en el futuro la reemplace.
+(Artículo incorporado por art. 10 de la Ley N° 27.546 B.O. 6/4/2020. Vigencia: a partir del día siguiente al de su publicación en el Boletín Oficial.)
