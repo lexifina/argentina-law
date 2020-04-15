@@ -1,0 +1,2 @@
+ARTICULO 7° bis – El aporte personal correspondiente a los funcionarios mencionados en el artículo 1° será equivalente a la alícuota determinada en el artículo 11 de la ley 24.241 y sus modificatorias incrementada en siete (7) puntos porcentuales, sobre la remuneración total percibida en el desempeño de sus funciones.
+(Artículo incorporado por art. 11 de la Ley N° 27.546 B.O. 6/4/2020. Vigencia: a partir del día siguiente al de su publicación en el Boletín Oficial.)
