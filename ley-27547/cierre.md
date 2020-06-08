@@ -1,0 +1,5 @@
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINTIUN DIAS DEL MES DE MAYO DEL AÑO DOS MIL VEINTE.
+REGISTRADA BAJO EL N° 27547
+CRISTINA FERNÁNDEZ DE KIRCHNER - SERGIO MASSA - Juan P. Tunessi - Eduardo Cergnul
+NOTA: El/los Anexo/s que integra/n este(a) Ley se publican en la edición web del BORA -www.boletinoficial.gob.ar-
+e. 08/06/2020 N° 22558/20 v. 08/06/2020
