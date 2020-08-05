@@ -1,0 +1,25 @@
+PROGRAMA DE ASISTENCIA DE EMERGENCIA AL TRABAJO Y LA PRODUCCIÓN
+Decreto 332/2020
+DECNU-2020-332-APN-PTE - Disposiciones.
+Ciudad de Buenos Aires, 01/04/2020
+VISTO el Expediente N° EX-2020-20649155-APN-DGDMT#MPYT, el Decreto de Necesidad y Urgencia N° 260 del 12 de marzo de 2020, las Leyes Nros. 27.541, 27.264, 25.371, 24.013, 20.744 (T.O. 1976) y sus modificaciones, 14.250 (t.o. 2004) y sus modificaciones, 11.683 (texto ordenado en 1978) y sus modificaciones, y los Decretos Nros. 618 del 10 de julio de 1997 y 507 del 24 de marzo de 1993, y
+CONSIDERANDO:
+Que el Decreto de Necesidad y Urgencia N° 260/20 dispuso ampliar la emergencia pública en materia sanitaria establecida por la Ley N° 27.541, en virtud de la Pandemia declarada por la ORGANIZACIÓN MUNDIAL DE LA SALUD (OMS) en relación con el COVID-19, por el plazo de UN (1) año.
+Que en razón de la emergencia declarada, se han adoptado distintas medidas destinadas a ralentizar la expansión del nuevo Coronavirus, limitando la circulación de personas y el desarrollo de actividades determinadas, lo que produce un impacto económico negativo y no deseado sobre empresas y familias.
+Que a raíz de la situación de emergencia, no solo se debe procurar la adopción de medidas tendientes a la protección de la salud pública sino también a coordinar esfuerzos para morigerar el impacto de las medidas sanitarias sobre los procesos productivos y el empleo.
+Que, en tal sentido, la merma de la actividad productiva afecta de manera inmediata y aguda a las empresas, particularmente a aquéllas micro, pequeñas y medianas.
+Que es necesario adoptar medidas que reduzcan ese impacto negativo, y por ello esta norma, en uso de las facultades conferidas por el artículo 58 inciso c) de la Ley N° 27.541, dispone reducir o postergar el pago de las contribuciones al Sistema Integrado Previsional Argentino del personal que desarrolla tareas en actividades afectadas.
+Que, por los artículos 1° del Decreto N° 618/97 y 22 del Decreto N° 507/93, la ADMINISTRACIÓN FEDERAL DE INGRESOS PÚBLICOS es la encargada de fijar los vencimientos de los recursos de la seguridad social, y el artículo 32 de la Ley N° 11.683 (texto ordenado en 1978) y sus modificaciones, la facultan a conceder facilidades de pago a favor de aquellos contribuyentes y responsables que acrediten encontrarse en condiciones económico-financieras que les impidan el cumplimiento oportuno de dichas obligaciones.
+Que, en este marco, es oportuno instruir a la AFIP para que adopte medidas que contemplen nuevos vencimientos de las contribuciones patronales y facilidades de pago de los sectores económicos afectados.
+Que la Ley N° 24.013 previó el despliegue de acciones por parte del PODER EJECUTIVO NACIONAL dirigidas a mejorar la situación socio-económica de la población, adoptando como eje principal la promoción y defensa del empleo.
+Que el MINISTERIO DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL, como autoridad de aplicación de la Ley N° 24.013, tiene a su cargo la elaboración de los planes y programas pertinentes y, en tal sentido, dentro de sus competencias, la de disponer todas las medidas necesarias para alcanzar los objetivos previstos por las leyes a fin de atender las situaciones que pongan en peligro la calidad y/o cantidad de puestos de trabajo.
+Que la Ley N° 27.264 instituye en forma permanente el Programa de Recuperación Productiva que fuera creado por la Resolución del MINISTERIO DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL N° 481 de fecha 10 de julio de 2002 y sus modificatorias y complementarias.
+Que el Programa de Recuperación Productiva es una herramienta de suma utilidad a los fines de coadyuvar a los empleadores a transitar la actual crisis sanitaria.
+Que la dinámica de la epidemia Covid-19 y su impacto sobre la salud pública y la situación social hacen imposible seguir el trámite para la sanción de las leyes.
+Que la Ley N° 26.122, regula el trámite y los alcances de la intervención del HONORABLE CONGRESO DE LA NACIÓN respecto de los Decretos de Necesidad y Urgencia dictados por el PODER EJECUTIVO NACIONAL, en virtud de lo dispuesto por el artículo 99 inciso 3 de la CONSTITUCIÓN NACIONAL.
+Que la citada ley determina que la COMISIÓN BICAMERAL PERMANENTE tiene competencia para pronunciarse respecto de la validez o invalidez de los Decretos de Necesidad y Urgencia, así como para elevar el dictamen al plenario de cada Cámara para su expreso tratamiento, en el plazo de DIEZ (10) días hábiles.
+Que el artículo 22 de la Ley N° 26.122 dispone que las Cámaras se pronuncien mediante sendas resoluciones, y que el rechazo o aprobación de los decretos deberá ser expreso conforme lo establecido en el artículo 82 de la Carta Magna.
+Que el servicio jurídico pertinente ha tomado la intervención de su competencia.
+Que la presente medida se dicta en uso de las atribuciones conferidas por los artículos 1°, 2° y 58 de la Ley N° 27.541 y el artículo 99 incisos 1, 2 y 3 de la CONSTITUCIÓN NACIONAL.
+Por ello,
+EL PRESIDENTE DE LA NACIÓN ARGENTINA EN ACUERDO GENERAL DE MINISTROS DECRETA:
