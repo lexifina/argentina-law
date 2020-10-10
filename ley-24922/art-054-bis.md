@@ -1,0 +1,8 @@
+Artículo 54 bis: La Dirección Nacional de Coordinación y Fiscalización Pesquera imputará la infracción a esta ley al supuesto responsable de la comisión del hecho, quien dentro de los diez (10) días hábiles posteriores de notificado podrá:
+(Denominación “Dirección Nacional de Pesca y Acuicultura” sustituida por la de “Dirección Nacional de Coordinación y Fiscalización Pesquera”, por art. 6º de la Ley Nº 27.564 B.O. 1/10/2020. Vigencia: al día siguiente al de su publicación en el Boletín Oficial de la República Argentina.)
+a) Presentarse e iniciar la defensa de sus derechos;
+b) Allanarse a la imputación.
+En este supuesto, la multa y/o sanción aplicable se reducirá al cincuenta por ciento (50%). En caso de que el allanamiento se produzca luego del vencimiento del plazo establecido en el presente artículo, previo al acto administrativo que ponga fin al sumario, la multa y/o sanción se reducirá al setenta y cinco por ciento (75%).
+En el caso de la imputación de pescar sin permiso, ante el allanamiento de la imputación se reducirá la multa y/o sanción al setenta y cinco por ciento (75%). En el caso de que el allanamiento se produzca luego del vencimiento del plazo establecido en el presente artículo, previo al acto administrativo que ponga fin al sumario, la multa y/o sanción se reducirá al noventa por ciento (90%).
+A pedido de parte se podrán otorgar al infractor plazos y facilidades de pago de la multa en cuestión conforme lo reglamente la autoridad de aplicación.
+(Artículo sustituido por art. 4° de la Ley N° 26.386 B.O. 20/6/2008. Vigencia: a los trescientos sesenta (360) días de publicada en el Boletín Oficial)
