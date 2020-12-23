@@ -7,5 +7,6 @@ Sancionada: 2001-08-29 · Boletín Oficial: 2001-09-25 (N° 29739) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2001-10-04 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/69024/norma.htm> |
+| texto actualizado (InfoLEG) | 2020-12-23 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/69024/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
