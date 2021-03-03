@@ -1,0 +1,11 @@
+# Ley 27.612: DISPOSICIONES
+
+LA LEY DE PRESUPUESTO GENERAL DE LA ADMINISTRACION NACIONAL DE CADA EJERCICIO DEBERA PREVER UN PORCENTAJE MAXIMO PARA LA EMISION DE TITULOS PUBLICOS EN MONEDA EXTRANJERA Y BAJO LEGISLACION Y JURISDICCION EXTRANJERAS RESPECTO DEL MONTO TOTAL DE LAS EMISIONES DE TITULOS PUBLICOS AUTORIZADAS PARA ESE EJERCICIO.
+
+Sancionada: 2021-02-11 · Boletín Oficial: 2021-03-03 (N° 34599) · InfoLEG id 347532
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2021-03-03 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/345000-349999/347532/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
