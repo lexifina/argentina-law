@@ -1,0 +1,7 @@
+ELECCIONES PRIMARIAS ABIERTAS, SIMULTÁNEAS Y OBLIGATORIAS Y ELECCIONES GENERALES
+Ley 27631
+Modificación de fechas por única vez en contexto de pandemia por COVID-19.
+El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de
+Ley:
+ELECCIONES PRIMARIAS ABIERTAS, SIMULTÁNEAS Y OBLIGATORIAS Y ELECCIONES GENERALES.
+MODIFICACIÓN DE FECHAS POR ÚNICA VEZ EN CONTEXTO DE PANDEMIA POR COVID-19
