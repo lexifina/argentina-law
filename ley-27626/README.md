@@ -1,0 +1,11 @@
+# Ley 27.626: TRANSFERENCIA
+
+TRANSFIERASE A TITULO GRATUITO Y EN FAVOR DE LA MUNICIPALIDAD DE PUERTO DESEADO, EL DOMINIO DE LOS INMUEBLES PROPIEDAD DEL ESTADO NACIONAL - ESTADO MAYOR GENERAL DE LA ARMADA ARGENTINA UBICADOS DENTRO DEL EJIDO URBANO DE LA MUNICIPALIDAD DE PUERTO DESEADO, PROVINCIA DE SANTA CRUZ, CONFORMEDETERMINADA IDENTIFICACION CATASTRAL.
+
+Sancionada: 2021-05-19 · Boletín Oficial: 2021-06-09 (N° 34674) · InfoLEG id 350785
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2021-06-18 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/350000-354999/350785/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
