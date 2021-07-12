@@ -1,0 +1,2 @@
+Artículo 8° bis.- Créase el Fondo de Reparación COVID-19 que tendrá por objeto el pago de indemnizaciones a las personas humanas que hayan padecido un daño en la salud física, como consecuencia directa de la aplicación de la Vacuna destinada a generar inmunidad adquirida contra la COVID-19 y con el alcance dispuesto en esta ley.
+(Artículo incorporado por art. 3° del Decreto N° 431/2021 B.O. 3/7/2021. Vigencia: a partir del día de su publicación en el BOLETÍN OFICIAL.)
