@@ -1,0 +1,2 @@
+Artículo 8° quinquies.- El Ministerio de Salud de la Nación, con intervención de la Comisión Nacional de Seguridad en Vacunas, establecerá los criterios generales para la determinación de la relación de causalidad sobre la base de la preponderancia de la evidencia, entre la aplicación de la vacuna y el daño denunciado, y aquellos necesarios para la determinación del grado del daño.
+(Artículo incorporado por art. 6° del Decreto N° 431/2021 B.O. 3/7/2021. Vigencia: a partir del día de su publicación en el BOLETÍN OFICIAL.)

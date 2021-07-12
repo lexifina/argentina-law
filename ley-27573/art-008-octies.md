@@ -1,0 +1,2 @@
+Artículo 8° octies.- Prescripción. El reclamo de la indemnización prevista por el artículo 8° quater prescribe a los TRES (3) años. El cómputo del plazo de prescripción comienza a correr a partir de que el daño causado por la Vacuna COVID-19 se conoció o se pudo haber conocido.
+(Artículo incorporado por art. 9° del Decreto N° 431/2021 B.O. 3/7/2021. Vigencia: a partir del día de su publicación en el BOLETÍN OFICIAL.)
