@@ -1,0 +1,8 @@
+EQUIDAD EN LA REPRESENTACIÓN DE LOS GÉNEROS EN LOS SERVICIOS DE COMUNICACIÓN DE LA REPÚBLICA ARGENTINA
+Ley 27635
+Disposiciones.
+El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de
+Ley:
+EQUIDAD EN LA REPRESENTACIÓN DE LOS GÉNEROS EN LOS SERVICIOS DE COMUNICACIÓN DE LA REPÚBLICA ARGENTINA
+CAPÍTULO I
+Disposiciones Generales
