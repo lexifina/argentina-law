@@ -1,0 +1,11 @@
+# DNU 556/2021: CREACION
+
+CREASE EL ENTE NACIONAL DE CONTROL Y GESTION DE LA VIA NAVEGABLE COMO ORGANISMO DESCENTRALIZADO CON AUTARQUIA ADMINISTRATIVA, FUNCIONAL Y ECONOMICO-FINANCIERA, EN EL AMBITO JURISDICCIONAL DEL MINISTERIO DE TRANSPORTE, CON PERSONERIA JURIDICA PROPIA Y CAPACIDAD PARA ACTUAR EN EL AMBITO DEL DERECHO PUBLICO Y PRIVADO.
+
+Sancionada: 2021-08-24 · Boletín Oficial: 2021-08-25 (N° 34732) · InfoLEG id 353351
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2021-08-25 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/350000-354999/353351/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
