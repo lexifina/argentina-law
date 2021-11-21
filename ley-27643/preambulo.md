@@ -1,0 +1,6 @@
+RÉGIMEN PREVISIONAL ESPECIAL PARA OBREROS/AS Y EMPLEADOS/AS DE VIÑAS Y PARA CONTRATISTAS DE VIÑAS
+Ley 27643
+Disposiciones.
+El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de
+Ley:
+RÉGIMEN PREVISIONAL ESPECIAL PARA OBREROS/AS Y EMPLEADOS/AS DE VIÑAS Y PARA CONTRATISTAS DE VIÑAS
