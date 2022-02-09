@@ -205,7 +205,9 @@ TITULO V
 DEL REGIMEN DE CARRERA
 CAPITULO I
 DEL INGRESO
-ARTICULO 49.- Todo ingreso del personal se realiza en el grado y tramo inicial de la categoría escalafonaria del Agrupamiento correspondiente al puesto de trabajo a cubrir.*
+ARTICULO 49.- Todo ingreso del personal se realiza en el grado y tramo inicial de la categoría escalafonaria del Agrupamiento correspondiente al puesto de trabajo a cubrir.
+Cuando el órgano selector estimara condiciones de idoneidad especialmente relevantes, podrá encomendar su incorporación en el grado siguiente al establecido precedentemente.
+(Artículo sustituido por Cláusula Primera del Acta Acuerdo del Decreto N° 2249/2014 B.O. 05/12/2014)
 CAPITULO II
 DE LA PROMOCION
 ARTICULO 50.- PROMOCION DE GRADO
@@ -226,13 +228,17 @@ b) La aprobación de una actividad de capacitación específicamente determinada
 El agente también podrá promover al tramo inmediato superior mientras reviste en un grado comprendido por ese tramo.
 CAPITULO IV
 ASCENSO DE CATEGORIA
-ARTICULO 54.- Se podrá disponer de hasta un TREINTA POR CIENTO (30%) de las vacantes de una categoría para su cobertura mediante el sistema de selección general. A tal efecto, el personal que considere reunidas las condiciones para acceder deberá manifestar por escrito antes del 31 de agosto de cada año su intención de postularse.
-El personal que accediera a una categoría superior de su agrupamiento de conformidad con lo dispuesto en el presente Artículo, continuará con su carrera a partir del grado equivalente al alcanzado en su categoría anterior.
+ARTICULO 54.- Se podrá disponer de hasta un TREINTA POR CIENTO (30%) de las vacantes de una categoría, para su cobertura mediante el sistema de selección general. A tal efecto, el personal que considere reunidas las condiciones para acceder, deberá manifestar por escrito antes del 31 de agosto de cada año su intención de postularse.
+En los procesos que se establezcan como consecuencia de lo establecido en el presente artículo, se valorará específicamente a quienes hayan accedido a tramos más elevados.
+El personal que accediera a una categoría superior de su agrupamiento de conformidad con lo dispuesto en el presente Artículo, continuará con su carrera a partir del grado y tramo equivalente al alcanzado en su categoría anterior.
 A este efecto se considerará grado equivalente de conformidad con el siguiente detalle:
-a) El resultante de reconocer UN (1) grado de la categoría superior, cada DOS (2) grados alcanzados en la categoría anterior, a contar del arado inicial de la categoría a la que asciende, cuando el agente accediera a la categoría inmediata superior a la que revistara al momento de la promoción.
-b) El resultante de reconocer UN (1) grado de a categoría superior, cada TRES (3) grados alcanzados n la categoría anterior, a contar del rado inicial de la categoría a que asciende, cuando el agente accediera a una categoría superior, pero no inmediata a la que revistara al momento de la promoción.
+a) El resultante de reconocer UN (1) grado de la categoría superior, cada DOS (2) grados alcanzados en la categoría anterior, a contar del grado inicial de la categoría a la que asciende, cuando el agente accediera a la categoría inmediata superior a la revistara al momento de la promoción.
+b) El resultante de reconocer UN (1) grado de la categoría superior, cada TRES (3) grados alcanzados en la categoría anterior, a contar del grado inicial de la categoría a que asciende, cuando el agente accediera a una categoría superior, pero no inmediata a la que revistara al momento de la promoción.
 c) En el caso que viniera desarrollando tareas afines con el puesto o función correspondiente a la categoría superior, será ubicado en el grado siguiente al grado que resultara de la aplicación del procedimiento establecido en los incisos a) o b) del presente Artículo.
+Si como consecuencia de la aplicación de los incisos a) b) y/o c) del presente artículo le fuere asignado un grado comprendido por Tramo igual o inferior al que revistara, continuará su carrera en el Tramo correspondiente a dicho grado.
 En todos los casos, si correspondiera, será de aplicación lo dispuesto por el Decreto Nº 5592 del 9 de septiembre de 1968.
+Los créditos de capacitación y las calificaciones no utilizadas para la satisfacción de las exigencias de promoción de grado en la categoría escalafonaria anterior, solo podrán ser reconocidos para la promoción de grado en la nueva categoría, cuando guarden relación de pertinencia con las funciones prestadas en esta última.
+(Artículo sustituido por Cláusula Segunda del Acta Acuerdo del Decreto N° 2249/2014 B.O. 05/12/2014)
 CAPITULO V
 CAMBIO DE AGRUPAMIENTO
 ARTICULO 55- El SERVICIO NACIONAL DE SANIDAD Y CALIDAD AGROALIMENTARIA podrá disponer el cambio de Agrupamiento de los agentes por razones de servicio debidamente fundadas, siempre que no hubiera menoscabo moral y económico y con la previa conformidad de los mismos. Asimismo, el agente podrá solicitar el cambio de Agrupamiento en razón a la educación formal, capacitación o acreditación de competencia laboral específica que hubiera obtenido.
@@ -311,30 +317,14 @@ ARTICULO 79.- El personal percibirá las Asignaciones Básicas de su Categoría 
 4.1 por SERVICIOS CUMPLIDOS
 ARTICULO 80.- Fíjase el valor de UNA (1) Unidad Retributiva en la suma de PESOS TRES CON TREINTA CENTAVOS ($ 3,30).
 ARTICULO 81.- Establécese como Asignación Básica de Categoría, un monto resultante del producto del valor de una Unidad Retributiva por la cantidad de Unidades Retributivas consignadas según el siguiente detalle:
-Categoría Profesional Operativo
-621 unidades retributivas.
-Categoría Profesional Administrativo
-621 unidades retributivas.
-Categoría Técnico Operativo
-483 unidades retributivas.
-Categoría Técnico Administrativo
-483 unidades retributivas.
-Categoría Asistente Técnico Operativo
-431 unidades retributivas.
-Categoría Administrativo
-431 unidades retributivas.
-Categoría Servicios
-345 unidades retributivas.
-ARTICULO 82.- Fíjase el Adicional de GRADO en la suma resultante de multiplicar el valor de la Unidad Retributiva por la cantidad de Unidades Retributivas que se detallan a continuación.
-ARTICULO 83.- Fíjase el Adicional de TRAMO en la suma resultante de aplicar a la Asignación Básica de la Categoría del agente, el porcentaje que se detalla a continuación, multiplicado por el valor de la Unidad Retributiva:
-TRAMO
-PORCENTAJE
-General
-CERO (0)
-Principal
-QUINCE (15)
-Superior
-TREINTA (30)
+ASIGNACIÓN BÁSICA DE LA CATEGORÍA
+(Artículo sustituido por Cláusula Cuarta del Acta Acuerdo del Decreto N° 53/2022 B.O. 31/01/2022. Vigencia: a partir del 1°/11/2021)
+ARTICULO 82.- Fíjase el Adicional de GRADO en la suma resultante de multiplicar el valor de la Unidad Retributiva por la cantidad de Unidades Retributivas que se detallan a continuación:
+(Artículo sustituido por Cláusula Cuarta del Acta Acuerdo del Decreto N° 344/2019 B.O. 10/05/2019. Vigencia: a partir del 1 de enero de 2019)
+ARTICULO 83.- Fíjase el Adicional de Tramo para los Tramos Principal y Superior de cada Categoría en la suma resultante de multiplicar el valor de la Unidad Retributiva por la cantidad de unidades retributivas que se detallan en el siguiente cuadro:
+ADICIONAL DE TRAMO
+(UNIDADES RETRIBUTIVAS)
+(Artículo sustituido por Cláusula Tercera del Acta Acuerdo del Decreto N° 344/2019 B.O. 10/05/2019. Vigencia: a partir del 1 de enero de 2019)
 ARTICULO 84.- El Suplemento por FUNCION DIRECTIVA será percibido por los agentes que hubieran sido seleccionados de conformidad con lo establecido en el Artículo 62 del presente Convenio, a partir del día de la toma de posesión del cargo o función respectiva y hasta la finalización del término fijado en el Artículo 43 del presente o del día en que se produjera el cese del ejercicio de dicho cargo o función como consecuencia de la aplicación del tercer párrafo del Artículo 21 del Convenio Colectivo de Trabajo General.
 Fíjase el Suplemento por FUNCION DIRECTIVA en la suma resultante de multiplicar el valor de la Unidad Retributiva por la cantidad de Unidades Retributivas que se indican a continuación.
 NIVEL
@@ -365,8 +355,10 @@ El suplemento por FUNCION ESPECIFICA consistirá en una suma comprendida entre e
 Será percibida por el agente en el que recaiga la resolución respectiva, en la que deberá constar el lapso en el que se mantendrá el porcentaje asignado. Vencido ese lapso, ese porcentaje podrá ser objeto de modificación o supresión de conformidad con la ponderación fundada de las razones que motivaran su establecimiento.
 ARTICULO 88.- El Suplemento por ZONA consistirá en una suma equivalente al porcentaje a aplicar a la Asignación Básica de la Categoría de revista del agente, según la región geográfica en la que tenga su asiento habitual definido éste en los términos establecidos en el Artículo 45 del Convenio Colectivo de Trabajo General.
 ARTICULO 89.- Los suplementos establecidos de conformidad con el presente serán percibidos mientras se mantengan las causales que motivaran su percepción y se constatará la prestación del servicio efectivo correspondiente.
-ARTICULO 90.- Son incompatibles la percepción del: Suplemento por FUNCION DIRECTIVA o por FUNCION DE JEFATURA con el Suplemento por FUNCION ESPECIFICA.
-ARTICULO 91.- Los adicionales y suplementos establecidos en los Artículos precedentes tendrán carácter de remunerativos, con excepción de los establecidos en los puntos 3.1 y 3.2 del Artículo 79 del presente Convenio.
+ARTICULO 90.- Es incompatible la percepción del Suplemento por FUNCION DIRECTIVA con el Suplemento por FUNCION ESPECIFICA.
+(Artículo sustituido por Cláusula Tercera del Acta Acuerdo del Decreto N° 2249/2014 B.O. 05/12/2014)
+ARTICULO 91.- Los Adicionales y Suplementos establecidos en el presente Convenio tienen carácter remunerativo.
+(Artículo sustituido por Cláusula Quinta del Acta Acuerdo del Decreto N° 344/2019 B.O. 10/05/2019. Vigencia: a partir del 1 de enero de 2019)
 ARTICULO 92.- BONIFICACION POR SERVICIOS CUMPLIDOS – Consistirá en el pago de un monto no remunerativo, al agente que se acogiera al beneficio provisional, equivalente al quíntuplo de la Asignación Básica de la Categoría que, revistando bajo el régimen de estabilidad, haya prestado servicios en el SERVICIO NACIONAL DE SANIDAD Y CALIDAD AGROALIMENTARIA durante los últimos VEINTE (20) años.
 A tales efectos, se considerarán válidos los años de prestación de servicios que los agentes hayan cumplido en los distintos organismos y/o dependencias que con el tiempo se hayan integrado en la conformación del actual SERVICIO NACIONAL DE SANIDAD Y CALIDAD AGROALIMENTARIA.
 CAPITULO I
@@ -442,16 +434,35 @@ g).- Para la asignación de grado en la categoría Servicios se procederá de la
 h) Por esta única vez, y a este solo efecto, el agente será asignado en el tramo más avanzado que correspondiera al grado que resultara de la aplicación del presente artículo.
 i) En los casos que correspondiera será de aplicación lo establecido en el Artículo 52 del presente Convenio.
 j) Por única vez, y a este solo efecto, será asignado en el grado inmediatamente siguiente al que le correspondiere por aplicación de los criterios establecidos en el presente Artículo, a todos los agentes no profesionales que al momento el reencasillamiento posean un título terciario oficialmente reconocido y que resulten afines a las tareas que desempeñan o fueran egresados como perito clasificador de cereales, oleaginosos y legumbres de institutos de enseñanza y/o ex-Escuelas reconocidas por el SERVICIO NACIONAL DE SANIDAD Y CALIDAD AGROALIMENTARIA.
-ARTICULO 111.- Las partes acuerdan un plazo de CIENTO OCHENTA (180) días hábiles contados a partir de la vigencia del presente convenio, para establecer las delimitaciones de las zonas geográficas y los coeficientes respectivos para el pago del Suplemento establecido por el Artículo 88 del presente Convenio.
-Hasta tanto se instrumente dicha delimitación y los coeficientes respectivos, se mantendrán los montos actualmente percibidos por los agentes y el régimen vigente en el escalafón reemplazado por el presente.
+ARTICULO 111.- Hasta tanto se disponga un régimen uniforme para toda la Administración Pública Nacional que regule ios alcances del Suplemento por Zona será de aplicación el régimen vigente para el personal del Sistema Nacional de Empleo Público -SINEP - (homologado por Decreto N° 2098/08. -aplicación del Decreto N° 993/91 (t.o. Resolución N° 299/95), Título VI, Añ.70 y Anexo 3 -), conforme lo establecido por el Artículo 88 del presente Convenio.
+(Artículo sustituido por Cláusula Sexta del Acta Acuerdo del Decreto N° 53/2022 B.O. 31/01/2022. Vigencia: a partir del 1°/11/2021)
 ARTICULO 112.- Hasta tanto se establezca el Nomenclador para el pago del Suplemento por FUNCION ESPECIFICA, se mantendrán el régimen y los montos actualmente percibidos por los agentes a la fecha de entrada en vigencia del presente convenio.
 ARTICULO 113.- Hasta tanto se establezcan los nuevos regímenes de selección y evaluación de desempeño, son aplicables al personal los vigentes al momento de homologación del presente convenio.
 Las calificaciones de desempeño del ejercicio 2006 obtenidas de conformidad con lo establecido en el párrafo precedente, serán de aplicación para la promoción de grado prescripta en el presente convenio.
 ARTICULO 114.- Los créditos de capacitación obtenidos por los agentes hasta el momento en que entrara en vigencia el presente Convenio no aplicados para la promoción de grado bajo el régimen de carrera suplantado por el presente, podrán ser reconocidos para la promoción de grado y/o tramo, según corresponda, en la medida que sean pertinentes y ajustados al régimen de capacitación que se establezca de conformidad con el Título VII del presente acuerdo.
+ARTICULO 114 BIS.- El trabajador que por al menos TRES (3) ejercicios presupuestarios se desempeñara como personal no permanente, ya sea como personal incorporado a Plantas Transitorias con designación a término, personal con designaciones transitorias vigentes o personal contratado bajo el régimen del Artículo 9o del Anexo a la Ley 25.164 y sus normas reglamentarias, al momento de su inscripción en un proceso de selección, prestando servicios equivalentes equiparados a la misma categoría, como superiores equiparados a una categoría inmediata superior a las del cargo para el que se postula, al momento de su incorporación en el presente régimen de carrera se le asignará UN (1) grado escalafonario por cada TREINTA y SEIS (36) meses de experiencia laboral en tareas análogas o equivalentes al cargo concursado, acreditada por el postulante en su contrato o designación transitoria y en base a la certificación actualizada ai momento de la designación; con más lo resultante de la aplicación del inciso c) del artículo 54 del presente, si el órgano selector lo propone de verificarse el supuesto respectivo.
+A los efectos previstos por el párrafo precedente, será de aplicación para el postulante que se hubiera desempeñado como personal no permanente mediante contratos designaciones a término en plantas transitorias o designaciones transitorias ai momento de su inscripción en un proceso de selección, en otros regímenes comprendidos en el ámbito del Convenio Colectivo de Trabajo General para la Administración Pública Nacional, homologado por el Decreto N° 214/06 y modificatorios. En estos supuestos, la experiencia laboral acreditada será la acumulada durante las prestaciones en sus respectivos regímenes, siempre que las calificaciones por su desempeño en tal carácter no fueran inferiores a lo establecido en el inciso b) del artículo 50 del presente.
+La ponderación del grado a asignar en los supuestos precedentes, será efectuada por el máximo responsable de las acciones de personal o su superior, previa intervención de la OFICINA NACIONAL DE EMPLEO PUBLICO de la SECRETARIA DE GESTION Y EMPLEO PUBLICO, en base a la certificación actualizada al momento de su designación y de las constancias acreditadas por el postulante a los efectos del concurso conforme a lo establecido en el artículo 93 del presente Convenio y lo establecido en la reglamentación en el capítulo De las Etapas del Proceso de Selección, con más la propuesta que en su caso efectuara el órgano selector.
+(Artículo sustituido por Cláusula Primera del Acta Acuerdo del Decreto N° 53/2022 B.O. 31/01/2022. Vigencia: a partir del 1°/11/2021)
+ARTICULO 114 TER.- Por única vez y hasta el 31 de diciembre del año 2023, el personal planta permanente comprendido en el presente convenio colectivo de trabajo sectorial que reuniera los requisitos para el acceso a una categoría superior; podrá solicitar su reubicación manifestando por escrito su intención antes del 31 de diciembre de cada año, conforme al régimen de valoración para la promoción por evaluación y mérito que el Estado Empleador establezca, previa consulta a las Entidades Sindicales en el ámbito de la CO.P.I.C.
+El Estado empleador, sólo en el supuesto de existir necesidades de servicios correspondientes a dichas categorías superiores, podrá disponer el cambio de la categoría escalafonaria, mediante la conversión del cargo siempre que se / contara con los créditos presupuestarios correspondientes.
+En todos ios casos se valorará a quienes hayan accedido a los grados más altos.
+A los efectos de establecer el grado equivalente, se reconocerá lo establecido en el Artículo 54 incisos a), b) y c) del presente convenio colectivo. En todos los casos, si correspondiera, será de aplicación lo dispuesto por el Decreto N° 5.592 del 9 de septiembre de 1968
+Los créditos de capacitación y las calificaciones no utilizadas para la satisfacción de las exigencias de promoción de grado en la categoría anterior solo podrán ser reconocidos para la promoción de grado en la nueva categoría cuando guarde relación de pertinencia con las funciones prestadas en esta última.
+No podrán solicitarse ni tramitarse procesos que den lugar a excepciones a los requisitos establecidos para la categoría que se pretende acceder, ni respecto del procedimiento que establezca el Estado Empleador
+(Artículo sustituido por Cláusula Segunda del Acta Acuerdo del Decreto N° 53/2022 B.O. 31/01/2022. Vigencia: a partir del 1°/11/2021)
 CAPITULO II
 EQUIPARACION DEL PERSONAL NO PERMANENTE
-AF3TICULO 115.- El personal actualmente contratado o designado bajo alguna de las modalidades establecidas en el Artículo 9º del Anexo a la Ley Nº 25.164, será equiparado en la categoría y agrupamiento correspondiente al objeto de su contratación. Será equiparado al adicional de grado que resultare de dividir la experiencia laboral acumulada en meses por TREINTA Y SEIS (36), contado a partir del grado inicial del tramo general.
+ARTICULO 115.- El personal actualmente contratado o designado bajo alguna de las modalidades establecidas en el Artículo 9º del Anexo a la Ley Nº 25.164, será equiparado en la categoría y agrupamiento correspondiente al objeto de su contratación. Será equiparado al adicional de grado que resultare de dividir la experiencia laboral acumulada en meses por TREINTA Y SEIS (36), contado a partir del grado inicial del tramo general.
 Para establecer la experiencia laboral respectiva del agente, se computarán los años de servicios prestados en Organismos del Gobierno Nacional, Provincial, Municipal y Organismos o Entes Públicos, incluso los ad-honorem.
+ARTICULO 116.- Sin menoscabo de lo expresado en los artículos 60 y 62 del presente Convenio Sectorial, establécese con carácter excepcional y transitorio, hasta el 31 de diciembre de 2023, como otro Tipo de convocatoria, ia Convocatoria Interna. En la misma podrá participar el personal que revista como personal permanente y no permanente, según los artículos 8o y 9° de la Ley N° 25.164, perteneciente ai SERVICIO NACIONAL DE SANIDAD Y CALIDAD AGROALIMENTARIA.
+(Artículo incorporado por Cláusula Tercera del Acta Acuerdo del Decreto N° 53/2022 B.O. 31/01/2022. Vigencia: a partir del 1°/11/2021)
+ARTICULO 117.- En las Convocatorias Internas mencionadas precedentemente, al momento de asignarse los cargos vacantes, se podrá establecer como requisito de admisión una determinada experiencia laboral acreditable, la cual será definida mediante reglamentación. A tal efecto se computarán los años de servicio prestados en la Administración Pública Nacional.
+(Artículo incorporado por Cláusula Tercera del Acta Acuerdo del Decreto N° 53/2022 B.O. 31/01/2022. Vigencia: a partir del 1°/11/2021)
+ARTICULO 118.- Será de aplicación lo dispuesto en el segundo párrafo del artículo 49° al personal designado mediante procesos de Convocatoria Interna, siempre que acreditará la prestación de servicios efectivos en el Organismo por no menos de treinta y seis (36) meses de manera consecutiva y no hubiera sido designado con excepción a los requisitos de acceso de la correspondiente Categoría.
+(Artículo incorporado por Cláusula Tercera del Acta Acuerdo del Decreto N° 53/2022 B.O. 31/01/2022. Vigencia: a partir del 1°/11/2021)
+ARTICULO 119.-La vigencia de la medida adoptada por los artículos 116 y 117 se encontrará en concordancia con lo dispuesto en el artículo 161 del Convenio Colectivo de Trabajo General para la Administración Pública Nacional, homologado por el Decreto N° 214/2006.
+(Artículo incorporado por Cláusula Tercera del Acta Acuerdo del Decreto N° 53/2022 B.O. 31/01/2022. Vigencia: a partir del 1°/11/2021)
 CONGRESO DE LA NACION
 Resolución
 Declárase la validez del Decreto Nº 40 del 25 de enero de 2007.
@@ -477,3 +488,7 @@ Artículo 1º — Declarar la validez del Decreto del PEN Nº 40 de fecha 25 de 
 Art. 2º — Comuníquese al Poder Ejecutivo nacional."
 Saludo a usted muy atentamente.
 JULIO CESAR C. COBOS. — Juan José Canals.
+Antecedentes Normativos:
+- Artículo 81 sustituido por Cláusula Segunda del Acta Acuerdo del Decreto N° 344/2019 B.O. 10/05/2019. Vigencia: a partir del 1 de enero de 2019;
+- Artículo 114 BIS incorporado por Cláusula Cuarta del Acta Acuerdo del Decreto N° 2249/2014 B.O. 05/12/2014;
+- Artículo 114 TER incorporado por Cláusula Cuarta del Acta Acuerdo del Decreto N° 2249/2014 B.O. 05/12/2014.
