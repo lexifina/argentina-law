@@ -7,5 +7,6 @@ Sancionada: 2014-12-03 · Boletín Oficial: 2015-01-08 (N° 33045) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2015-01-17 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/240000-244999/240495/norma.htm> |
+| texto actualizado (InfoLEG) | 2022-11-13 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/240000-244999/240495/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
