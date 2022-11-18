@@ -1,0 +1,11 @@
+# Ley 27.693: DISPOSICIONES
+
+EXTIENDASE HASTA EL 31 DE DICIEMBRE DE 2072 LA VIGENCIA DE LAS ASIGNACIONES ESPECIFICAS PREVISTAS EN LOS INCISOS B), E) E I) DEL ARTICULO 4° DE LA LEY 27.432. PRORROGASE HASTA EL 31 DE DICIEMBRE DE 2072 INCLUSIVE LA VIGENCIA DEL GRAVAMEN A LOS PREMIOS DE DETERMINADOS JUEGOS DE SORTEOS Y CONCURSOS DEPORTIVOS CREADO POR LA LEY 20.630 Y SUS MODIFICACIONES.
+
+Sancionada: 2022-10-27 · Boletín Oficial: 2022-11-09 (N° 35043) · InfoLEG id 374464
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2022-11-18 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/370000-374999/374464/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
