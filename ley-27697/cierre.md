@@ -1,0 +1,5 @@
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS NUEVE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTIDÓS.
+REGISTRADO BAJO EL N° 27697
+CLAUDIA LEDESMA ABDALA DE ZAMORA - CECILIA MOREAU - Marcelo Jorge Fuentes - Eduardo Cergnul
+NOTA: El/los Anexo/s que integra/n este(a) Ley se publican en la edición web del BORA -www.boletinoficial.gob.ar-
+e. 30/11/2022 N° 98147/22 v. 30/11/2022
