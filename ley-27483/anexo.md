@@ -3,144 +3,230 @@ TRADUCCIÓN
 CONVENIO PARA LA PROTECCION DE LAS PERSONAS CON RESPECTO AL TRATAMIENTO AUTOMATIZADO DE DATOS DE CARACTER PERSONAL
 Estrasburgo, 28.1.1981
 Texto
-Los Estados miembros del Consejo de Europa, signatarios del presente Convenio,
+Los Estados miembros del Consejo de Europa y los demás signatarios del presente, (Párrafo sustituido por art. 1° inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
 Considerando que el fin del Consejo de Europa es llevar a cabo una unión más íntima entre sus miembros, basada en el respeto particularmente de la preeminencia del derecho así como de los derechos humanos y de las libertades fundamentales;
-Considerando que es deseable ampliar la protección de los derechos y de las libertades fundamentales de cada uno, concretamente el derecho al respeto de la vida privada, teniendo en cuenta la intensificación de la circulación a través de las fronteras de los datos de carácter personal que son objeto de tratamientos automatizados;
-Reafirmando al mismo tiempo su compromiso en favor de la libertad de información sin tener en cuenta las fronteras;
-Reconociendo la necesidad de conciliar los valores fundamentales del respeto a la vida privada y de la libre circulación de la información entre los pueblos;
+Considerando que resulta necesario asegurar la dignidad humana y la protección de los derechos humanos y libertades fundamentales de cada persona y, dada la diversificación, intensificación y globalización del tratamiento de datos y los flujos de datos personales, la autonomía personal basada en el derecho de una persona a controlar sus datos personales y el tratamiento de tales datos; (Párrafo sustituido por art. 1° inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
+Recordando que el derecho a la protección de datos personales debe tenerse en cuenta con respecto a su rol en la sociedad y que debe reconciliarse con otros derechos humanos y libertades fundamentales, incluida la libertad de expresión;(Párrafo sustituido por art. 1° inciso 3) de la Ley N° 27.699 B.O. 30/11/2022)
+Considerando que el presente Convenio permite que se tome en cuenta, en la implementación de las normas allí establecidas, el principio del derecho de acceso a documentos oficiales;(Párrafo incorporado por art. 1° inciso 4) de la Ley N° 27.699 B.O. 30/11/2022)
+Reconociendo la necesidad de promover a nivel mundial los valores fundamentales de respeto de la privacidad y protección de los datos personales, contribuyendo así al libre flujo de información entre las personas;(Párrafo sustituido por art. 1° inciso 5) de la Ley N° 27.699 B.O. 30/11/2022)
+Reconociendo el interés de un refuerzo de la cooperación internacional entre las Partes del Convenio,(Párrafo incorporado por art. 1° inciso 5) de la Ley N° 27.699 B.O. 30/11/2022)
 Convienen en lo siguiente:
 Capitulo I - Disposiciones generales
 Artículo 1. Objeto y fin
-El fin del presente Convenio es garantizar, en el territorio de cada Parte, a cualquier persona física sean cuales fueren su nacionalidad o su residencia, el respeto de sus derechos y libertades fundamentales, concretamente su derecho a la vida privada, con respecto al tratamiento automatizado de los datos de carácter personal correspondientes a dicha persona («protección de datos»).
+La finalidad del Convenio consiste en proteger a cada persona, cualquiera sea su nacionalidad o residencia, con respecto al tratamiento de sus datos personales, contribuyendo así al respeto de sus derechos humanos y libertades fundamentales y, en particular, el derecho a la privacidad.
+(Artículo sustituido por art. 2 de la Ley N° 27.699 B.O. 30/11/2022)
 Artículo 2. Definiciones
 A los efectos del presente Convenio:
 a « datos de carácter personal» significa cualquier información relativa a una persona física identificada o identifícable («persona concernida»);
-b « fichero automatizado» significa cualquier'COhjunto de informaciones que sea objeto de un tratamiento automatizado; íx
-c por «tratamiento automatizado» se entiende las operaciones que a continuación sé. indican efectuadas en su totalidad o en parte con ayuda de procedimientos automatizados: Registro de datos, aplicación a esos datos de operaciones lógicas aritméticas, su modificación, borrado, extracción o difusión;
-d autoridad «controladora del fichero» significa la persona física o jurídica, la autoridad pública, el servicio o cualquier otro organismo que sea competente con arreglo a la ley nacional para decidir cuál será la finalidad del fichero automatizado, cuáles categorías de datos de carácter personal deberán registrarse y cuáles operaciones se les aplicarán.
+b. 'tratamiento de datos' significa cualquier operación o conjunto de operaciones que se realice con respecto a datos personales, como su recolección, almacenamiento, preservación, modificación, recuperación, divulgación, acceso, eliminación o destrucción, o la realización de operaciones lógicas y/o aritméticas respecto de ellos; (Inciso sustituido por art. 3 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
+c. cuando no se emplee el tratamiento automatizado, 'tratamiento de datos significa una operación o conjunto de operaciones realizadas con respecto a datos personales dentro de un conjunto estructurado de los datos que son accessibles o recuperables de acuerdo con criterios específicos; (Inciso sustituido por art. 3 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
+d 'responsable del tratamiento' significa la persona física o jurídica, autoridad pública, servicio, organismo u otro órgano que, de forma individual o conjunta, tenga facultades decisorias con respecto al tratamiento de datos; (Inciso sustituido por art. 3 inciso 3) de la Ley N° 27.699 B.O. 30/11/2022)
+e. ’receptor' significa una persona física o jurídica, autoridad pública, servicio, organismo o cualquier otro órgano al que se divulguen o brinden datos; (Inciso incorporado por art. 3 inciso 4) de la Ley N° 27.699 B.O. 30/11/2022)
+f. 'encargado del tratamiento* significa una persona física o jurídica, autoridad pública, servicio, organismo o cualquier otro órgano que dé tratamiento a datos personales en nombre del responsable del tratamiento". (Inciso incorporado por art. 3 inciso 4) de la Ley N° 27.699 B.O. 30/11/2022)
 Artículo 3- Campos de aplicación
-1. Partes se comprometen a aplicar el presente Convenio a los ficheros y a los tratamientos automatizados de datos de carácter personal en los sectores público y privado.
-2. Cualquier Estado podrá en el momento de la firma o al depositar su instrumento de ratificación, aceptación, aprobación o adhesión, o en cualquier otro momento ulterior- hacer saber mediante declaración dirigida al Secretario general del Consejo de Europa:
-a Que no aplicará el presente Convenio a determinadas categorías de ficheros automáticos de datos de carácter personal, una lista de las cuales quedará depositada. No deberá sin embargo incluir en esa lista categorías de ficheros automatizados sometidas, con arreglo a su derecho interno, a disposiciones de protección de datos. Deberá, por tanto, modificar dicha lista mediante una nueva declaración cuando estén sometidas a su régimen de protección de datos categorías suplementarias de ficheros automatizados de datos de carácter personal;
-b que aplicará el presente Convenio, asimismo, a informaciones relativas a agrupaciones, asociaciones, fundaciones, sociedades, compañías o cualquier otro organismo compuesto directa o indirectamente de personas físicas, tengan o no personalidad jurídica;
-c que aplicará el presente Convenio, asimismo, a los ficheros de datos de carácter personal que no sean objeto de tratamientos automatizados.
-3. Cualquier Estado que haya ampliado el campo de aplicación del presente Convenio mediante una de las declaraciones a que se refieren los apartados 2, b) o c), que anteceden podrá, en dicha declaración, indicar que las ampliaciones solamente se aplicarán a determinadas categorías de ficheros de carácter personal cuya lista quedará depositada.
-4. Cualquier parte que haya excluido determinadas categorías de ficheros automatizados de datos de carácter personal mediante la declaración prevista en el apartado 2, a), anterior no podrá pretender que una Parte que no las haya excluido aplique el presente Convenio a dichas categorías.
-5. Igualmente, una Parte que no haya procedido a una u otra de las ampliaciones previstas en los párrafos 2, b) y c), del presente artículo no podrá pretender que se aplique el presente Convenio en esos puntos con respecto a una parte que haya procedido a dichas aplicaciones.
-6. Las declaraciones previstas en el párrafo 2 del presente artículo tendrán efecto en el momento de la entrada en vigor del Convenio con respecto al Estado que las haya formulado, si dicho Estado las ha hecho en el momento de la firma o del depósito de su instrumento de ratificación, aceptación, aprobación o adhesión, o tres meses después de su recepción por el Secretario general del Consejo de Europa si se han formulado en un momento ulterior. Dichas declaraciones podrán retirarse en su totalidad o en parte mediante notificación dirigida al Secretario general del Consejo de Europa. La retirada tendrá efecto tres meses después de la fecha de recepción de dicha notificación.
-Capitulo II - Principios básicos para la protección de datos
+1. Cada Parte se obliga a aplicar el presente Convenio al tratamiento de datos sujeto a su jurisdicción en los sectores público y privado, garantizando así el derecho de toda persona a la protección de sus datos personales. (Inciso sustituido por art. 4 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
+2. El presente Convenio no se aplicará al tratamiento de datos realizado por una persona en el marco de actividades estrictamente personales o domésticas. (Inciso sustituido por art. 4 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
+(Incisos 3 a 6 derogados por art. 4 inciso 3) de la Ley N° 27.699 B.O. 30/11/2022)
+Capítulo II - Principios básicos para la protección de datos personales (Título sustituido por art. 5 de la Ley N° 27.699 B.O. 30/11/2022)
 Artículo 4 - Compromisos de las Partes
-1. Cada Parte tomará, en su derecho intemo, las medidas necesarias para que sean efectivos los principios básicos para la protección de datos enunciados en el presente capítulo.
-2. Dichas medidas deberán adoptarse a más tardar en el momento de la entrada en vigor del presente Convenio con respecto a dicha Parte.
-Artículo 5. Calidad de los datos
-Los datos de carácter personal que sean objeto de un tratamiento automatizado:
-a Se obtendrán y tratarán leal y legítimamente;
-b se registrarán para finalidades determinadas y legítimas, y no se utilizarán de una forma incompatible con dichas finalidades;
-c serán adecuados, pertinentes y no excesivos en relación con las finalidades para las cuales se hayan registrado;
-d serán exactos y si fuera necesario puestos al día;
-e se conservarán bajo una forma que permita la identificación de las personas concernidas durante un período de tiempo que no exceda del necesario para las finalidades para las cuales se hayan registrado.
+1.Cada Parte tomará las medidas necesarias en su ordenamiento jurídico para dar efecto a las disposiciones del presente Convenio y asegurar su efectiva aplicación. (Inciso sustituido por art. 6 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
+2. Estas medidas serán adoptadas por cada Parte y deberán encontrarse vigentes a más tardar en la fecha de ratificación o adhesión al presente Convenio. (Inciso sustituido por art. 6 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
+3. Cada Parte se obliga a:
+a. permitir que el Comité del Convenio previsto en el Capítulo VI evalúe la efectividad de las medidas que ha adoptado respecto de su ordenamiento jurídico a fin de dar efecto a las disposiciones del presente Convenio; y
+b. contribuir activamente a este proceso de evaluación. (Inciso incorporado por art. 6 inciso 3) de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 5 - Legitimidad del tratamiento de datos y calidad de los datos (Título sustituido por art. 7 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
+1. El tratamiento de datos será proporcional al fin legítimo que se persigue y reflejará en todas las etapas del tratamiento un equilibrio justo entre todos los intereses involucrados, ya sean públicos o privados, y los derechos y libertades pertinentes.
+2. Cada Parte dispondrá que el tratamiento de datos pueda realizarse sobre la base del consentimiento voluntario, específico, informado e inequívoco del titular de los datos o de otro modo legítimo establecido por la ley.
+3. Los datos personales sometidos a tratamiento serán tratados de forma legal.
+4. Los datos personales sometidos a procesamiento deberán:
+a. ser procesados de manera justa y transparente;
+b. ser recabados con fines expresos, específicos y legítimos y no ser tratados de un modo incompatible con esos fines; estableciéndose que todo tratamiento para archivo con fines de interés público, de investigación científica o histórica o estadísticos es compatible con esos fines, con sujeción a las protecciones correspondientes;
+c. ser adecuados, pertinentes y no excesivos en relación con los fines para los que son tratados;
+d. ser precisos y, de ser necesario, mantenerse actualizados;
+e. ser preservados de un modo que permita la identificación de los titulares de los datos durante un plazo que no exceda el necesario a los fines para ¡os que dichos datos fueron tratados.
+(Artículo sustituido por art. 7 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
 Artículo 6. Categorías particulares de datos
-Los datos de carácter personal que revelen el origen racial, las opiniones políticas, las convicciones religiosas u otras convicciones, así como los datos de carácter personal relativos a la salud o a la vida sexual, no podrán tratarse automáticamente a menos que el derecho intemo prevea garantías apropiadas. La misma norma regirá en el caso de datos de carácter personal referentes a condenas penales.
+1. El tratamiento de:
+-datos genéticos;
+-datos personales relativos a delitos, procesos y condenas penales y medidas de seguridad relacionadas;
+-datos biométricos que identifiquen de manera exclusiva a una persona;
+-datos personales para la información que se divulgue relativa a origen racial o étnico, opinión política, afiliación a gremios, creencias religiosas o de otra índole, salud o vida sexual;
+solo se permitirá cuando la ley establezca salvaguardas adecuadas que complementen las previstas en el presente Convenio.
+2. Dichas salvaguardas brindarán protección contra ios riesgos que el tratamiento de datos sensible pueda generar para los intereses, derecnos y libertades fundamentales del titular de los datos, especialmente el riesgo de discriminación.
+(Artículo sustituido por art. 8 de la Ley N° 27.699 B.O. 30/11/2022)
 Artículo 7. Seguridad de los datos
-Se tomarán medidas de seguridad apropiadas para la protección de datos de carácter personal registrados en ficheros automatizados contra la destrucción accidental o no autorizada, o la pérdida accidental, así como contra el acceso, la modificación o la difusión no autorizados.
-Artículo 8. Garantías complementarias para la persona concernida
-Cualquier persona deberá poder:
-a Conocer la existencia de un fichero automatizado de datos de carácter personal, sus finalidades principales, así como la identidad y la residencia habitual o el establecimiento principal de la autoridad controladora del fichero;
-b obtener a intervalos razonables y sin demora o gastos excesivos la confirmación de la existencia o no en el fichero automatizado de datos de carácter personal que conciernan a dicha persona, así como la comunicación de dichos datos en forma inteligible;
-c obtener, llegado el caso, la rectificación de dichos datos o el borrado de los mismos, cuando se hayan tratado con infracción de las disposiciones del derecho interno que hagan efectivos los principios básicos enunciados en los artículos 5 y 6 del presente Convenio;
-d disponer de un recurso si no se ha atendido a una petición de confirmación o, si así fuere el caso, de comunicación, de ratificación o de borrado, a que se refieren los párrafos b) y c) del presente artículo.
-Artículo 9. Excepción y restricciones
-1. No se admitirá excepción alguna en las disposiciones de los artículo 5, 6 y 8 del presente Convenio, salvo que sea dentro de los límites que se definen en el presente artículo.
-2. Será posible una excepción en las disposiciones de los artículos 5, 6 y 8 del presente Convenio cuando tal excepción, prevista por la ley de la Parte, constituya una medida necesaria en una sociedad democrática:
-a Para la protección de la seguridad del Estado, de la seguridad pública, para los intereses monetarios del Estado o para la represión de infracciones penales;
-b para la protección de la persona concernida y de los derechos y libertades de otras personas.
-3. Podrán preverse por la ley restricciones en el ejercicio de los derechos a que se refieren los párrafos b), c) y d) del artículo 8 para los ficheros automatizados de datos de carácter personal que se utilicen con fines estadísticos o de investigación científica, cuando no existan manifiestamente riesgos de atentado a la vida privada de las personas concernidas.
-Artículo 10. Sanciones y recursos
-Cada Parte se compromete a establecer sanciones y recursos convenientes contra las infracciones de las disposiciones de derecho intemo que hagan efectivos los principios básicos para la protección de datos enunciados en el presente capítulo.
-Artículo 11. Protección más amplia
+1. Cada Parte dispondrá que el responsable del tratamiento y, cuando corresponda, el encargado del tratamiento adopten medidas de seguridad adecuadas contra riesgos como los de acceso accidental o no autorizado a lo datos, destrucción, pérdida, uso, modificación o divulgación de los mismos.
+2. Cada Parte dispondrá que el responsable de los datos, sin demora, notifique como mínimo a la autoridad de supervisión competente según se define en el Artículo 15 de este Convenio respecto de toda filtración de datos que pueda interferir de forma grave con los derechos y libertades fundamentales de los titulares de datos.
+(Artículo sustituido por art. 9 de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 8 - Transparencia del tratamiento
+1. Cada Parte dispondrá que el encargado del tratamiento informe a los titulares de datos sobre:
+a. su identidad y residencia habitual o establecimiento;
+b. los fundamentos legales y los propósitos del tratamiento a realizarse;
+c. las categorías de los datos personales tratados;
+d. los destinatarios o las categorías de destinatarios de los datos personales, si los hubiere; y
+e. las formas de ejercer los derechos establecidos en el Articulo 9, así como cualquier otra información adicional necesaria con el fin de asegurar el tratamiento justo y transparente de los datos personales.
+2. El párrafo 1 no será aplicable cuando el titular de datos ya posea la información correspondiente.
+3. Si los datos personales no fueren recopilados de los titulares de datos y el tratamiento estuviere establecido especialmente por la ley o proporcionar dicha información fuere imposible o implicare esfuerzos desmedidos, el responsable del tratamiento no estará obligado a proporcionar dicha información.
+(Artículo incorporado por art. 10 de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 9 - Derechos del titular de datos (Título sustituido por art. 11 de la Ley N° 27.699 B.O. 30/11/2022)
+1. Cada persona tendrá derecho a:
+a. no estar sujeto a una decisión que lo afecte significativamente sobre la base exclusiva de un tratamiento automatizado de datos sin considerar sus opiniones;
+b. obtener, cuando así lo solicitare, en intervalos razonables y sin demora o gastos excesivos, confirmación del tratamiento de los datos personales relacionados con su persona, la comunicación en forma inteligible de los datos tratados, toda la información disponible sobre su origen, el periodo de conservación, así como cualquier otra información que el responsable del tratamiento deba proporcionar con el fin de asegurar la transparencia del tratamiento conforme al Articulo 8, párrafo 1;
+c. obtener, cuando así lo solicitare, conocimiento del razonamiento subyacente al tratamiento de datos cuando los resultados de dicm tratamiento se le aplicaren;
+d. oponerse en cualquier momento, por fundamentos relacionados con su situación, al tratamiento de datos personales que lo o la involucren, salvo si el responsable del tratamiento demostrará fundamentos legítimos para el tratamiento superiores a sus intereses o derechos y libertades fundamentales;
+e. obtener, cuando así lo solicitare, exento de costos y sin demoras excesivas, la rectificación o eliminación, según sea el caso, de dichos datos si estos estuviesen siendo o hubieren sido tratados en forma contraria a las disposiciones del presente Convenio;
+f. obtener una solución jurídica conforme al Artículo 12 cuando sus derechos de conformidad con el presente Convenio hubieren sido violados:
+g. gozar, cualquiera sea su nacionalidad o residencia, de la asistencia de una autoridad de control según lo dispuesto en el Artículo 15, para ejercer sus derechos de conformidad con el presente Convenio.
+2. El párrafo 1 a no será aplicable si la decisión ha sido autorizada por una ley a la cual el responsable del tratamiento está sujeto y que también establece medidas apropiadas para garantizar los derechos, las libertades e intereses legítimos del titular de datos.
+(Artículo sustituido por art. 11 de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 10 - Obligaciones adicionales
+1. Cada Parte deberá prever que los responsables tratamiento y, si correspondiere, los encargados del tratamiento, tomen todas las medidas necesarias para cumplir con las obligaciones del presente Convenio y sean capaces de demostrar, sujetos a las leyes locales adoptadas de acuerdo con el Artículo 11, párrafo 3, en particular a la autoridad de control competente según lo establecido en el Artículo 15, que el tratamiento de datos bajo su control cumple con las disposiciones del presente Convenio.
+2. Cada Parte deberá prever que los responsables del tratamiento y, si correspondiere, los encargados del tratamiento, analicen el probable impacto del tratamiento de datos sobre los derechos y las libertades fundamentales de los titulares de datos, previo al comienzo de dicho tratamiento, y deberán diseñar el tratamiento de datos de manera tal que se prevenga o minimice el riesgo de interferencia con dichos derechos y libertades fundamentales.
+3. Cada Parte deberá prever que los responsables del tratamiento y, si correspondiere, los encargados del tratamiento, implementen medidas técnicas y organizacionales que tomen en cuenta las implicancias del derecho a la protección de datos personales en todas las etapas del tratamiento de datos.
+4. Cada Parte podrá, teniendo en consideración los riesgos relativos a los intereses, derechos y libertades fundamentales de los titulares de datos, adaptar la aplicación de las disposiciones de los párrafos 1,2 y 3 en la ley que implemente las disposiciones del presente Convenio, según la naturaleza y el volumen de los datos, la naturaleza, el alcance y el propósito del tratamiento y si correspondiere, el volumen de la estructura del responsable del tratamiento encargado del tratamiento.
+(Artículo incorporado por art. 12 de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 11. Excepción y restricciones
+No se permitirá excepción alguna a las disposiciones establecidas en este Capítulo, salvo a las disposiciones del Artículo 5, párrafo 4, Artículo 7, párrafo 2, Artículo 8, párrafo 1, y Artículo 9, si dicha excepción se encuentra prevista por la ley, respeta la esencia de los derechos y las libertades fundamentales y constituye una medida necesaria y proporcionada en una sociedad democrática para:
+a. proteger la seguridad nacional, la defensa, la seguridad pública, los intereses económicos y financieros importantes del Estado, la imparcialidad e independencia del poder judicial o la prevención, la investigación y el procesamiento de delitos, así como la aplicación de sanciones penales, y otros objetivos esenciales de interés público general;
+b. proteger al titular de datos o los derechos y las libertades fundamentales de otros, en particular, la libertad de expresión.
+2. Las restricciones para ejercer las disposiciones especificadas en los Artículos 8 y 9 pueden ser previstas por la ley, con respecto al tratamiento de datos con el propósito de archivo en interés publico, investigaciones científicas o históricas o propósitos estadísticos cuando no exista riesgo identificable de violación de los derechos y las libertades fundamentales de los titulares de datos.
+3. Además de las excepciones permitidas en el párrafo 1 del presente artículo, con referencia a actividades de tratamiento con propósitos de seguridad nacional y defensa, cada Parte podrá prever, por ley y solo en la medida en que constituya una medida necesaria y proporcional en una sociedad democrática para cumplir con dicho objetivo, excepciones al Artículo 4, párrafo 3, Artículo 14, párrafos 5 y 6 y Artículo 15, párrafo 2, incisos a, b, c y d.
+Lo anterior es sin perjuicio de que las actividades de tratamiento con fines de segundad nacional y defensa se encuentran sujetas a revisión y supervisión independiente y efectiva, según las leyes nacionales de la Parte pertinente.
+(Artículo sustituido por art. 14 de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 12. Sanciones y recursos
+Cada parte asume la obligación de establecer sanciones y soluciones jurídicas apropiadas, judiciales y extrajudiciales en caso de violaciones a las disposiciones del presente Convenio.
+(Artículo sustituido por art. 15 de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 13. Protección más amplia
 Ninguna de las disposiciones del presente capítulo se interpretará en el sentido de que limite la facultad, o afecte de alguna otra forma a la facultad de cada Parte, de conceder a las personas concernidas una protección más amplia que la prevista en el presente Convenio.
-Capitulo III - Flujos transfronterizos de datos
-Artículo 12. Flujos transfronterizos de datos de carácter personal y el derecho interno
-1. Las disposiciones que siguen se aplicarán a las transmisiones a través de las fronteras nacionales, por cualquier medio que fuere, de datos de carácter personal que sean objeto de un tratamiento automatizado o reunidos con el fin de someterlos a ese tratamiento.
-2. Una Parte no podrá, con el fin de proteger la vida privada, prohibir o someter a una autorización especial los flujos transfronterizos de datos de carácter personal con destino al territorio de otra Parte.
-3. Sin embargo, cualquier Parte tendrá la facultad de establecer una excepción a las disposiciones del párrafo 2:
-a En la medida en que su legislación prevea una reglamentación específica para determinadas categorías de datos de carácter personal o de ficheros automatizados de datos de carácter personal, por razón de la naturaleza de dichos datos o ficheros, a menos que la reglamentación de la otra Parte establezca una protección equivalente;
-b cuando la transmisión se lleve a cabo a partir de su territorio hacia el territorio de un Estado no contratante por intermedio del territorio de otra Parte, con el fin de evitar que dichas transmisiones tengan como resultado burlar la legislación de la Parte a que se refiere el comienzo del presente párrafo.
-Capitulo IV - Ayuda mutua
-Artículo 13. Cooperación entre las Partes
-1. Las Partes se obligan a concederse mutuamente asistencia para el cumplimiento del presente Convenio.
-2. A tal fin,
-a cada Parte designará a una o más autoridades cuya denominación y dirección comunicará al Secretario general del Consejo de Europa;
-b cada Parte que haya designado a varias autoridades indicará en la comunicación a que se refiere el apartado anterior la competencia de cada una de dichas autoridades.
-3. Una autoridad designada por una Parte, a petición de una autoridad designada por otra Parte:
-a Facilitará informaciones acerca de su derecho y su práctica administrativa en materia de protección de datos;
-b tomará toda clase de medidas apropiadas, con arreglo a su derecho interno y solamente a los efectos de la protección de la vida privada, para facilitar informaciones fácticas relativas a un tratamiento automatizado determinado efectuado en su territorio con excepción, sin embargo, de los datos de carácter personal que sean objeto de dicho tratamiento.
-Artículo 14. Asistencia a las personas concernidas que tengan su residencia en el Extranjero
-1. Cada Parte prestará asistencia a cualquier persona que tenga su residencia en el extranjero para el ejercicio de los derechos previstos por su derecho interno que haga efectivos los principios enunciados en el artículo 8 del presente Convenio.
-2. Si dicha persona residiese en el territorio de otra Parte, deberá tener la facultad de presentar su demanda por intermedio de la autoridad designada por esa Parte.
-3. La petición de asistencia deberá hacer constar todos los datos necesarios relativos concretamente a:
-a El nombre, la dirección y cualesquiera otros elementos pertinentes de identificación relativos al requirente;
-b el fichero automatizado de datos de carácter personal al que se refiere la demanda o la autoridad controladora de dicho fichero;
-c el objeto de la petición.
-Artículo 15. Garantías relativas a la asistencia facilitada por las autoridades designadas
-1. Una autoridad designada por una Parte que haya recibido información de una autoridad designada por otra Parte, bien en apoyo de una petición de asistencia bien como respuesta a una petición de asistencia que haya formulado ella misma, no podrá hacer uso de dicha información para otros fines que no sean los especificados en la petición de asistencia.
-2. Cada parte cuidará de que las personas pertenecientes a la autoridad designada o que actúen en nombre de la misma estén vinculadas por obligaciones convenientes de secreto o de confidencialidad con respecto a dicha información.
-3. En ningún caso estará autorizada una autoridad designada para presentar, con arreglo a los términos del artículo 14, párrafo 2, una petición de asistencia en nombre de una persona concernida residente en el extranjero, por su propia iniciativa y sin el consentimiento expreso de dicha persona.
-Artículo 16. Denegación de peticiones de asistencia
-Una autoridad designada, a quien se haya dirigido una petición de asistencia con arreglo a los términos de los artículos 13 ó 14 del presente Convenio, solamente podrá negarse a atenderla si:
-a La petición es incompatible con las competencias, en materia de protección de datos, de las autoridades habilitadas para responder;
+Capítulo III - Flujos transfronterizos de datos personales. (Título sustituido por art. 16 de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 14. Flujos transfronterizos de datos de carácter personal y el derecho interno
+1. Una Parte no podrá, con el solo propósito de proteger los datos personales, prohibir o someter a autorización especial la transferencia de dichos datos a un destinatario que se encuentre sujeto a la jurisdicción de otra Parte del Convenio. No obstante, dicha Parte podrá hacerlo si existe un riesgo real y grave de que la transferencia a otra Parte, o de esa otra Parte a un tercero, pudiera llevar a incumplir las disposiciones del presente Convenio. Una Parte también podrá hacerlo en caso de estar obligada por normas de protección armonizadas compartidas por Estados pertenecientes a una organización internacional regional.
+2. En caso de que el destinatario se encuentre sujeto a la jurisdicción de un Estado u organización internacional que no sea Parte del presente Convenio, la transferencia de datos personales solo podrá llevarse a cabo cuando se asegure un nivel de protección apropiado, basándose en las disposiciones del presente Convenio.
+3. Un nivel de protección apropiado puede garantizarse mediante:
+a. las leyes de ese Estado u organización internacional, incluidos los tratados o acuerdos internacionales aplicables; o
+b. garantías ad hoc o garantías estandarizadas aprobadas establecidas en instrumentos legalmente vinculantes y válidos adoptados e implementados por las personas involucradas en la transferencia y el tratamiento posterior.
+4. Sin perjuicio de las disposiciones de los párrafos anteriores, cada Parte podrá prever que la transferencia de datos personales podrá llevarse a cabo en caso de que:
+a. el titular de datos hubiere prestado su consentimiento explícito, específico y libre, luego de haber sido informado de los riesgos en caso de ausencia de las garantías apropiadas; o
+b. los intereses específicos del titular de datos lo requirieren en su caso particular; o
+c. la ley estableciere intereses legítimos predominantes, en particular intereses públicos importantes, y dicha transferencia constituyere una medida necesaria y proporcionada en una sociedad democrática; o
+d. constituyere una medida necesaria y proporcional para la libertad de expresión en una sociedad democrática.
+5. Cada Parte deberá prever que la autoridad de control competente según lo dispuesto en el Artículo 15 del presente Convenio cuente con toda la información pertinente relacionada con las transferencias de datos mencionadas en el párrafo 3, inciso b y, cuando se solicitare, párrafo 4, incisos b ye.
+6. Asimismo, cada Parte deberá prever que la autoridad de control pueda solicitar que la persona que transfiere datos demuestre la efectividad de las garantías o la existencia de intereses legítimos predominantes y que la autoridad de control pueda, con el fin de proteger los derechos y las libertades fundamentales de los titulares de datos, prohibir dichas transferencias, suspenderlas o someterlas a condiciones.
+(Artículo sustituido por art. 17 de la Ley N° 27.699 B.O. 30/11/2022)
+(Nota Infoleg: por art. 17 inciso 3) de la Ley N° 27.699 B.O. 30/11/2022 establece que el presente artículo incluye las disposiciones del Protocolo Adicional de 2001 con respecto a las autoridades de control y a los flujos transfronterizos de datos (ETS No. 181) sobre flujos transfronterizos de datos de carácter personal hacia un destinatario que no esté sujeto a la jurisdicción de una Parte del Convenio)
+Capítulo IV - Autoridades de control (Capítulo incorporado por art. 18 de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 15 Autoridades de control
+1. Cada Parte deberá prever una o más autoridades de control, responsables de asegurar el cumplimiento de las disposiciones del presente Convenio.
+2. Con este fin, dichas autoridades:
+a. tendrán la facultad de investigar e intervenir;
+b. deberán llevar a cabo las funciones relacionadas con la transferencia de datos previstas en el Artículo 14, en particular, la aprobación de garantías estandarizadas;
+c. tendrán la facultad de emitir decisiones en caso de violaciones a las disposiciones del presente Convenio y podrán, en particular, imponer sanciones administrativas;
+d. podrán iniciar procesos judiciales o denunciar a las autoridades judiciales competentes las violaciones a las disposiciones del presente Convenio:
+e. deberán promover:
+i. la conciencia pública acerca de sus funciones y facultades, así como de sus actividades;
+ii. la conciencia pública acerca de los derechos de los titulares de datos y el ejercicio de dichos derechos;
+iii. la conciencia de los responsables y los encargados del tratamiento acerca de sus responsabilidades de acuerdo con el presente Convenio;
+deberá prestarse atención específica a los derechos a la protección de datos de los niños y otros individuos vulnerables.
+3. Las autoridades de control competentes serán consultadas con respecto a las propuestas de medidas legislativas o administrativas sobre el tratamiento de datos personales.
+4. Cada autoridad de control competente deberá atender las solicitudes y demandas que presenten los titulares de datos respecto a sus derechos a la protección de datos y deberán mantenerlos informados sobre el progreso correspondiente.
+5. Las autoridades dé control competentes deberán actuar con total independencia e imparcialidad al cumplir con sus obligaciones y ejercer sus facultades y, al hacerlo, no deberán solicitar ni aceptar instrucciones.
+6. Cada Parte deberá asegurarse de que las autoridades de control cuenten con los recursos necesarios para el efectivo cumplimiento de sus funciones y ejercicio de sus facultades.
+7. La autoridad de control deberá preparar y publicar un informe periódico resumiendo sus actividades.
+8. Los miembros y el personal de las autoridades de control estarán sujetos a obligaciones de confidencialidad con respecto a la información confidencial a la cual tengan acceso, o hayan tenido acceso, en el cumplimiento de sus obligaciones y el ejercicio de sus facultades.
+9. Las decisiones de las autoridades de control podrán ser impugnadas judicialmente.
+10. Las autoridades de control no tendrán competencia respecto al tratamiento llevado a cabo por organismos que actúen en su calidad judicial."
+(Artículo sustituido por art. 19 de la Ley N° 27.699 B.O. 30/11/2022)
+Capítulo V - Cooperación y asistencia mutua (Capítulo sustituido por art. 20 de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 16 - Designación de las autoridades de control. (Título sustituido por art. 21 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
+1. Las Partes acuerdan cooperar y prestarse asistencia mutua con el fin de implementar el presente Convenio. (Párrafo sustituido por art. 21 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
+2. A dichos efectos:
+a. cada Parte deberá designar una o más autoridades de control según lo dispuesto por el Artículo 15 del presente Convenio, cuyos nombres y domicilios deberá comunicar al Secretario General del Consejo de Europa;
+b. cada Parte que haya designado más de una autoridad de control, deberá especificar la competencia de cada autoridad en la comunicación mencionada en el inciso anterior. (Párrafo sustituido por art. 21 inciso 3) de la Ley N° 27.699 B.O. 30/11/2022)
+(Párrafo tercero derogado por art. 21 inciso 4) de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 17 - Formas de cooperación
+1. Las autoridades deberán cooperar entre sí en la medida que resulte necesario para poder cumplir con sus obligaciones y ejercer sus facultades, y en particular:
+a. se proporcionarán asistencia mutua mediante el intercambio
+de información pertinente y útil, cooperando entre sí con la condición de que, en cuanto a la protección de datos personales, se cumplirán todas las normas y garantías del presente Convenio;
+b. coordinarán sus investigaciones e intervenciones, o llevarán a cabo acciones conjuntas;
+c. proporcionarán información y documentación acerca de sus leyes y prácticas administrativas relacionadas con la protección de datos.
+2. La información mencionada en el párrafo 1 no incluirá los datos personales que estén siendo tratados, salvo que dichos datos fueren esenciales para la cooperación, o si el titular de datos hubiere prestado su consentimiento explícito, específico, libre e informado a tal efecto.
+3. Con el fin de organizar su cooperación y cumplir con las obligaciones establecidas en los párrafos precedentes, las autoridades de control de las Partes conformarán una red.
+(Artículo incorporado por art. 22 de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 18. Asistencia a los titulares de datos (Título sustituido por art. 23 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
+1. Cada Parte deberá brindar asistencia a todos los titulares de datos, cualquiera sea su nacionalidad o residencia, para que ejerzan sus derechos según el Artículo 9 del presente Convenio.
+2. Si un titular de datos residiere en el territorio de otra Parte, tendrá la opción de presentar la solicitud a través del intermediario de la autoridad de control designada por dicha Parte.
+3. Las solicitudes de asistencia deberán contener todos los datos necesarios, entre otros:
+a. el nombre, domicilio y cualquier otro dato relevante que identifique ai titular de datos que presenta la solicitud; b. el tratamiento al cual corresponde la solicitud, o el responsable del tratamiento;
+c. el propósito de la solicitud.
+(Artículo sustituido por art. 23 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 19. Garantías (Título sustituido por art. 24 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
+1. Una autoridad de control que haya recibido información de otra autoridad de control, ya sea acompañando una solicitud o en respuesta a su propia solicitud, utilizará dicha información únicamente para el propósito especificado en la solicitud.
+2. En ningún caso una autoridad de control podrá presentar una solicitud en nombre de un titular de datos por voluntad propia o sin la aprobación expresa del titular de datos.
+(Artículo sustituido por art. 24 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 20 - Rechazo de solicitudes (Título sustituido por art. 25 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
+Una autoridad de control a la cual se le envíe una solicitud según el Artículo 17 del presente Convenio no podrá rehusarse a cumplirla, a menos que: (Párrafo sustituido por art. 25 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
+a. la solicitud no fuera compatible con sus facultades (Párrafo sustituido por art. 25 inciso 3) de la Ley N° 27.699 B.O. 30/11/2022)
 b la petición no está conforme con lo dispuesto en el presente Convenio;
-c atender a la petición fuese incompatible con la soberanía, la seguridad o el orden público de la Parte que la haya designado, o con los derechos y libertades fundamentales de las personas que estén bajo la jurisdicción de dicha Parte.
-Artículo 17. Gastos y procedimientos de asistencia
-1. La ayuda mutua que las Partes se concedan con arreglo a los términos del artículo 13, así como la asistencia que ellas presten a las personas concernidas residentes en el extranjero con arreglo a los términos del artículo 14, no dará lugar al pago de gastos y derechos que no sean los correspondientes a los expertos y a los intérpretes. Dichos gastos y derechos correrán a cargo de la Parte que haya designado a la autoridad que haya presentado la petición de asistencia.
+c. cumplir con la solicitud fuera incompatible con la soberanía, la seguridad nacional o el orden público de la Parte para la cual fue designada, o con los derechos y las libertades fundamentales de los individuos bajo la jurisdicción de dicha Parte. (Párrafo sustituido por art. 25 inciso 4) de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 21. Costos y procedimientos (Título sustituido por art. 26 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
+1. La cooperación y asistencia mutua que las Partes se presten según el Artículo 17 y la asistencia que brinden a los titulares de datos según los Artículos 9 y 18 no generarán ninguna obligación de pago de costos u honorarios, salvo los de aquellos incurridos en peritos e intérpretes. La parte que realice la solicitud se hará cargo de dichos costos u honorarios. (Párrafo sustituido por art. 26 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
 2. La persona concernida no podrá estar obligada a pagar, en relación con las gestiones emprendidas por su cuenta en el territorio de otra Parte, los gastos y derechos que no sean los exigióles a las personas que residan en el territorio de dicha Parte.
 3. Las demás modalidades relativas a la asistencia referentes, concretamente a las formas y procedimientos así como a las lenguas que se utilicen se establecerán directamente entre las Partes concernidas.
-Capitulo V - Comité consultivo
-Artículo 18. Composición del Comité
+Capitulo VI- Comité del Convenio (Título sustituido por art. 27 de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 22. Comité del Convenio (Título sustituido por art. 28 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
 1. Después de la entrada en vigor del presente Convenio se constituirá un Comité Consultivo.
 2. Cada Parte designará a un representante y a un suplente en dicho Comité. Cualquier Estado miembro del Consejo de Europa que no sea Parte del Convenio tendrá el derecho de hacerse representar en el Comité por un observador.
-3. El Comité Consultivo podrá, mediante una decisión tomada por unanimidad, invitar a cualquier Estado no miembro del Consejo de Europa, que no sea Parte del Convenio, a hacerse representar por un observador en una de las reuniones.
-Artículo 19. Funciones del Comité
-El Comité Consultivo:
-a Podrá presentar propuestas con el fin de facilitar o de mejorar la aplicación del Convenio;
-b podrá presentar propuestas de enmienda del presente Convenio, con arreglo al artículo 21;
-c formulará su opinión acerca de cualquier propuesta de enmienda al presente Convenio que se le someta, con arreglo al artículo 21, párrafo 3;
-d podrá, a petición de una Parte, expresar su opinión acerca de cualquier cuestión relativa a la aplicación del presente Convenio.
-Artículo 20. Procedimiento
-1. El Secretario general del Consejo de Europa convocará al Comité Consultivo. Celebrará su primera reunión en los doce meses que sigan a la entrada en vigor del presente Convenio. Posteriormente se reunirá al menos una vez cada dos años y, en todo caso, cada vez que un tercio de los representantes de las Partes solicite su convocatoria.
-2. La mayoría de los representantes de las Partes constituirá el quorum necesario para celebrar una reunión del Comité Consultivo.
-3. Después de cada una de dichas reuniones, el Comité Consultivo someterá al Comité de Ministros del Consejo de Europa una memoria acerca de sus trabajos y el funcionamiento del Convenio.
-4. Sin perjuicio de lo dispuesto en el presente Convenio, el Comité Consultivo fijará su reglamento anterior.
-Capitulo VI - Emmiendas
-Artículo 21. Enmiendas
-1. Podrán proponerse enmiendas al presente Convenio por una Parte, por el Comité de Ministros del Consejo de Europa o por el Comité Consultivo.
-2. Cualquier propuesta de enmienda se comunicará por el Secretario general del Consejo de Europa a los Estados miembros del Consejo de Europa y a cada Estado no miembro que se haya adherido o se le haya invitado a que se adhiera al presente Convenio, con arreglo a lo dispuesto en el artículo 23.
-3. Además, cualquier modificación propuesta por una Parte o por el Comité de Ministros se comunicará al Comité Consultivo, el cual presentará al Comité de Ministros su opinión acerca de la enmienda propuesta.
-4. El Comité de Ministros examinará la enmienda propuesta y cualquier opinión presentada por el Comité Consultivo y podrá aprobar la enmienda.
+3. El Comité del Convenio podrá, a través de una decisión tomada por mayoría de dos tercios de los representantes de las Partes, invitar a un observador a ser representado en sus reuniones. (Párrafo sustituido por art. 28 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
+4. Cualquier Parte que no sea miembro del Consejo de Europa contribuirá a la financiación de las actividades del Comité del Convenio conforme a las modalidades establecidas por el Comité de Ministros de común acuerdo con dicha Parte. (Párrafo sustituido por art. 28 inciso 4) de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 23. Funciones del Comité
+El Comité del Convenio: (Término Comité Consultivo sustituido por art. 29 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
+a Podrá presentar recomendaciones con el fin de facilitar o de mejorar la aplicación del Convenio; (Término propuestas sustituido por art. 29 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
+b podrá presentar propuestas de enmienda del presente Convenio, con arreglo al artículo 25; (Referencias al artículo 21 sustituido por art. 29 inciso 3) de la Ley N° 27.699 B.O. 30/11/2022)
+c formulará su opinión acerca de cualquier propuesta de enmienda al presente Convenio que se le someta, con arreglo al artículo 25, párrafo 3; (Referencias al artículo 21 sustituido por art. 29 inciso 3) de la Ley N° 27.699 B.O. 30/11/2022)
+d. podrá expresar su opinión acerca de cualquier cuestión relacionada con la interpretación p aplicación del presente Convenio; (Inciso sustituido por art. 29 inciso 4) de la Ley N° 27.699 B.O. 30/11/2022)
+e. preparará, antes de cualquier adhesión nueva al Convenio, una opinión para el Comité de Ministros relacionada con el nivel de protección de datos personales del candidato a la adhesión y, cuando fuere necesario, recomendará qué medidas se deberán tomar para lograr cumplir con las disposiciones de! presente Convenio; (Inciso incorporado por art. 29 inciso 5) de la Ley N° 27.699 B.O. 30/11/2022)
+f. podrá evaluar, ante la solicitud de un Estado u organismo internacional, si el nivel de protección de datos personales que este último proporciona se encuentra en cumplimiento con las disposiciones del presente Convenio y, cuando fuere necesario, recomendar qué medidas se deberán tomar para lograr dicho cumplimiento; (Inciso incorporado por art. 29 inciso 5) de la Ley N° 27.699 B.O. 30/11/2022)
+g. podrá desarrollar o aprobar los modelos de las garantías estandarizadas que se mencionan en el Artículo 14; (Inciso incorporado por art. 29 inciso 5) de la Ley N° 27.699 B.O. 30/11/2022)
+h. examinará la implementación del presente Convenio por las Partes y recomendará qué medidas tomar en caso de que una Parte no cumpliere con el Convenio; facilitará, cuando fuere necesario, una solución amistosa a todas las dificultades relacionadas con la aplicación del presente Convenio. (Inciso incorporado por art. 29 inciso 5) de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 24. Procedimiento
+1. El Secretario General del Consejo de Europa convocará al Comité del Convenio. Su primera reunión se celebrara dentro del plazo de doce mesese a partir de la entrada en vigencia del presente Convenio. Posteriormente se reunirá al menos una vez al año o en cualquier otro caso cuando un tercio de los' representantes de las Partes soliciten su convocatoria.
+2. Luego de cada reunión, el Comité del Convenio presentará al Comité de Ministros del Consejo de Europa un informe acerca de su trabajo y el funcionamiento del presente Convenio.
+3. Los sistemas de votación en el Comité del Convenio se establecen en los elementos de las Normas de Procedimiento adjuntas al Protocolo CETS n° [223].
+4. El Comité del Convenio redactará los otros elementos de sus Normas de Procedimiento y establecerá, en particular, los procedimientos para la evaluación y examen mencionados en los Artículos 4, párrafo 3, y 23, inciso e, f y h en base a un criterio objetivo.
+(Artículo sustituido por art. 30 de la Ley N° 27.699 B.O. 30/11/2022)
+Capitulo VII - Emmiendas
+Artículo 25. Enmiendas
+1. Una Parte, el Comité de Ministros del Consejo de Europa o el Comité del Convenio podrán proponer enmiendas al presente Convenio.
+2. El Secretario General del Consejo de Europa deberá comunicar cualquier propuesta de enmienda a las Partes del presente Convenio, a los demás Estados miembros del Consejo de Europa, a la Unión Europea y a cualquier Estado no miembro u organización internacional que haya sido invitado a adherirse al presente Convenio, de acuerdo con las disposiciones del Artículo 27.
+3. Asimismo, toda enmienda propuesta por una Parte o por el Comité de Ministros será comunicada al Comité del Convenio, el cual deberá presentar al Comité de Ministros su opinión acerca de la enmienda propuesta.
+4. El Comité de Ministros considerará la enmienda propuesta y cualquier opinión presentada por el Comité del Convenio, y podrá aprobar la enmienda.
+(Incisos 1, 2, 3 y 4 sustituido por art. 31 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
 5. El texto de cualquier enmienda aprobada por el Comité de Ministros conforme al párrafo 4 del presente artículo se remitirá a las Partes para su aceptación.
 6. Cualquier enmienda aprobada con arreglo al párrafo 4 del presente artículo entrará en vigor el trigésimo día después de que todas las Partes hayan informado al Secretario general de que la han aceptado.
-Capitulo VII - Cláusulas finales
-Artículo 22. Entrada en vigor
-1. El presente Convenio quedará abierto a la firma de los Estados miembros del Consejo de Europa. Se someterá a ratificación, aceptación o aprobación. Los instrumentos de ratificación, aceptación o aprobación se depositarán en poder del Secretario general del Consejo de Europa.
+7. Además, el Comité de Ministros podrá, luego de consultar al Comité del Convenio, decidir unánimemente que una enmienda en particular entrará en vigencia ai vencer un período de tres años a partir de la fecha en que se abrió para su aprobación, salvo que una Parte notifique al Secretario General del Consejo de Europa su oposición a su entrada en vigencia. Si dicha oposición fuere notificada, la enmienda entrará en vigencia el primer día del mes siguiente a la fecha en que la Parte del presente Convenio que hubiere notificado la oposición hubiere entregado su instrumento de aceptación al Secretario General del Consejo de Europa. (Incisos 7 incorporado por art. 31 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
+Capitulo VIII - Cláusulas finales
+Artículo 26. Entrada en vigor
+1. El presente Convenio estará abierto para la firma de los Estados Miembros del Consejo de Europa y la Unión Europea. Está sujeto a ratificación, aceptación y aprobación. Los instrumentos de ratificación, aceptación y aprobación serán entregados al Secretario General del Consejo de Europa. (Inciso sustituido por art. 32 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
 2. El presente Convenio entrará en vigor el día primero del mes siguiente a la expiración de un período de tres meses después de la fecha en que cinco Estados miembros del Consejo de Europa hayan expresado su consentimiento para quedar vinculados por el Convenio, con arreglo a las disposiciones del párrafo anterior.
-3. Para cualquier Estado miembro que expresare ulteriormente su consentimiento para quedar vinculado por el Convenio, éste entrará en vigor el día primero del mes siguiente a la expiración de un período de tres meses después de la fecha del depósito del instrumento de ratificación, aceptación o aprobación.
-Artículo 23. Adhesión de Estados no miembros
-1. Después de la entrada en vigor del presente Convenio, el Comité de Ministros del Consejo de Europa podrá invitar a cualquier Estado no miembro del Consejo de Europa a que se adhiera al presente Convenio mediante un acuerdo adoptado por la mayoría prevista en el artículo 20, d), del Estatuto del Consejo de Europa y por unanimidad de los representantes de los Estados contratantes que tengan el derecho a formar parte del Comité.
-2. Para cualquier Estado adherido, el Convenio entrará en vigor el día primero del mes siguiente a la expiración de un período de tres meses después de la fecha del depósito del instrumento de adhesión en poder del Secretario general del Consejo de Europa.
-Artículo 24. Cláusula territorial
-1. Cualquier Estado podrá designar, en el momento de la firma o del depósito de su instrumento de ratificación, aceptación, aprobación o adhesión, el territorio o los territorios a los cuales se aplicará el presente Convenio.
-2. Cualquier Estado en cualquier otro momento posterior, y mediante una declaración dirigida al Secretario general del Consejo de Europa, podrá ampliar la aplicación del presente Convenio a cualquier otro territorio designado en la declaración. El Convenio entrará en vigor, con respecto a dicho territorio, el día primero del mes siguiente a la expiración de un período de tres meses después de la fecha de recepción de la declaración por el Secretario general.
+3. Para cualquier parte que expresare ulteriormente su consentimiento para quedar vinculado por el Convenio, éste entrará en vigor el día primero del mes siguiente a la expiración de un período de tres meses después de la fecha del depósito del instrumento de ratificación, aceptación o aprobación. (Expresión estado miembro sustituido por art. 32 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 27 - Adhesión de Estados no miembros u organizaciones internacionales
+1. Luego de la entrada en vigor del Convenio, el Comité de Ministros del Consejo de Europa, después de mantener consultas con las Partes del Convenio y obtener su acuerdo unánime, y a la luz de la opinión preparada por el Comité del Convenio conforme al Artículo 23.e, podrá invitar a Estados no miembros del Consejo de Europa o a organizaciones internacionales a adherir al Convenio mediante una decisión tomada por la mayoría establecida en el Artículo 2O.d del Estatuto del Consejo de Europa y por el voto unánime de los representantes de los Estados Contratantes facultados para actuar en el Comité de Ministros.
+2. Respecto de todo Estado u organización internacional que adhiera a este Convenio conforme al párrafo 1, el Convenio entrará en vigor el primer día del mes siguiente al vencimiento del período de tres meses desde la fecha de entrega del instrumento de adhesión al Secretario General del Consejo de Europa.
+(Artículo sustituido por art. 33 de la Ley N° 27.699 B.O. 30/11/2022)
+Artículo 28. Cláusula territorial
+1. Todo Estado, la Unión Europea u otra organización internacional podrá, al momento de la firma o de la entrega el instrumento de ratificación, aceptación, aprobación o adhesión, especificar el territorio o los territorios a los cuales se aplica el Convenio. (Inciso sustituido por art. 34 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
+2. Todo Estado, la Unión Europea u otra organización internacional podrá, en cualquier moméptó posterior, a través de una declaración dirigida al Secretario General del Consejo de Europa, extender la aplicación de este Convenio a cualquier otro territorio especificado en la declaración. Respecto de dicho territorio, el Convenio entrará en vigor el primer día del mes siguiente al vencimiento del período de tres meses desde la fecha de recepción de esa declaración por el Secretario General.(Inciso sustituido por art. 34 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
 3. Cualquier declaración hecha en virtud de los dos párrafos anteriores podrá retirarse, en lo que respecta a cualquier territorio designado en dicha declaración, mediante notificación dirigida al Secretario general. La retirada será efectiva el día primero del mes siguiente a la expiración de un período de seis meses después de la fecha de recepción de la notificación por el Secretario general.
-Artículo 25. Reservas
+Artículo 29. Reservas
 No podrá formularse reserva alguna con respecto a las disposiciones del presente Convenio.
-Artículo 26. Denuncia
+Artículo 30. Denuncia
 1. Cualquier parte podrá en cualquier momento denunciar el presente Convenio dirigiendo una notificación al Secretario general del Consejo de Europa.
 2. La denuncia será efectiva el día primero del mes siguiente a la expiración de un período de seis meses después de la fecha de recepción déla notificación por el Secretario general.
-Artículo 27. Notificaciones
-El Secretario general del Consejo de Europa notificará a los Estados miembros del Consejo y a cualquier Estado que se haya adherido al presente Convenio:
+Artículo 31. Notificaciones
+El Secretario general del Consejo de Europa notificará a los Estados miembros del Consejo y a cualquier parte que se haya adherido al presente Convenio: (Expresión estado sustituido por art. 35 inciso 1) de la Ley N° 27.699 B.O. 30/11/2022)
 a Cualquier firma;
 b el depósito de cualquier instrumento de ratificación, aceptación, aprobación o adhesión;
-c cualquier fecha de entrada en vigor del presente Convenio, conforme a sus artículos 22, 23 y 24;
+c cualquier fecha de entrada en vigor del presente Convenio, conforme a sus artículos 26, 27 y 28; (Referencia a artículos sustituida por art. 35 inciso 2) de la Ley N° 27.699 B.O. 30/11/2022)
 d cualquier otro acto, notificación o comunicación relativo al presente Convenio.
 En fe de lo cual los infrascritos, debidamente autorizados al efecto, afirman el presente Convenio.
 Hecho en Estrasburgo el 28 de enero de 1981 en francés y en inglés, los dos textos igualmente fehacientes, en un ejemplar único que quedará depositado en los archivos del Consejo de Europa. El secretario general del Consejo de Europa remitirá copia certificada conforme del mismo a cada uno de los Estados miembros del Consejo de Europa y a cualquier Estado invitado a la adhesión al presente Convenio.
