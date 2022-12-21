@@ -27,6 +27,7 @@ Que las respuestas para las problemáticas identificadas requieren de una implem
 Que la naturaleza excepcional de la situación planteada hace imposible seguir los trámites ordinarios previstos en la CONSTITUCION NACIONAL para la sanción de las leyes, verificándose los presupuestos constitucionales y jurisprudenciales que habilitan el dictado del presente.
 Que ha tomado la intervención que le compete el Servicio Jurídico competente.
 Que la presente medida se dicta en ejercicio de las facultades conferidas por el Artículo 99, inciso 3, de la CONSTITUCION NACIONAL y de acuerdo con los Artículos 2°, 19 y 20 de la Ley Nº 26.122.
+(Nota Infoleg: por art. 1° del Decreto N° 439/2018 B.O. 14/5/2018 se establce que en todos los casos en que se haga referencia a la denominación “FONDO PARA EL DESARROLLO ECONÓMICO ARGENTINO” (FONDEAR) se deberá entender que se trata del FONDO NACIONAL DE DESARROLLO PRODUCTIVO (FONDEP), en los términos del artículo 56 de la Ley N° 27.431 de Presupuesto General de la Administración Nacional para el Ejercicio 2018)
 Por ello,
 LA PRESIDENTA DE LA NACION ARGENTINA EN ACUERDO GENERAL DE MINISTROS
 DECRETA:
