@@ -1,0 +1,6 @@
+LEY DE CREACIÓN DEL PLAN FEDERAL DE CAPACITACIÓN SOBRE DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES
+Ley 27709
+Disposiciones.
+El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de
+Ley:
+LEY DE CREACIÓN DEL PLAN FEDERAL DE CAPACITACIÓN SOBRE DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES
