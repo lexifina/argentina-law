@@ -1,0 +1,5 @@
+DADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS DIECINUEVE DÍAS DEL MES DE ABRIL DEL AÑO DOS MIL VEINTITRÉS.
+REGISTRADO BAJO EL N° 27717
+CLAUDIA LEDESMA ABDALA DE ZAMORA - CECILIA MOREAU - Marcelo Jorge Fuentes - Eduardo Cergnul
+NOTA: El/los Anexo/s que integra/n este(a) Ley se publican en la edición web del BORA -www.boletinoficial.gob.ar-
+e. 10/05/2023 N° 33598/23 v. 10/05/2023
