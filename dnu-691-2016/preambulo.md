@@ -1,3 +1,4 @@
+(Nota Infoleg: por art. 2º del Decreto Nº 490/2023 B.O. 2/10/2023 se hace saber que cuando el Decreto Nº 691/16 refiera al ex-MINISTERIO DEL INTERIOR, OBRAS PÚBLICAS y VIVIENDA y al ex-MINISTERIO DE ENERGÍA Y MINERÍA, debe entenderse que se alude al MINISTERIO DE OBRAS PÚBLICAS y al MINISTERIO DE ECONOMÍA, respectivamente. Vigencia: a partir de la fecha de su publicación en el BOLETÍN OFICIAL.)
 ADMINISTRACIÓN PÚBLICA NACIONAL
 Decreto 691/2016
 Régimen de Redeterminación de Precios de Contratos de Obra Pública y de Consultoría de Obra Pública. Aprobación.
