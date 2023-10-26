@@ -7,5 +7,6 @@ Sancionada: 2001-03-24 · Boletín Oficial: 2001-03-26 (N° 29616) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2001-03-27 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66533/norma.htm> |
+| texto actualizado (InfoLEG) | 2023-10-26 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66533/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
