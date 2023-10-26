@@ -1,0 +1,2 @@
+Artículo 14 bis: Toda publicidad, en cualquier medio o plataforma, que incluya precio de locaciones de inmuebles con destino habitacional debe realizarse en moneda nacional, quedando prohibida cualquier publicidad en contravención a la presente ley, al Código Civil y Comercial, a la ley 27.551 y a normas complementarias.
+(Artículo incorporado por art. 6º de la Ley Nº 27.737 B.O. 17/10/2023. Vigencia: a partir del día siguiente al de su publicación en el Boletín Oficial y resultará de aplicación para los ejercicios fiscales 2023 y siguientes.)
