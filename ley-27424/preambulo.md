@@ -1,0 +1,8 @@
+RÉGIMEN DE FOMENTO A LA GENERACIÓN DISTRIBUIDA DE ENERGÍA RENOVABLE INTEGRADA A LA RED ELÉCTRICA PÚBLICA
+Ley 27424
+Disposiciones.
+El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de
+Ley:
+RÉGIMEN DE FOMENTO A LA GENERACIÓN DISTRIBUIDA DE ENERGÍA RENOVABLE INTEGRADA A LA RED ELÉCTRICA PÚBLICA
+CAPÍTULO I
+Disposiciones generales
