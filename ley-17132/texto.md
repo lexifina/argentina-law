@@ -10,11 +10,11 @@ ArtÃ­culo 2Â° â€” A los efectos de la presente ley se considera ejercic
 a) de la Medicina: anunciar, prescribir, indicar o aplicar cualquier procedimiento directo o indirecto de uso en el diagnÃ³stico, pronÃ³stico y/o tratamiento de las enfermedades de las personas o a la recuperaciÃ³n, conservaciÃ³n y preservaciÃ³n de la salud de las mismas; el asesoramiento pÃºblico o privado y las pericias que practiquen los profesionales comprendidos en el artÃ­culo 13Âº;
 b) de la OdontologÃ­a: anunciar, prescribir, indicar o aplicar cualquier procedimiento directo o indirecto destinado al diagnÃ³stico, pronÃ³stico y/o tratamiento de las enfermedades buco-dentomaxilares de las personas y/o a la conservaciÃ³n, preservaciÃ³n o recuperaciÃ³n de la salud buco-dental; el asesoramiento pÃºblico o privado y las pericias que practiquen los profesionales comprendidos en el ArtÃ­culo 24Âº;
 c) de las actividades de colaboraciÃ³n de la Medicina u OdontologÃ­a; el de las personas que colaboren con los profesionales responsables en la asistencia y/o rehabilitaciÃ³n de personas enfermas o en la preservaciÃ³n o conservaciÃ³n de la salud de las sanas, dentro de los lÃ­mites establecidos de la presente ley.
+ArtÃ­culo 2Â° bis â€” Se habilita la modalidad de teleasistencia para el ejercicio de la medicina, odontologÃ­a y actividades de colaboraciÃ³n de las mismas, garantizando los derechos establecidos en la ley 26.529 de Derechos del Paciente. La teleasistencia puede desarrollarse solo para prÃ¡cticas autorizadas a tal fin, de acuerdo a protocolos y plataformas aprobadas para la misma por la autoridad de aplicaciÃ³n.
+(ArtÃ­culo incorporado por art. 6Âº de la Ley NÂº 27.553 B.O. 11/8/2020.)
 ArtÃ­culo 3Â° â€” Todas las actividades relacionadas con la asistencia mÃ©dicoâ€”social y con el cuidado de la higiene y estÃ©tica de las personas, en cuanto puedan relacionarse con la salud de las mismas, estarÃ¡n sometidas a la fiscalizaciÃ³n de la SecretarÃ­a de Estado de Salud PÃºblica y sujetas a las normas de esta ley y sus reglamentaciones.
 ArtÃ­culo 4Â° â€” Queda prohibido a toda persona que no estÃ© comprendida en la presente ley participar en las actividades o realizar las acciones que en la misma se reglamentan. Sin perjuicio de las penalidades impuestas por esta ley, los que actuaren fuera de los lÃ­mites en que deben ser desarrolladas sus actividades, serÃ¡n denunciadas por infracciÃ³n al ArtÃ­culo 208Âº del CÃ³digo Penal.
-ArtÃ­culo 5Â° â€” Para ejercer las profesiones o actividades que se reglamentan en la presente ley, las personas comprendidas en la misma deberÃ¡n inscribir previamente sus tÃ­tulos o certificados habilitantes en la SecretarÃ­a de Estado de Salud PÃºblica, la que autorizarÃ¡ el ejercicio profesional otorgando la matrÃ­cula y extendiendo la correspondiente credencial. Esta deberÃ¡ ser devuelta a la SecretarÃ­a de Estado mencionada cuando por cualquier circunstancia sea suspendida o anulada la correspondiente matrÃ­cula.
-Los interesados, en su primera presentaciÃ³n, deberÃ¡n constituir un domicilio legal y declarar sus domicilios real y profesional.
-La matriculaciÃ³n es el acto por el cual la Autoridad Sanitaria (SecretarÃ­a de Estado de Salud PÃºblica) otorga la autorizaciÃ³n para el ejercicio profesional, la que podrÃ¡ ser suspendida en virtud de sentencia judicial firme o de acuerdo con lo establecido en el TÃ­tulo VIII de la presente ley.
+ArtÃ­culo 5Â° â€” (ArtÃ­culo derogado por art. 12 de la Ley NÂº 19.740 B.O. 27/07/1972)
 ArtÃ­culo 6Â° â€” La SecretarÃ­a de Estado de Salud PÃºblica tiene facultades para controlar en todos los casos la seriedad y eficiencia de las prestaciones, pudiendo intervenir de oficio, por demanda o a peticiÃ³n de parte interesada. La resoluciÃ³n que se dicte en cada caso al respecto no causarÃ¡ instancia.
 ArtÃ­culo 7Â° â€” Los locales o establecimientos donde ejerzan las personas comprendidas en la presente Ley, deberÃ¡n estar previamente habilitados por la SecretarÃ­a de Estado de Salud PÃºblica y sujetos a su fiscalizaciÃ³n y control, la que podrÃ¡ suspender la habilitaciÃ³n, y/o disponer su clausura cuando las condiciones higiÃ©nicoâ€”sanitarias, la insuficiencia de elementos, condiciones tÃ©cnicas y/o eficiencia de las prestaciones asÃ­ lo hicieren pertinente.
 En ellos deberÃ¡ exhibirse el diploma o certificado habilitante con su correspondiente nÃºmero de matrÃ­cula.
@@ -22,8 +22,7 @@ Cuando una persona ejerza en mÃ¡s de un local, deberÃ¡ exhibir en uno su dip
 En los locales o establecimientos mencionados debe figurar en lugar bien visible al pÃºblico el nombre y apellido o apellido solamente del profesional y la profesiÃ³n, sin abreviaturas, pudiendo agregarse Ãºnicamente tÃ­tulos universitarios que consten en la SecretarÃ­a de Estado de Salud PÃºblica, dÃ­as y horas de consulta y especialidad a la que se dedique, conforme a lo establecido en los ArtÃ­culos 21Âº y 31Âº.
 ArtÃ­culo 8Â° â€” La SecretarÃ­a de Estado de Salud PÃºblica, a travÃ©s de sus organismos competentes inhabilitarÃ¡ para el ejercicio de las profesiones y actividades auxiliares a las personas con enfermedades invalidantes mientras duren Ã©stas. La incapacidad serÃ¡ determinada por una Junta MÃ©dica constituida por un mÃ©dico designado por la SecretarÃ­a de Estado de Salud PÃºblica, quien presidirÃ¡ la junta, otro designado por la Facultad de Medicina de la Universidad de Buenos Aires y el restante podrÃ¡ ser designado por el interesado. Las decisiones de la Junta MÃ©dica se tomarÃ¡n por simple mayorÃ­a de votos.
 La persona inhabilitada podrÃ¡ solicitar su rehabilitaciÃ³n invocando la desapariciÃ³n de las causales, debiendo dictaminar previamente una Junta MÃ©dica integrada en la forma prevista en el pÃ¡rrafo anterior.
-ArtÃ­culo 9Â° â€” La anestesia general, el psicoanÃ¡lisis y los procedimientos psicoterÃ¡picos en el Ã¡mbito de la psicopatologÃ­a quedan reservados a los profesionales habilitados para el ejercicio de la medicina.
-La hipnosis sÃ³lo podrÃ¡ ser realizada por profesionales mÃ©dicos quedando autorizados los profesionales odontÃ³logos a emplearla solamente con propÃ³sito anestÃ©sico en los actos operatorios de su profesiÃ³n.
+ArtÃ­culo 9Â° â€” (ArtÃ­culo derogado por art. 10 de la Ley NÂº 23.277 B.O. 15/11/1985)
 ArtÃ­culo 10. â€” Los anuncios o publicidad en relaciÃ³n con las profesiones y actividades regladas por la presente ley, las personas que las ejerzan o los establecimientos en que se realicen, deberÃ¡n ajustarse a lo que la reglamentaciÃ³n establezca para cada profesiÃ³n o actividad auxiliar.
 Todo lo que exceda de nombre, apellido, profesiÃ³n, tÃ­tulo, especialidades y cargos tÃ©cnicos, registrados y reconocidos por la SecretarÃ­a de Estado de Salud PÃºblica; domicilio, telÃ©fono, horas y dÃ­as de consulta, debe ser previamente autorizado por la misma.
 En ningÃºn caso podrÃ¡n anunciarse precios de consulta, ventajas econÃ³micas o gratuita de servicios, exceptuÃ¡ndose a las entidades de bien pÃºblico.
@@ -54,11 +53,12 @@ ArtÃ­culo 19. â€” Los profesionales que ejerzan la medicina estÃ¡n, sin
 1Âº) Prestar la colaboraciÃ³n que les sea requerida por las autoridades sanitarias, en caso de epidemia, desastres u otras emergencias;
 2Âº) asistir a los enfermos cuando la gravedad de su estado asÃ­ lo imponga y hasta tanto, en caso de decidir la no prosecuciÃ³n de la asistencia, sea posible delegarla en otro profesional o en el servicio pÃºblico correspondiente;
 3Âº) respetar la voluntad del paciente en cuanto sea negativa a tratarse o internarse salvo los casos de inconsciencia, alienaciÃ³n mental, lesionados graves por causa de accidentes, tentativas de suicidio o de delitos. En las operaciones mutilantes se solicitarÃ¡ la conformidad por escrito del enfermo salvo cuando la inconsciencia o alienaciÃ³n o la gravedad del caso no admitiera dilaciones. En los casos de incapacidad, los profesionales requerirÃ¡n la conformidad del representante del incapaz;
-4Âº) no llevar a cabo intervenciones quirÃºrgicas que modifiquen el sexo del enfermo, salvo que sean efectuadas con posterioridad a una autorizaciÃ³n judicial;
+4Âº) (Inciso derogado por art. 14 de la Ley NÂ° 26.743 B.O. 24/5/2012)
 5Âº) promover la internaciÃ³n en establecimientos pÃºblicos o privados de las personas que por su estado sÃ­quico o por los trastornos de su conducta, signifiquen peligro para sÃ­ mismas o para terceros;
 6Âº) ajustarse a lo establecido en las disposiciones legales vigentes para prescribir alcaloides;
-7Âº) prescribir o certificar en formularios que deberÃ¡n llevar impresos en castellano su nombre, apellido, profesiÃ³n, nÃºmero de matrÃ­cula, domicilio y nÃºmero telefÃ³nico cuando corresponda. SÃ³lo podrÃ¡n anunciarse cargos tÃ©cnicos o tÃ­tulos que consten registrados en la SecretarÃ­a de Estado de Salud PÃºblica en las condiciones que se reglamenten. Las prescripciones y/o recetas deberÃ¡n ser manuscritas, formuladas en castellano, fechadas y firmadas.
-La SecretarÃ­a de Estado de Salud PÃºblica podrÃ¡ autorizar el uso de formularios impresos solamente para regÃ­menes dietÃ©ticos o para indicaciones previas a procedimientos de diagnÃ³stico;
+7Âº) Prescribir o certificar en recetas cargadas en formularios electrÃ³nicos o digitales, en las que debe constar la siguiente informaciÃ³n en idioma nacional: nombre, apellido, profesiÃ³n, nÃºmero de matrÃ­cula, domicilio, nÃºmero telefÃ³nico y correo electrÃ³nico cuando corresponda. Solo podrÃ¡n anunciarse cargos tÃ©cnicos o tÃ­tulos que consten registrados en la autoridad competente y en las condiciones que se reglamenten. Las prescripciones y/o recetas deberÃ¡n ser formuladas en idioma nacional, fechadas y firmadas.
+La prescripciÃ³n podrÃ¡ consignar Ãºnicamente con el nombre genÃ©rico del medicamento o denominaciÃ³n comÃºn internacional.
+(Inciso 7Â°) sustituido por art. 310 del Decreto NÂ° 70/2023 B.O. 21/12/2023)Â
 8Âº) extender los certificados de defunciÃ³n de los pacientes fallecidos bajo su asistencia debiendo expresar los datos de identificaciÃ³n, la causa de muerte, el diagnÃ³stico de la Ãºltima enfermedad de acuerdo con la nomenclatura que establezca la SecretarÃ­a de Estado de Salud PÃºblica y los demÃ¡s datos que con fines estadÃ­sticos les fueran requeridos por las autoridades sanitarias;
 9Âº) fiscalizar y controlar el cumplimiento de las indicaciones que imparta a su personal auxiliar y asimismo, de que Ã©stos actÃºen estrictamente dentro de los lÃ­mites de su autorizaciÃ³n, siendo solidariamente responsable si por insuficiente o deficiente control de los actos por Ã©stos ejecutados resultare un daÃ±o para terceras personas.
 ArtÃ­culo 20. â€” Queda prohibido a los profesionales que ejerzan la medicina:
@@ -79,7 +79,7 @@ ArtÃ­culo 20. â€” Queda prohibido a los profesionales que ejerzan la medi
 15Âº) vender cualquier clase de medicamentos;
 16Âº) usar en sus prescripciones signos, abreviaturas o claves que no sean los seÃ±alados en las Facultades de Ciencias MÃ©dicas reconocidas del paÃ­s;
 17Âº) ejercer la profesiÃ³n mientras padezcan enfermedades infectocontagiosas;
-18Âº) practicar intervenciones que provoquen la esterilizaciÃ³n sin que exista indicaciÃ³n terapÃ©utica perfectamente determinada y sin haber agotado todos los recursos conservadores de los Ã³rganos reproductores;
+18Âº) practicar intervenciones que provoquen la imposibilidad de engendrar o concebir sin que medie el consentimiento informado del/ la paciente capaz y mayor de edad o una autorizaciÃ³n judicial cuando se tratase de personas declaradas judicialmente incapaces. (Inciso sustituido por art. 7Âº de la Ley NÂº 26.130 B.O. 29/08/2006)
 19Âº) inducir a los pacientes a proveerse en determinadas farmacias o establecimientos de Ã³ptica u ortopedia;
 20Âº) participar honorarios;
 21Âº) obtener beneficios de laboratorios de anÃ¡lisis, establecimientos que elaboren, distribuyan, comercien o expendan medicamentos, cosmÃ©ticos, productos dietÃ©ticos, prÃ³tesis o cualquier elemento de uso en el diagnÃ³stico, tratamiento o prevenciÃ³n de las enfermedades;
@@ -88,12 +88,16 @@ ArtÃ­culo 20. â€” Queda prohibido a los profesionales que ejerzan la medi
 24Âº) asociarse con farmacÃ©uticos; ejercer simultÃ¡neamente su profesiÃ³n con la de farmacÃ©utico e instalar su consultorio en el local de una farmacia o anexado a la misma;
 25Âº) ejercer simultÃ¡neamente su profesiÃ³n y ser director tÃ©cnico o asociado a un laboratorio de anÃ¡lisis clÃ­nicos. Se exceptÃºan de esta disposiciÃ³n aquellos profesionales que por la Ã­ndole de su especialidad deben contar necesariamente con un laboratorio auxiliar y complementario de la misma.
 CapÃ­tulo II â€” De los Especialistas MÃ©dicos
-ArtÃ­culo 21. â€” Para emplear el tÃ­tulo de especialista y anunciarse como tales, los profesionales que ejerzan la medicina deberÃ¡n acreditar alguna de las condiciones siguientes:
-a) ser profesor universitario en la materia;
-b) poseer el tÃ­tulo de 'especialista' o de capacitaciÃ³n especializada otorgado por Universidad Nacional o Universidad Privada y habilitado por el Estado Nacional;
-c) poseer el tÃ­tulo de 'especialista' otorgada por el Colegio o Sociedad MÃ©dica reconocida de la especialidad y siempre que tales entidades hagan cumplir las siguientes exigencias: acreditar antigÃ¼edad en el ejercicio de la especialidad, valoraciÃ³n de los tÃ­tulos, antecedentes y trabajos y examen teÃ³rico prÃ¡ctico. En cada caso la SecretarÃ­a de Estado de Salud PÃºblica fijarÃ¡ las condiciones mÃ­nimas que exigirÃ¡ para el reconocimiento de tales tÃ­tulos;
-d) poseer certificado de 'especialista' otorgado por la SecretarÃ­a de Estado de Salud PÃºblica, previa certificaciÃ³n de antigÃ¼edad de cinco (5) aÃ±os en el ejercicio de la especialidad en servicios hospitalarios, aprobados y previamente reconocidos por la SecretarÃ­a de Estado de Salud PÃºblica.
-El reconocimiento y aprobaciÃ³n de los servicios hospitalarios en los que se podrÃ¡ acreditar antigÃ¼edad a los efectos del pÃ¡rrafo precedente, serÃ¡ efectuado por una ComisiÃ³n Asesora que para cada especialidad designarÃ¡ la SecretarÃ­a de Estado de Salud PÃºblica y que deberÃ¡ estar integrada por tres funcionarios de la misma, un representante de la Facultad de Medicina y un representante del Colegio de AsociaciÃ³n Profesional reconocida de la especialidad. En cada caso el Secretario de Estado de Salud PÃºblica fijarÃ¡ las condiciones mÃ­nimas a exigir a los servicios que soliciten su reconocimiento.
+ArtÃ­culo 21. â€” Para emplear el tÃ­tulo o certificado de especialista y anunciarse como tales, los profesionales que ejerzan la medicina deberÃ¡n acreditar alguna de las condiciones siguientes para obtener la autorizaciÃ³n del Ministerio de Salud y AcciÃ³n Social:
+a) Poseer certificaciÃ³n otorgada por comisiones especiales de evaluaciÃ³n designadas al efecto por la autoridad de aplicaciÃ³n, en las condiciones que se reglamenten, las que deberÃ¡n incluir como mÃ­nimo acreditaciÃ³n de (cinco) 5 aÃ±os de egresado y (tres) 3 de antigÃ¼edad de ejercicio de la especialidad; valoraciÃ³n de tÃ­tulos, antecedentes y trabajos; y examen de competencia;
+b) Poseer tÃ­tulo de especialista o de capacitaciÃ³n especializada otorgado o revalidado por universidad nacional o privada reconocida por el Estado;
+c) Ser profesor universitario por concurso de la materia y en actividad;
+d) Poseer certificaciÃ³n otorgada por entidad cientÃ­fica de la especialidad reconocida a tal efecto por la autoridad de aplicaciÃ³n, de acuerdo a las condiciones reglamentarias;
+e) Poseer certificado de aprobaciÃ³n de residencia profesional completo, no menor de (tres) 3 aÃ±os, extendido por instituciÃ³n pÃºblica o privada reconocida a tal efecto por la autoridad de aplicaciÃ³n y en las condiciones que se reglamenten.
+La autorizaciÃ³n oficial tendrÃ¡ una duraciÃ³n de (cinco) 5 aÃ±os y podrÃ¡ ser revalidada cada (cinco) 5 aÃ±os mediante acreditaciÃ³n, durante ese lapso, de antecedentes que demuestren continuidad en la especialidad y una entrevista personal o examen de competencia, de acuerdo a la reglamentaciÃ³n.
+La autoridad de aplicaciÃ³n elaborarÃ¡ una nÃ³mina de especialidades reconocidas, actualizada periÃ³dicamente con la participaciÃ³n de las universidades e instituciones reconocidas.
+El Ministerio de Salud y AcciÃ³n Social, a travÃ©s del organismo competente, llevarÃ¡ un registro de especialistas, actualizado permanentemente.
+(ArtÃ­culo sustituido por art. 1Âº de la Ley NÂº 23.873 B.O. 30/10/1990)
 CapÃ­tulo III â€” De las anestesias generales
 ArtÃ­culo 22. â€” Las anestesias generales y regionales deberÃ¡n ser indicadas, efectuadas y controladas en todas sus fases por mÃ©dicos, salvo casos de fuerza mayor.
 En los quirÃ³fanos de los establecimientos asistenciales oficiales o privados, deberÃ¡ llevarse un libro registro en el que conste: las intervenciones quirÃºrgicas efectuadas, datos de identificaciÃ³n del equipo quirÃºrgico, del mÃ©dico a cargo de la anestesia y del tipo de anestesia utilizada.
@@ -156,14 +160,18 @@ ArtÃ­culo 30. â€” Queda prohibido a los profesionales que ejerzan la odon
 27) delegar en su personal auxiliar facultades, funciones o atribuciones inherentes o privativas de su profesiÃ³n;
 28) actuar bajo relaciÃ³n de dependencia con quienes ejerzan actividades de colaboraciÃ³n de la medicina u odontologÃ­a.
 CapÃ­tulo II â€” De los Especialistas OdontÃ³logos
-ArtÃ­culo 31. â€” Para emplear el tÃ­tulo de especialista, ejercer y anunciarse como tales, los profesionales que ejerzan la odontologÃ­a deberÃ¡n acreditar alguna de las condiciones siguientes:
-a) Ser profesor universitario en la materia;
-b) poseer el tÃ­tulo de 'especialista' o de capacitaciÃ³n especializada otorgado por Universidad Nacional o Universidad Privada y habilitado por el Estado Nacional;
-c) poseer tÃ­tulo de 'especialista' otorgado por el Colegio o Sociedad OdontolÃ³gica reconocida de la especialidad y siempre que tales entidades hagan cumplir las siguientes exigencias: acreditar antigÃ¼edad en el ejercicio de la especialidad, valoraciÃ³n de los tÃ­tulos, antecedentes y trabajos y examen teÃ³rico prÃ¡ctico. En cada caso la SecretarÃ­a de Estado de Salud PÃºblica fijarÃ¡ las condiciones mÃ­nimas que exigirÃ¡ para el reconocimiento de tales tÃ­tulos;
-d) poseer certificado de 'especialista' otorgado por la SecretarÃ­a de Estado de Salud PÃºblica previa certificaciÃ³n de antigÃ¼edad de cinco (5) aÃ±os en el ejercicio de la especialidad en servicios hospitalarios aprobados y previamente reconocidos por la SecretarÃ­a de Estado de Salud PÃºblica.
-El reconocimiento y aprobaciÃ³n de los servicios hospitalarios en los que se podrÃ¡ acreditar antigÃ¼edad a los efectos del pÃ¡rrafo precedente serÃ¡ efectuado por una ComisiÃ³n Asesora que para cada especialidad designarÃ¡ la SecretarÃ­a de Estado de Salud PÃºblica y que deberÃ¡ estar integrada por tres funcionarios de la misma, un representante de la Facultad de OdontologÃ­a y un representante del Colegio o AsociaciÃ³n Profesional reconocida de la especialidad. En cada caso el Secretario de Estado de Salud PÃºblica fijarÃ¡ las condiciones mÃ­nimas a exigir a los servicios que soliciten su reconocimiento.
+ArtÃ­culo 31. â€” Para emplear el tÃ­tulo o certificaciÃ³n de especialista y anunciarse como tales, los profesionales que ejerzan la odontologÃ­a, deberÃ¡n acreditar alguna de las condiciones siguientes para obtener la autorizaciÃ³n del Ministerio de Salud y AcciÃ³n Social:
+a) Poseer certificaciÃ³n otorgada por comisiones especiales de evaluaciÃ³n designadas al efecto por la autoridad de aplicaciÃ³n, en las condiciones que se reglamenten, las que deberÃ¡n incluir como mÃ­nimo acreditaciÃ³n de (cinco) 5 aÃ±os de egresado y (tres) 3 de antigÃ¼edad de ejercicio de la especialidad; valoraciÃ³n de tÃ­tulos, antecedentes y trabajos; y examen de competencia;
+b) Poseer tÃ­tulo de especialista o de capacitaciÃ³n especializada otorgado o revalidado por universidad nacional o privada reconocida por el Estado;
+c) Ser profesor universitario por concurso de la materia y en actividad;
+d) Poseer certificaciÃ³n otorgada por entidad cientÃ­fica de la especialidad reconocida a tal efecto por la autoridad de aplicaciÃ³n, de acuerdo a las condiciones reglamentarias;
+e) Poseer certificado de aprobaciÃ³n de residencia profesional completo, no menor de tres aÃ±os, extendido por instituciÃ³n pÃºblica o privada reconocida a tal efecto por la autoridad de aplicaciÃ³n y en las condiciones que se reglamenten.
+La autorizaciÃ³n oficial tendrÃ¡ una duraciÃ³n de (cinco) 5 aÃ±os y podrÃ¡ ser revalidada cada (cinco) 5 aÃ±os mediante acreditaciÃ³n, durante ese lapso, de antecedentes que demuestren continuidad en la especialidad, y una entrevista personal o examen de competencia, de acuerdo a la reglamentaciÃ³n.
+La autoridad de aplicaciÃ³n elaborarÃ¡ una nÃ³mina de especialidades reconocidas, actualizadas periÃ³dicamente con la participaciÃ³n de las universidades e instituciones reconocidas.
+El Ministerio de Salud y AcciÃ³n Social a travÃ©s del organismo competente, llevarÃ¡ un registro de especialista, actualizado permanentemente.
+(ArtÃ­culo sustituido por art. 2Âº de la Ley NÂº 23.873 B.O. 30/10/1990)
 TITULO IV â€” DE LOS ANALISIS
-Capitulo I â€” De los AnÃ¡lisis ClÃ­nicos
+CapÃ­tulo I â€” De los AnÃ¡lisis ClÃ­nicos
 ArtÃ­culo 32. â€” Los anÃ¡lisis quÃ­micos, fÃ­sicos, biolÃ³gicos o bacteriolÃ³gicos aplicados a la medicina sÃ³lo podrÃ¡n ser realizados por los siguientes profesionales:
 a) mÃ©dicos y doctores en medicina;
 b) bioquÃ­micos y doctores en bioquÃ­mica;
@@ -225,6 +233,13 @@ OrtÃ³pticos.
 Visitadoras de Higiene.
 TÃ©cnicos en Ortesis y PrÃ³tesis.
 TÃ©cnicos en Calzado OrtopÃ©dico.
+Pedicuros (Actividad incorporada por art. 1Âº del Decreto NÂº 1424/73 B.O. 01/03/1973)
+Agentes de propaganda mÃ©dica (Actividad incorporada por art. 1Âº del Decreto NÂº 74/74 B.O. 07/02/1974, abrogado por Decreto NÂº 2915/76 B.O. 26/11/76)
+Instrumentadores de CirugÃ­a (Actividad incorporada por art. 1Âº del Decreto NÂº 1226/74 B.O. 04/11/1974)
+TÃ©cnicos Industriales en Alimentos (Actividad incorporada por art. 1Âº del Decreto NÂº 1423/80 B.O. 16/07/1980)
+CitotÃ©cnicos (Actividad incorporada por art. 1Âº del Decreto NÂº 760/82 B.O. 21/04/1982)
+TÃ©cnicos en EsterilizaciÃ³n (Actividad incorporada por art. 1Âº del Decreto NÂº 794/03 B.O. 04/04/2003)
+Licenciados en producciÃ³n de bioimÃ¡genes (Actividad incorporada por art. 1Âº del Decreto NÂº 1003/03 B.O. 31/10/2003)
 ArtÃ­culo 43. â€” El Poder Ejecutivo Nacional podrÃ¡ reconocer e incorporar nuevas actividades de colaboraciÃ³n cuando lo propicie la SecretarÃ­a de Estado de Salud PÃºblica, previo informe favorable de las Universidades.
 ArtÃ­culo 44. â€” PodrÃ¡n ejercer las actividades a que se refiere el artÃ­culo 42:
 a) los que tengan tÃ­tulo otorgado por Universidad Nacional o Universidad Privada y habilitado por el Estado Nacional;
@@ -281,13 +296,7 @@ a) Efectuar asistencia de enfermos sin indicaciÃ³n y/o prescripciÃ³n mÃ©di
 b) Realizar exÃ¡menes fuera de la zona corporal para la que hayan recibido indicaciÃ³n de tratamiento;
 c) Realizar indicaciones terapÃ©uticas fuera de las especÃ­ficamente autorizadas.
 CAPITULO IV â€” DE LAS ENFERMERAS
-ArtÃ­culo 58. â€” EntiÃ©ndese por ejercicio de la enfermerÃ­a profesional la ejecuciÃ³n habitual, como personal colaborador de mÃ©dico u odontÃ³logo, de actividades relacionadas con el cuidado y asistencia del individuo enfermo.
-ArtÃ­culo 59. â€” Los que ejerzan la enfermerÃ­a podrÃ¡n actuar Ãºnicamente por indicaciÃ³n y bajo control mÃ©dico en los lÃ­mites de la autorizaciÃ³n de su tÃ­tulo y en las condiciones que se reglamenten.
-ArtÃ­culo 60. â€” La enfermerÃ­a podrÃ¡ ser ejercida en los siguientes niveles:
-a) Enfermero/a universitario por los que poseen tÃ­tulo universitario en las condiciones establecidas en el artÃ­culo 44, y en los lÃ­mites que se reglamenten;
-b) Enfermero/a diplomado por los que posean tÃ­tulo otorgado en escuelas reconocidas por la SecretarÃ­a de Estado de Salud PÃºblica, en los lÃ­mites que se reglamenten;
-c) Auxiliar de enfermerÃ­a por los que posean tÃ­tulo otorgado por escuelas reconocidas por la SecretarÃ­a de Estado de Salud PÃºblica en los lÃ­mites que se reglamenten.
-ArtÃ­culo 61. â€” ConsidÃ©rase enfermera/o especializada a aquellas personas que ademÃ¡s de su tÃ­tulo han aprobado cursos de especializaciÃ³n reconocidos por la SecretarÃ­a de Estado de Salud PÃºblica.
+(CapÃ­tulo derogado por art. 27 de la Ley NÂº 24.004 B.O. 28/10/1991)
 CAPITULO V â€” DE LOS TERAPISTAS OCUPACIONALES
 ArtÃ­culo 62. â€” Se entiende por ejercicio de la terapia ocupacional la aplicaciÃ³n de procedimientos destinados a la rehabilitaciÃ³n fÃ­sica y/o mental de invÃ¡lidos, incapacitados, lesionados o enfermos; o como medio para su evaluaciÃ³n funcional, empleando actividades laborales, artÃ­sticas, recreativas o sociales.
 ArtÃ­culo 63. â€” La terapia ocupacional podrÃ¡ ser ejercida por las personas que tengan tÃ­tulo de terapistas ocupacional acorde con lo dispuesto en el artÃ­culo 44 en las condiciones que se reglamenten.
@@ -297,6 +306,7 @@ CapÃ­tulo VI â€” De los Opticos TÃ©cnicos
 ArtÃ­culo 66. â€” Se entiende por ejercicio de la Ã³ptica tÃ©cnica, anunciar, confeccionar o expender medios Ã³pticos destinados a ser interpuestos entre el campo visual y el ojo humano.
 ArtÃ­culo 67. â€” La Ã³ptica tÃ©cnica podrÃ¡ ser ejercida por los que posean el tÃ­tulo de Optico TÃ©cnico; Experto en Optica o Perito Optico, acorde con lo dispuesto por el artÃ­culo 44Âº, en las condiciones que se reglamenten.
 ArtÃ­culo 68. â€” El despacho al pÃºblico de anteojos de todo tipo (protectores, correctores y/o filtrantes) y todo otro elemento que tenga por fin interponerse en el campo visual para corregir sus vicios, sÃ³lo podrÃ¡ tener lugar en las casas de Ã³ptica previamente habilitadas.
+(Nota Infoleg: por art. 1Âº de la ResoluciÃ³n NÂº 102/95 del Ministerio de EconomÃ­a, Obras y Servicios PÃºblicos B.O. 11/08/1995 se interpreta que lo dispuesto por el artÃ­culo 1Âº del Decreto NÂº 2284/91 ratificado por Ley NÂº 24.307 ha dejado sin efecto la aplicaciÃ³n del presente artÃ­culo en lo referente al expendio de los productos que tengan por finalidad interponerse en el campo visual sin fines terapÃ©uticos)
 ArtÃ­culo 69. â€” Los que ejerzan la Ã³ptica podrÃ¡n actuar Ãºnicamente por prescripciÃ³n mÃ©dica, debiendo limitar su actuaciÃ³n a la elaboraciÃ³n y adaptaciÃ³n del medio Ã³ptico y, salvo lo que exige la adaptaciÃ³n mecÃ¡nica del lente de contacto, no podrÃ¡n realizar acto alguno sobre el Ã³rgano de visiÃ³n del paciente que implique un examen con fines de diagnÃ³stico, prescripciÃ³n y/o tratamiento.
 ArtÃ­culo 70. â€” Toda persona que desee instalar una casa de Ã³ptica o de venta de lentes deberÃ¡ requerir la autorizaciÃ³n previa a la SecretarÃ­a de Estado de Salud PÃºblica, debiendo Ã©sta reunir las condiciones que se reglamenten.
 Las casas de Ã³ptica de Obras Sociales, entidades mutuales o asociaciones de bien pÃºblico deberÃ¡n ser de propiedad exclusiva de la asociaciÃ³n o entidad permisionaria, no pudiendo ser cedidas ni dadas en concesiÃ³n o locaciÃ³n ni explotadas por terceras personas.
@@ -305,21 +315,9 @@ ArtÃ­culo 72. â€” Toda persona que desee instalar una casa para la confec
 ArtÃ­culo 73. â€” Los Ã³pticos tÃ©cnicos podrÃ¡n realizar el ejercicio de su actividad exclusivamente en establecimientos oficiales o privados, en establecimientos comerciales habilitados y controlados por la SecretarÃ­a de Estado de Salud PÃºblica, en las condiciones que se reglamenten.
 Los Ã³pticos tÃ©cnicos no podrÃ¡n tener su taller en un consultorio mÃ©dico o anexado al mismo, ni podrÃ¡n anunciar exÃ¡menes o indicar determinado facultativo.
 CapÃ­tulo VII â€” De los MecÃ¡nicos para Dentistas
-ArtÃ­culo 74. â€” Se entiende por ejercicio de la mecÃ¡nica para dentistas anunciar y/o elaborar prÃ³tesis dentales.
-ArtÃ­culo 75. â€” La mecÃ¡nica para dentistas podrÃ¡ ser ejercida por las personas que posean el tÃ­tulo de mecÃ¡nico para dentistas, acordes con lo dispuesto por el artÃ­culo 44Âº, en las condiciones que se reglamenten.
-ArtÃ­culo 76. â€” Los que ejerzan la mecÃ¡nica para dentistas podrÃ¡n actuar Ãºnicamente efectuando la parte mecÃ¡nica de las prÃ³tesis dentales, siempre por indicaciÃ³n escrita de un odontÃ³logo habilitado, no pudiendo actuar o realizar maniobras en la boca humana, prestar asistencia o tener relaciÃ³n directa con los enfermos.
-Los mecÃ¡nicos para dentistas deberÃ¡n llevar un libro registro, en el cual consignarÃ¡n los trabajos que reciban para su ejecuciÃ³n, en las condiciones que se reglamenten.
-Los mecÃ¡nicos para dentistas no podrÃ¡n tener en sus talleres, bajo ningÃºn concepto, sillÃ³n dental y/o instrumental propio de un profesional odontÃ³logo. La simple tenencia de estos elementos los harÃ¡ pasibles de las sanciones previstas en esta ley.
-ArtÃ­culo 77. â€” Los mecÃ¡nicos para dentistas podrÃ¡n realizar el ejercicio de su actividad exclusivamente en establecimientos asistenciales o privados habilitados o en talleres habilitados y controlados por la SecretarÃ­a de Estado de Salud PÃºblica, en las condiciones que se reglamenten.
-En el caso que un odontÃ³logo elabore sus prÃ³tesis y tenga bajo su dependencia un mecÃ¡nico para dentistas, el taller no podrÃ¡ estar ubicado en el mismo local o unidad domiciliaria, y dicho taller deberÃ¡ ser habilitado y controlado por la SecretarÃ­a de Estado de Salud PÃºblica.
-ArtÃ­culo 78. â€” Los mecÃ¡nicos para dentistas no podrÃ¡n ofrecer sus servicios al pÃºblico; sÃ³lo podrÃ¡n anunciarse u ofrecer sus servicios a profesionales odontÃ³logos, directamente o en revistas especializadas en odontologÃ­a, no pidiendo utilizar otra denominaciÃ³n que la que especÃ­ficamente le confiere su tÃ­tulo.
-Tampoco podrÃ¡n expender y/o entregar al pÃºblico materiales o prÃ³tesis elaboradas.
+(CapÃ­tulo derogado por art. 12 de la Ley NÂº 23.752 B.O. 13/10/89)
 CapÃ­tulo VIII â€” De los Dietistas
-ArtÃ­culo 79. â€” Se considera actividad de los dietistas la indicaciÃ³n de las formas de preparaciÃ³n y/o elaboraciÃ³n y su control, de regÃ­menes alimenticios, pudiendo tambiÃ©n actuar como agente de divulgaciÃ³n en el pÃºblico, de conocimientos higiÃ©nicos dietÃ©ticos relacionados con la alimentaciÃ³n.
-ArtÃ­culo 80. â€” Dicha actividad podrÃ¡ ser ejercida por las personas que posean el tÃ­tulo de Dietista, acorde con lo dispuesto por el artÃ­culo 44, en las condiciones que se reglamenten.
-ArtÃ­culo 81. â€” Los dietistas actuarÃ¡n Ãºnicamente por prescripciÃ³n y bajo control mÃ©dico.
-ArtÃ­culo 82. â€” Los dietistas podrÃ¡n realizar el ejercicio de su actividad Ãºnicamente en establecimientos asistenciales, oficiales o privados, habilitados.
-PodrÃ¡n anunciar u ofrecer sus servicios Ãºnicamente a instituciones asistenciales y a profesionales.
+(CapÃ­tulo derogado por art. 17 de la Ley NÂº 24.301 B.O. 10/01/1994. Vigencia: a los noventa (90) dÃ­as de su publicaciÃ³n)
 CapÃ­tulo IX â€” De los Auxiliares de RadiologÃ­a
 ArtÃ­culo 83. â€” Se entiende como ejercicio auxiliar de radiologÃ­a la obtenciÃ³n de radiografÃ­as y las labores correspondientes de cÃ¡mara oscura.
 ArtÃ­culo 84. â€” PodrÃ¡n ejercer como auxiliares de radiologÃ­a los que tengan tÃ­tulo de tÃ©cnicos en radiologÃ­a, ayudantes de radiologÃ­a y/o radiÃ³grafos, acordes con lo dispuesto en el artÃ­culo 44Âº, en las condiciones que se reglamenten.
@@ -333,11 +331,7 @@ ArtÃ­culo 89. â€” Los que ejerzan como auxiliares de siquiatrÃ­a podrÃ
 ArtÃ­culo 90. â€” Los auxiliares de siquiatrÃ­a podrÃ¡n ejercer su actividad exclusivamente en establecimientos oficiales o privados y como personal auxiliar de mÃ©dico especialista habilitado.
 DeberÃ¡n solicitar de la SecretarÃ­a de Estado de Salud PÃºblica la correspondiente autorizaciÃ³n.
 PodrÃ¡n anunciar u ofrecer sus servicios Ãºnicamente a instituciones asistenciales y a mÃ©dicos especialistas.
-ArtÃ­culo 91. â€” Los psicÃ³logos podrÃ¡n actuar:
-a) en psicopatologÃ­a Ãºnicamente como colaboradores del mÃ©dico especializado en siquiatrÃ­a, por su indicaciÃ³n y bajo su supervisiÃ³n, control y con las responsabilidades emergentes de los artÃ­culos 3Â°, 4Â° y 19, inciso 9; debiendo limitar su actuaciÃ³n a la obtenciÃ³n de tests psicolÃ³gicos y a la colaboraciÃ³n en tareas de investigaciÃ³n.
-b) en medicina de recuperaciÃ³n o rehabilitaciÃ³n como colaboradores del mÃ©dico especializado y con las mismas limitaciones del inciso precedente.
-Para actuar en tal carÃ¡cter deberÃ¡n solicitar autorizaciÃ³n previa a la SecretarÃ­a de Estado de Salud PÃºblica y cumplir los requisitos que la misma establezca.
-Les estÃ¡ prohibido toda actividad con personas enfermas fuera de lo expresamente autorizado en los pÃ¡rrafos precedentes, asimismo como la prÃ¡ctica del sicoanÃ¡lisis y la utilizaciÃ³n de psicodrogas.
+ArtÃ­culo 91. â€” (ArtÃ­culo derogado por art. 10 de la Ley NÂº 23.277 B.O. 15/11/1985)
 CapÃ­tulo XI â€” De los Auxiliares de Laboratorio
 ArtÃ­culo 92. â€” Se entiende como ejercicio auxiliar de laboratorio las tareas secundarias de laboratorio, con exclusiÃ³n de la interpretaciÃ³n de datos analÃ­ticos y/o pruebas funcionales y/o diagnÃ³stico.
 ArtÃ­culo 93. â€” PodrÃ¡n ejercer la actividad a que se refiere el artÃ­culo precedente los que posean tÃ­tulo auxiliar de laboratorio o tÃ­tulo de Doctor o Licenciado en Ciencias BiolÃ³gicas, acorde con lo dispuesto por el artÃ­culo 44Âº, en las condiciones que se reglamenten.
@@ -390,7 +384,8 @@ ArtÃ­culo 125. â€” En uso de sus atribuciones de gobierno de las matrÃ­
 En caso de peligro para la salud pÃºblica podrÃ¡ suspenderla preventivamente por un tÃ©rmino no mayor a noventa (90) dÃ­as, mediante resoluciÃ³n fundada.
 ArtÃ­culo 126. â€” Las infracciones a lo dispuesto en la presente ley, a las reglamentaciones que en su consecuencia se dicten y a las disposiciones complementarias que dicte la SecretarÃ­a de Estado de Salud PÃºblica serÃ¡n penadas por los organismos competentes de la misma con:
 a) apercibimiento;
-b) multa de cinco mil (m$n.5.000) a cinco millones (m$n.5.000.000) de pesos moneda nacional;
+b) Multa de un millÃ³n de pesos ($ 1.000.000) a cuatrocientos millones de pesos ($ 400.000.000), susceptible de ser aumentada hasta el dÃ©cuplo del mÃ¡ximo establecido, en caso de reincidencia; (Inciso sustituido por art. 1Âº de la Ley NÂº 22.650 B.O. 11/10/1982)
+(Nota Infoleg: las actualizaciones a los montos consignados en el presente inciso pueden consultarse clickeando en el enlace )
 c) inhabilitaciÃ³n en el ejercicio de un (1) mes a cinco (5) aÃ±os (suspensiÃ³n temporaria de la matrÃ­cula);
 d) clausura total o parcial, temporaria o definitiva del consultorio, clÃ­nica, instituto, sanatorio, laboratorio o cualquier otro local o establecimiento donde actuaren las personas que hayan cometido la infracciÃ³n.
 La SecretarÃ­a de Estado de Salud PÃºblica de la NaciÃ³n, a travÃ©s de sus organismos competentes, estÃ¡ facultada para disponer los alcances de la medida, aplicando las sanciones separada o conjuntamente, teniendo en cuenta los antecedentes del imputado, la gravedad de la falta y sus proyecciones desde el punto de vista sanitario.
@@ -407,18 +402,21 @@ ArtÃ­culo 132. â€” Si no compareciere el imputado a la segunda citaciÃ³
 Cuando por razones sanitarias sea necesaria la comparecencia del imputado, se podrÃ¡ requerir el auxilio de la fuerza pÃºblica, a tales efectos.
 ArtÃ­culo 133. â€” Cuando la sanciÃ³n a imponerse fuera la de inhabilitaciÃ³n por mÃ¡s de un aÃ±o, el asunto serÃ¡ pasado previamente en consulta al seÃ±or Procurador del Tesoro de la NaciÃ³n.
 ArtÃ­culo 134. â€” Toda resoluciÃ³n definitiva deberÃ¡ ser notificada al interesado, quedando definitivamente consentida a los cinco (5) dÃ­as de la notificaciÃ³n si no presentara dentro de ese plazo el recurso establecido en el artÃ­culo siguiente.
-ArtÃ­culo 135. â€” Contra las resoluciones que dicten los organismos competentes de la SecretarÃ­a de Estado de Salud PÃºblica, sÃ³lo podrÃ¡ interponerse recurso de nulidad y apelaciÃ³n ante el Juzgado de Primera Instancia en lo Federal y Contencioso Administrativo, cuando se trate de penas de clausura, multa superior a cien mil pesos moneda nacional (m$n. 100.000.â€” o inhabilitaciÃ³n establecidas en el artÃ­culo 126Âº, dentro del plazo fijado por el artÃ­culo 134Âº, y tratÃ¡ndose de penas pecuniarias previo pago del total de la multa y dentro del mismo plazo.
-En los demÃ¡s casos las resoluciones que se dicten harÃ¡n cosa juzgada.
+ArtÃ­culo 135. â€” Contra las resoluciones que dicten los organismos competentes de la autoridad sanitaria nacional, sÃ³lo podrÃ¡ interponerse recurso de nulidad y apelaciÃ³n ante el Juzgado Nacional de Primera Instancia Federal en lo Contencioso Administrativo y dentro del plazo fijado por el artÃ­culo 134, cuando se trate de penas de inhabilitaciÃ³n o clausura establecidas en el artÃ­culo126, y en las penas pecuniarias, previstas en este Ãºltimo artÃ­culo y en el 140, previo pago del total de la multa
+(ArtÃ­culo sustituido por art. 2Âº de la Ley NÂº 22.650 B.O. 11/10/1982)
 ArtÃ­culo 136. â€” En los recursos interpuestos ante el Ã³rgano jurisdiccional de acuerdo con lo establecido en el artÃ­culo precedente, se correrÃ¡ vista a la SecretarÃ­a de Estado de Salud PÃºblica.
 ArtÃ­culo 137. â€” En ningÃºn caso se dejarÃ¡n en suspenso por la aplicaciÃ³n de los principios de la condena condicional las sancionen impuestas por infracciÃ³n a las disposiciones de la presente ley, de su reglamentaciÃ³n o de las disposiciones que se dicten en consecuencia, y aquÃ©llas una vez consentidas o confirmadas, podrÃ¡n ser publicadas oficialmente, expresando el nombre de los infractores, la infracciÃ³n cometida y la pena que le fuera impuesta.
 ArtÃ­culo 138. â€” Cuando la SecretarÃ­a de Estado de Salud PÃºblica efectÃºe denuncias por infracciones a las disposiciones del capÃ­tulo 'Delitos contra la Salud PÃºblica', del CÃ³digo Penal, deberÃ¡ remitirse al Ã³rgano jurisdiccional formulando las consideraciones de hecho y de derecho referentes a la misma.
 Los agentes fiscales intervinientes solicitarÃ¡n la colaboraciÃ³n de un funcionario letrado de la SecretarÃ­a de Estado de Salud PÃºblica para la atenciÃ³n de la causa, suministro de informes, antecedentes, pruebas y todo elemento que pueda ser Ãºtil para un mejor desenvolvimiento del trÃ¡mite judicial, pudiendo, ademÃ¡s, acompaÃ±ar al agente fiscal a las audiencias que se celebren durante la tramitaciÃ³n de la causa.
 ArtÃ­culo 139. â€” En el caso de que no fueran satisfechas las multas impuestas una vez consentidas, la SecretarÃ­a de Estado de Salud PÃºblica elevarÃ¡ los antecedentes al Juzgado Nacional de Primera Instancia en lo Federal y Contencioso Administrativo para que las haga efectivas por vÃ­a de apremio y el Ministerio Fiscal o el Apoderado Fiscal ejercerÃ¡n en el juicio la representaciÃ³n de la NaciÃ³n.
-ArtÃ­culo 140. â€” Los inspectores o funcionarios debidamente autorizados de la SecretarÃ­a de Estado de Salud PÃºblica tendrÃ¡n la facultad de penetrar en los locales donde se ejerzan actividades aprehendidas por la presente ley durante las horas destinadas a su ejercicio y, aun cuando mediaren negativas del propietario, director o encargado, estarÃ¡n autorizados a penetrar en tales lugares cuando haya motivo fundado para creer que se estÃ¡ cometiendo una infracciÃ³n a las normas de esta ley.
-Las autoridades policiales deberÃ¡n prestar el concurso pertinente a solicitud de aquÃ©llas para el cumplimiento de sus funciones.
-La negativa injustificada del propietario, director o encargado del local o establecimiento, lo harÃ¡ pasible de una multa de cincuenta mil ($ 50.000) a quinientos mil ($ 500.000) pesos moneda nacional, segÃºn sus antecedentes, gravedad de la falta y/o proyecciones de Ã©sta desde el punto de vista sanitario.
-Los jueces, con habilitaciÃ³n de dÃ­a y hora, acordarÃ¡n de inmediato a los funcionarios designados por los organismos competentes de la SecretarÃ­a de Estado de Salud PÃºblica, la orden de allanamiento y el auxilio de la fuerza pÃºblica si estas medidas son solicitadas por aquellos organismos.
-ArtÃ­culo 141. â€” El Poder Ejecutivo Nacional podrÃ¡ actualizar el monto de las multas cuando las circunstancias asÃ­ lo hicieren aconsejable.
+ArtÃ­culo 140. â€” Los inspectores o funcionarios debidamente autorizados por la autoridad sanitaria nacional, tendrÃ¡n la facultad de penetrar a los locales donde se ejerzan las actividades comprendidas por la presente Ley durante las horas destinadas a su ejercicio.
+Las autoridades policiales deberÃ¡n prestar el concurso pertinente a solicitud de aquÃ©llos para el cumplimiento de sus funciones.
+La negativa injustificada del propietario, director o encargado del local o establecimiento, lo harÃ¡ pasible de una multa de diez millones de pesos ($ 10.000.000) a cien millones de pesos ($ 100.000.000), segÃºn sus antecedentes, gravedad de la falta y/o proyecciones de Ã©sta desde el punto de vista sanitario.
+(Nota Infoleg: las actualizaciones a los montos consignados en el presente pÃ¡rrafo pueden consultarse clickeando en el enlace )
+Los jueces con habilitaciÃ³n de dÃ­a y hora, acordarÃ¡n de inmediato a los funcionarios designados por los organismos competentes de la autoridad sanitaria nacional, la orden de allanamiento y el auxilio de la fuerza pÃºblica, si estas medidas son solicitadas por aquellos organismos.
+(ArtÃ­culo sustituido por art. 3Âº de la Ley NÂº 22.650 B.O. 11/10/1982)
+ArtÃ­culo 141. â€” FacÃºltase al Poder Ejecutivo Nacional a actualizar, por intermedio del Ministerio de Salud PÃºblica y Medio Ambiente, los montos de las sanciones de multas tomando como base de cÃ¡lculo la variaciÃ³n semestral registrada al 1Âº de enero y al 1Âº de julio de cada aÃ±o en el Ã­ndice de precios al por mayor â€”Nivel Generalâ€”, que elabore el Instituto Nacional de EstadÃ­stica y Censos o el organismo que lo reemplazare.
+(ArtÃ­culo sustituido por art. 4Âº de la Ley NÂº 22.650 B.O. 11/10/1982)
 ArtÃ­culo 142. â€” El Poder Ejecutivo Nacional reglamentarÃ¡ la presente ley dentro de los noventa (90) dÃ­as de su promulgaciÃ³n.
 ArtÃ­culo 143. â€” Quedan derogados la Ley NÂº 13.970 y los Decretos nÃºmeros 6.216/44 (Ley 12.912); 40.185/47; 8.453/63 y el Decreto Ley NÂº 3.309/63.
 ArtÃ­culo 144. â€” ComunÃ­quese, publÃ­quese, dÃ©se a la DirecciÃ³n Nacional del Registro Oficial y archÃ­vese.
