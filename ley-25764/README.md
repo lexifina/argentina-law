@@ -7,5 +7,6 @@ Sancionada: 2003-07-23 · Boletín Oficial: 2003-08-13 (N° 30212) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2003-08-22 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/85000-89999/87581/norma.htm> |
+| texto actualizado (InfoLEG) | 2024-03-06 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/85000-89999/87581/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
