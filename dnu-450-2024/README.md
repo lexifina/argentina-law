@@ -1,0 +1,11 @@
+# DNU 450/2024: LEY DE MINISTERIOS - MODIFICACION
+
+INCORPORANSE AL ARTICULO 22 DEL TITULO V DE LA LEY DE MINISTERIOS Nº 22.520 (TEXTO ORDENADO POR DECRETO Nº 438 DEL 12 DE MARZO DE 1992) Y SUS MODIFICATORIAS, COMO INCISOS 27 Y 28. SUPRIMENSE DEL ARTICULO 23 BIS DEL TITULO V DE LA LEY DE MINISTERIOS Nº 22.520 (TEXTO ORDENADO POR DECRETO Nº 438 DEL 12 DE MARZO DE 1992) Y SUS MODIFICATORIAS LOS INCISOS 90 Y 91.
+
+Sancionada: 2024-05-22 · Boletín Oficial: 2024-05-24 (N° 35428) · InfoLEG id 399724
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2024-05-24 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/395000-399999/399724/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
