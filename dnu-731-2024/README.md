@@ -1,0 +1,11 @@
+# DNU 731/2024: MODIFICACION LEY N° 20.744 - PROPINAS
+
+SUSTITUYESE EL ARTICULO 113 DE LA LEY N° 20.744 (T.O. 1976) Y SUS MODIFICACIONES, QUE QUEDARA REDACTADO DE LA SIGUIENTE MANERA: 'ARTICULO 113.- PROPINAS. CUANDO EL TRABAJADOR, CON MOTIVO DEL TRABAJO QUE PRESTE, TUVIESE OPORTUNIDAD DE OBTENER BENEFICIOS O GANANCIAS EN CONCEPTO DE PROPINAS O RECOMPENSAS, NO SERAN CONSIDERADOS PARTE DE LA REMUNERACION'.
+
+Sancionada: 2024-08-13 · Boletín Oficial: 2024-08-14 (N° 35482) · InfoLEG id 402820
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2024-08-14 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/400000-404999/402820/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
