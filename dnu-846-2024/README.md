@@ -1,0 +1,11 @@
+# DNU 846/2024: DISPOSICIONES - MODIFICACION LEY 24241, DECRETOS 331/2022Y 280/2024
+
+SUSTITUYESE EL SEGUNDO PARRAFO DEL INCISO A) DEL ARTICULO 74 DE LA LEY NACIONAL DEL SISTEMA INTEGRADO DE JUBILACIONES Y PENSIONES N° 24.241 Y SUS MODIFICACIONES. SUSTITUYESE EL ARTICULO 11 DEL DECRETO N° 331 DEL 16 DE JUNIO DE 2022. DEROGASE EL ARTICULO 13 DEL DECRETO N° 280 DEL 26 DE MARZO DE 2024.
+
+Sancionada: 2024-09-20 · Boletín Oficial: 2024-09-23 (N° 35510) · InfoLEG id 404360
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2024-09-23 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/400000-404999/404360/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
