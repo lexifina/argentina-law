@@ -1,0 +1,11 @@
+# DNU 942/2024: RECONOCIMIENTO Y PROTECCION AL REFUGIADO - MODIFICACION LEY 26165
+
+RECONOCIMIENTO Y PROTECCION AL REFUGIADO. SUSTITUYESE EL ARTICULO 9° DE LA LEY Nº 26.165 POR EL SIGUIENTE: 'ARTICULO 9°.- NO SERA RECONOCIDA LA CONDICION DE REFUGIADO A LAS PERSONAS EXTRANJERAS QUE SE ENCUENTREN EN ALGUNA DE LAS SIGUIENTES SITUACIONES '. SUSTITUYENSE LOS ARTICULOS 11, 12 Y 50 DE LA LEY Nº 26.165.
+
+Sancionada: 2024-10-21 · Boletín Oficial: 2024-10-22 (N° 35530) · InfoLEG id 405520
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2024-10-23 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/405000-409999/405520/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
