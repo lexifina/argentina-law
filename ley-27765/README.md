@@ -1,0 +1,11 @@
+# Ley 27.765: ACUERDO PARA LA PROTECCION MUTUA DE LAS INDICACIONES GEOGRAFICAS ORIGINARIAS - MERCOSUR
+
+APRUEBASE EL ACUERDO PARA LA PROTECCION MUTUA DE LAS INDICACIONES GEOGRAFICAS ORIGINARIAS EN LOS TERRITORIOS DE LOS ESTADOS PARTE DEL MERCOSUR, SUSCRITO EN LA CIUDAD DE BENTO GONÇALVES REPUBLICA FEDERATIVA DEL BRASIL EL DIA 5 DE DICIEMBRE DE 2019
+
+Sancionada: 2024-10-01 · Boletín Oficial: 2024-10-18 (N° 35528) · InfoLEG id 405401
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2024-10-27 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/405000-409999/405401/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
