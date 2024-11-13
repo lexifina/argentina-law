@@ -1,0 +1,11 @@
+# DNU 1017/2024: HIPOTECAS - DISPOSICIONES
+
+HIPOTECAS DIVISIBLES. PODRAN CONSTITUIRSE HIPOTECAS DIVISIBLES SOBRE INMUEBLES SUJETOS A PROYECTOS INMOBILIARIOS PARA LA POSTERIOR DIVISION Y AFECTACION AL REGIMEN DE PROPIEDAD HORIZONTAL O CONJUNTOS INMOBILIARIOS, O PARA SUBDIVISIONES ORIGINANTES DE PARCELAS DEL DOMINIO COMUN.
+
+Sancionada: 2024-11-12 · Boletín Oficial: 2024-11-13 (N° 35546) · InfoLEG id 406267
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2024-11-13 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/405000-409999/406267/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
