@@ -1,0 +1,2 @@
+ARTICULO 14 septies. - Las personas titulares comprendidas en el inciso c) del artículo 1º de la presente ley tendrán derecho a la percepción de las asignaciones por nacimiento y adopción establecidas en los incisos f) y g) del artículo 6º también de la presente. Para acceder a dichas prestaciones, las personas titulares deberán acreditar el hecho y/o el acto generador pertinente ante la Administración Nacional de la Seguridad Social (ANSES).
+(Artículo incorporado por art. 10 de la Ley N° 27.611 B.O. 15/01/2021)
