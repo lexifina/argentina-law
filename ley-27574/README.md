@@ -7,5 +7,6 @@ Sancionada: 2020-10-30 · Boletín Oficial: 2020-11-19 (N° 34525) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2020-11-20 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/340000-344999/344352/norma.htm> |
+| texto actualizado (InfoLEG) | 2024-12-05 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/340000-344999/344352/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
