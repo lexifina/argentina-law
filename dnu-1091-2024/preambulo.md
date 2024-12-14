@@ -1,0 +1,31 @@
+RÉGIMEN DE CONTRATACIONES DE LA ADMINISTRACIÓN NACIONAL
+Decreto 1091/2024
+DNU-2024-1091-APN-PTE - Decreto N° 1023/2001. Modificación.
+Ciudad de Buenos Aires, 12/12/2024
+VISTO el Expediente N° EX-2024-123665274-APN-SSPU#MCH, la Ley Nº 27.742 de Bases y Puntos de Partida para la Libertad de los Argentinos y el Decreto N° 1023 del 13 de agosto de 2001, sus modificatorios y complementarios, y
+CONSIDERANDO:
+Que por el Decreto Nº 1023/01 se instituyó el Régimen de Contrataciones de la Administración Nacional aplicable a los procedimientos de contratación en los que sean parte las jurisdicciones y entidades comprendidas en el inciso a) del artículo 8º de la Ley Nº 24.156 y sus modificatorias.
+Que en el inciso d) del artículo 25 del mencionado decreto se establecen los supuestos en los que resulta de aplicación el procedimiento de selección por contratación directa.
+Que en el apartado 9 del inciso precitado se prevé la posibilidad de recurrir a este procedimiento de selección del cocontratante cuando se trate de contratos que celebren las jurisdicciones y entidades del ESTADO NACIONAL con las Universidades Nacionales.
+Que, en similar sentido, en el apartado 10 del referido inciso se incluyen los contratos que, previo informe al ex-MINISTERIO DE DESARROLLO SOCIAL, se celebren con personas físicas o jurídicas que se hallaren inscriptas en el Registro Nacional de Efectores de Desarrollo Local y Economía Social, reciban o no financiamiento estatal.
+Que la contratación directa constituye un mecanismo de excepción en materia de contratación administrativa que resulta aplicable exclusivamente a los supuestos expresamente previstos por el ordenamiento jurídico vigente.
+Que mediante el Decreto N° 70/23 se declaró la emergencia pública en materia económica, financiera, fiscal y administrativa, entre otras, hasta el 31 de diciembre de 2025 y se dispuso un programa general de desregulación de la economía a través de la eliminación de barreras y restricciones estatales que impiden su normal desarrollo.
+Que, asimismo, por la Ley Nº 27.742 de Bases y Puntos de Partida para la Libertad de los Argentinos se declaró la emergencia pública en materia administrativa, económica, financiera y energética por el plazo de UN (1) año.
+Que ambas declaraciones de emergencia pública demuestran la gravedad de la situación en la que se encuentra inmerso nuestro país e imponen la obligación de adoptar acciones urgentes tendientes a dar respuesta a esta problemática y evitar que se utilicen recursos públicos en perjuicio de las arcas del Estado y, especialmente, de los contribuyentes.
+Que la SINDICATURA GENERAL DE LA NACIÓN (SIGEN) solicitó a las Unidades de Auditoría Interna un informe sobre los Convenios celebrados entre las dependencias del ESTADO NACIONAL (Ministerios, Organismos, Fondos Fiduciarios y Empresas con participación estatal mayoritaria) y las Universidades Nacionales durante los Ejercicios fiscales 2022 y 2023.
+Que conforme a lo informado por las referidas Unidades, se celebraron más de DOS MIL (2000) convenios entre las Jurisdicciones y Entidades auditadas y las Universidades Nacionales y/o Facultades dependientes de las mismas durante los Ejercicios fiscales 2022 y 2023.
+Que los convenios analizados tienen objetos diversos, entre los que se encuentran servicios de consultoría, asistencia técnica, colaboración, investigación y auditoría.
+Que la cantidad y diversidad de convenios celebrados permite acreditar que la utilización del procedimiento de selección por contratación directa con las Universidades Nacionales ha proliferado de manera irrazonable, lo que contradice su naturaleza excepcional.
+Que la compulsa de diferentes ofertas para la adquisición de bienes o la prestación de servicios aumenta las posibilidades de obtener aquella que sea más conveniente para satisfacer las necesidades del ESTADO NACIONAL.
+Que esa forma de seleccionar al cocontratante asegura la transparencia en la gestión de las contrataciones estatales y promueve la generación de empleo, el desarrollo del sector privado y la competitividad del mercado.
+Que teniendo en consideración el espíritu de la normativa precitada, el contexto descripto, la regla general de la licitación pública como procedimiento de selección del cocontratante y los principios generales que rigen las contrataciones públicas, corresponde sustituir el inciso d) del artículo 25 del Decreto N° 1023/01 y de este modo dejar sin efecto los privilegios irrazonables que atentan contra el interés público comprometido en la adquisición de bienes y/o prestación de servicios por parte del ESTADO NACIONAL.
+Que la proliferación indiscriminada de la modalidad de contratación descripta requiere la adopción de medidas urgentes que permitan garantizar la correcta aplicación de procedimientos licitatorios transparentes con el fin de que el ESTADO NACIONAL obtenga ofertas más convenientes para satisfacer sus necesidades.
+Que con el fin de garantizar un efectivo control de los recursos de la Administración Pública Nacional y asegurar la transparencia de su uso, deviene imperioso efectuar modificaciones al Régimen de Contrataciones de la Administración Nacional aprobado por el Decreto Nº 1023/01.
+Que el escenario descripto configura una circunstancia excepcional que hace imposible seguir los trámites ordinarios previstos por la CONSTITUCIÓN NACIONAL para la sanción de las leyes, resultando urgente y necesario el dictado del presente.
+Que la Ley Nº 26.122 regula el trámite y los alcances de la intervención del H. CONGRESO DE LA NACIÓN respecto de los decretos de necesidad y urgencia dictados por el PODER EJECUTIVO NACIONAL, en virtud de lo dispuesto en el artículo 99, inciso 3 de la CONSTITUCIÓN NACIONAL.
+Que la citada ley determina que la COMISIÓN BICAMERAL PERMANENTE tiene competencia para pronunciarse respecto de la validez o invalidez de los decretos de necesidad y urgencia, así como para elevar el dictamen al plenario de cada Cámara para su expreso tratamiento.
+Que el servicio de asesoramiento jurídico competente ha tomado intervención.
+Que la presente medida se dicta en uso de las atribuciones conferidas por el artículo 99, inciso 3 de la CONSTITUCIÓN NACIONAL.
+Por ello,
+EL PRESIDENTE DE LA NACIÓN ARGENTINA EN ACUERDO GENERAL DE MINISTROS
+DECRETA:
