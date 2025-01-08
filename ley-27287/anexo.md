@@ -69,4 +69,5 @@ Policía Federal Argentina
 Gendarmería Nacional Argentina
 Prefectura Naval Argentina
 Policía de Seguridad Aeroportuaria
+Cruz Roja Argentina (Texto incorporado al Anexo por art. 19 de la Ley Nº 27.547 B.O. 8/6/2020. Vigencia: a partir del día de su publicación en el Boletín Oficial de la Nación.)
 IF-2016-02316296-APN-JGA#MSG
