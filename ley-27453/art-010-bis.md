@@ -1,0 +1,3 @@
+Artículo 10 bis: Los habitantes de los Barrios Populares que integran el RENABAP tienen derecho a acceder a los servicios públicos con calidad, continuidad y cantidad suficientes, sin discriminación.
+Todos los niveles de gobierno y organismos intervinientes deberán implementar las medidas adecuadas para asegurar su inclusión y la asequibilidad para, gradualmente, constituirse en usuarios formales de los servicios públicos, debiendo adaptar las normativas para facilitar la realización de tal derecho.
+(Artículo incorporado por art. 7° de la Ley N° 27.694 B.O. 28/10/2022. Vigencia: a partir del día siguiente al de su publicación en el Boletín Oficial)
