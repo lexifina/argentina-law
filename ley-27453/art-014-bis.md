@@ -1,0 +1,3 @@
+Artículo 14 bis: Declárase la emergencia socio urbana, sanitaria y ambiental en los Barrios Populares identificados en el Registro Nacional de Barrios Populares en Proceso de Integración Urbana (RENABAP), por el plazo de dos (2) años desde la entrada en vigencia de la presente norma.
+Invítase a las provincias y a la Ciudad Autónoma de Buenos Aires a sancionar, para el ámbito de su exclusiva competencia, normas de similar naturaleza a las dispuestas por la presente para el ámbito nacional.
+(Artículo incorporado por art. 10 de la Ley N° 27.694 B.O. 28/10/2022. Vigencia: a partir del día siguiente al de su publicación en el Boletín Oficial)
