@@ -1,0 +1,11 @@
+# Ley 27.467: PRESUPUESTOS DE GASTOS Y RECURSOS DE LA ADMINISTRACION NACIONAL 2019
+
+FIJASE EN LA SUMA DE PESOS CUATRO BILLONES CIENTO SETENTA Y DOS MIL TRESCIENTOS DOCE MILLONES DOSCIENTOS TREINTA Y NUEVE MIL CUATROCIENTOS CUARENTA Y UNO ($ 4.172.312.239.441) EL TOTAL DE LOS GASTOS CORRIENTES Y DE CAPITAL DEL PRESUPUESTO GENERAL DE LA ADMINISTRACION NACIONAL PARA EL EJERCICIO 2019
+
+Sancionada: 2018-11-15 · Boletín Oficial: 2018-12-04 (N° 34008) · InfoLEG id 316974
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto actualizado (InfoLEG) | 2025-07-03 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/315000-319999/316974/texact.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
