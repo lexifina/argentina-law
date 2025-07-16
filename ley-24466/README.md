@@ -7,5 +7,6 @@ Sancionada: 1995-03-15 · Boletín Oficial: 1995-04-07 (N° 28120) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 1995-04-16 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16622/norma.htm> |
+| texto actualizado (InfoLEG) | 2025-07-16 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16622/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
