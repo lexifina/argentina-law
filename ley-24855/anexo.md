@@ -16,3 +16,10 @@ Construcción, mejoramiento o adecuación de la infraestructura ferroviaria.
 Obras que contemplen la construcción, ampliación y mejoramiento de la infraestructura educativa y sanitaria.
 Obras de infraestructura para saneamiento urbano (provisión de agua potable, desagües cloacales o pluviales).
 Obras de infraestructura que posibiliten la radicación de importantes emprendimientos industriales.
+Antedentes Normativos:
+- Artículo 5°, Nota Infoleg: Por art. 2° del Decreto N° 408/2003 B.O. 24/7/2003 se transfirió el FONDO FIDUCIARIO FEDERAL DE INFRAESTRUCTURA REGIONAL del ámbito de la SECRETARIA GENERAL DE LA PRESIDENCIA DE LA NACION al del MINISTERIO DE PLANIFICACION FEDERAL, INVERSION PUBLICA Y SERVICIOS;
+- Artículo 5°, Nota Infoleg: Por art. 1° Decreto N° 1044/2001 B.O. 17/8/2001 setransfirió el Fondo Fiduciario Federal de Infraestructura regional del ámbito del Ministerio de Infraestructura y Vivienda al de la Secretaría General de la Presidencia de la Nación, con su respectivo Consejo de Administración, dotación y patrimonio. Previamente, por art. 1º de la Decisión Administrativa Nº 2/2000, se transfirió el presente Fondo del ámbito de la Jefatura de Gabinete de Ministros al del Ministerio de Infraestructura y Vivienda.
+- Artículo 7° Inciso c) vetado por art. 2º del Decreto Nº 677/97 B.O. 25/07/1997;
+- Artículo 9°, Inciso c), Expresión "ni de ningún otro mecanismo similar vigente o a crearse en el futuro, guardando total autonomía operativa y funcional" vetada por art. 3º del Decreto Nº 677/97 B.O. 25/07/1997;
+- Artículo 11, Expresión "para su administración delegada por las provincias" vetada por art. 4º del Decreto Nº 677/97 B.O. 25/07/1997;
+- Artículo 13 vetado por art. 9º del Decreto Nº 677/97 B.O. 25/07/1997;
