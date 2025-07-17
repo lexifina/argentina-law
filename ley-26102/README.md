@@ -7,5 +7,6 @@ Sancionada: 2006-05-31 · Boletín Oficial: 2006-06-22 (N° 30931) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2006-07-01 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/115000-119999/117238/norma.htm> |
+| texto actualizado (InfoLEG) | 2025-07-17 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/115000-119999/117238/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
