@@ -1,0 +1,3 @@
+ARTICULO 19 ter. — La Subdirección Nacional de la POLICÍA DE SEGURIDAD AEROPORTUARIA será ejercida por un Oficial Superior con el grado de Comisionado General de la Institución en situación de actividad y será designado por el PODER EJECUTIVO NACIONAL, a propuesta del MINISTERIO DE SEGURIDAD NACIONAL.
+Excepcionalmente, y de ser necesario, se podrá designar a un Oficial Superior con el grado de Comisionado General de la POLICÍA DE SEGURIDAD AEROPORTUARIA en situación de retiro.
+(Artículo incorporado por art. 12 del Decreto N° 456/2025 B.O. 8/7/2025. Vigencia: a partir del día siguiente al de su publicación en el BOLETÍN OFICIAL.)
