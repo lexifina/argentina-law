@@ -1,7 +1,6 @@
 Ministerio de Marina
 Decreto N° 19.492/44
 Navegación y Comercio de Cabotaje Nacional- Su Reglamentación.
-Buenos Aires 25 de julio de 1944.
 Visto este expediente en el que el Ministerio de Marina propone la modificación de la Ley N° 10.606, con el propósito de contribuir a disminuir los inconvenientes que afectan al transporte de cargas y modernizar la reglamentacion que debe regir la Navegación y Comercio de Cabotaje, Y
 CONSIDERANDO:
 Que la crisis que actualmente soporta el transporte de cargas en forma general, requiere la adopción urgente de medidas de aplicación inmediata para evitar los inconvenientes que afecten a la economía del país;
