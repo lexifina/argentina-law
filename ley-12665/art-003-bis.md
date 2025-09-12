@@ -1,0 +1,2 @@
+Art. 3 bis - Ante iniciativa presentada en el Congreso de la NaciÃ³n para declarar como protegido en los tÃ©rminos del artÃ­culo 4Â° de la presente ley un bien ubicado en cualquier jurisdicciÃ³n de la RepÃºblica Argentina, corresponde la consulta previa a la ComisiÃ³n Nacional de Monumentos, de Lugares y de Bienes HistÃ³ricos, la cual emitirÃ¡ su dictamen de carÃ¡cter no vinculante, seÃ±alando la clasificaciÃ³n que en su opiniÃ³n corresponde otorgar y todo otro alcance de la declaratoria.
+(ArtÃ­culo sustituido por art. 6Â° de la Ley NÂ° 27.103 B.O. 23/1/2015)
