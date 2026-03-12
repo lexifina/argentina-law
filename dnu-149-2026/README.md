@@ -1,0 +1,11 @@
+# DNU 149/2026: EJERCICIO 'COOPERACION XI' - AUTORIZACION
+
+AUTORIZASE LA SALIDA DEL TERRITORIO NACIONAL DE MEDIOS Y PERSONAL DE FUERZAS NACIONALES PARA LA PARTICIPACION EN EL EJERCICIO 'COOPERACION XI' A LLEVARSE A CABO EN LA CIUDAD DE CAMPO GRANDE, MATO GROSSO DEL SUR, REPUBLICA FEDERATIVA DEL BRASIL, ENTRE LOS DIAS 15 Y 28 DE MARZO DE 2026, CONFORME SE DETALLA EN EL ANEXO I.
+
+Sancionada: 2026-03-11 · Boletín Oficial: 2026-03-12 (N° 35869) · InfoLEG id 423820
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2026-03-12 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/420000-424999/423820/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
