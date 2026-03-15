@@ -1,0 +1,4 @@
+Artículo 61 bis.- Los honorarios de los peritos que intervengan en las controversias judiciales, no estarán vinculados a la cuantía del respectivo juicio, ni al porcentaje de incapacidad que se dictamine en caso de producirse una pericia médica. Su regulación responderá exclusivamente a la apreciación judicial de la labor técnica realizada en el pleito y su relevancia; calidad y extensión en lo concreto y deberá fijarse en un monto que asegure una adecuada retribución al perito.
+Por cada pericia, se fijará un monto mínimo de dos (2) UMA.
+En caso de finalizar el proceso por transacción, avenimiento y conciliación, sin que el perito haya presentado la pericia encargada, se le regulará un cuarto (1/4) de UMA en tanto el perito haya aceptado el cargo.
+(Artículo incorporado por art. 97 de la Ley N° 27.802 B.O. 06/03/2026. Vigencia: a partir de su publicación en el Boletín Oficial)
