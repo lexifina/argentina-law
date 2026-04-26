@@ -1,4 +1,3 @@
-Ir al texto actualizado
 REGIMEN DE ADUANA EN FACTORIA
 Decreto 688/2002
 Creación. Ingreso de materias primas, insumos o bienes con destinación suspensiva, con la posibilidad de disponer de los componentes importados por un lapso mayor y facilitar la transformación o utilización de los mismos, a fin de obtener productos terminados con alto valor agregado y perspectivas de comercialización en el mercado exterior. Mercaderías comprendidas. Solicitud de inclusión ante la Administración Federal de Ingresos Públicos.
