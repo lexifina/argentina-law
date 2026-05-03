@@ -1,16 +1,14 @@
 ANEXO I
 Permanecerán bajo jurisdicción del MINISTERIO DE DEFENSA:
-a) La prestación de la Gestión del Tránsito Aéreo (ATM), la Gestión de Afluencia de Tránsito Aéreo (ATFM) y las funciones inherentes a las oficinas de reporte de los servicios de tránsito aéreo (ARO) y del servicio de información aeronáutica (AIS), en los siguientes aeródromos:
-1. Aeródromo de Tandil
-2. Aeródromo de “El Palomar”.
-3. Aeródromo de Reconquista
-4. Aeródromo de Villa Reynolds
-5. Aeródromo de Moreno
-6. Aeródromo de Río Cuarto
-7. Aeródromo de Termas de Río Hondo
-8. Aeródromo de Río Gallegos
-9. Aeródromo de Sauce Viejo
+a) (Inciso derogado por art. 13° de la Ley N° 27.445 B.O. 18/06/2018)
 b) DOS (2) posiciones para personal militar en todos los Centros de Control de Áreas (ACC) del país, a efectos de su capacitación y habilitación continua en el control del tránsito aéreo (ATC) y en tareas relacionadas con la defensa.
-c) Los siguientes medios para la prestación de los servicios enunciados en los incisos anteriores:
-1. Los VEINTIDOS (22) Radares Secundarios Monopulso Argentinos (RSMA) fabricados e instalados por INVAP S.E.
-2. El equipamiento CNS que apoya los servicios de tránsito aéreo en los aeródromos enunciados en el inciso a) del presente Anexo I (comunicaciones tierra-tierra y aire-tierra, radiodifusión, radionavegación, mensajería aeronáutica, y cualquier otro equipamiento de apoyo a dichos servicios en los aeródromos referidos).
+c) (Inciso derogado por art. 13° de la Ley N° 27.445 B.O. 18/06/2018)
+Antecedentes Normativos:
+- Artículo 6° sustituido por art. 34 del Decreto N° 27/2018 B.O. 11/1/2018. Vigencia: a partir del día siguiente al de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA;
+- Artículo 16 sustituido por art. 35 del Decreto N° 27/2018 B.O. 11/1/2018. Vigencia: a partir del día siguiente al de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA;
+- Artículo 19 derogado por art. 36 del Decreto N° 27/2018 B.O. 11/1/2018. Vigencia: a partir del día siguiente al de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA;
+- Artículo 22, Último párrafo sustituido por art. 38 del Decreto N° 27/2018 B.O. 11/1/2018. Vigencia: a partir del día siguiente al de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA;
+- Artículo 24 sustituido por art. 39 del Decreto N° 27/2018 B.O. 11/1/2018. Vigencia: a partir del día siguiente al de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA;
+- Artículo 28, Segundo Párrafo sustituido por art. 40 del Decreto N° 27/2018 B.O. 11/1/2018. Vigencia: a partir del día siguiente al de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA.
+- Anexo I Inciso a) derogado por art. 41 del Decreto N° 27/2018 B.O. 11/1/2018. Vigencia: a partir del día siguiente al de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA;
+- Anexo I Inciso c) derogado por art. 41 del Decreto N° 27/2018 B.O. 11/1/2018. Vigencia: a partir del día siguiente al de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA.
