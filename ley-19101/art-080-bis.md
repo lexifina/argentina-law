@@ -1,0 +1,11 @@
+ARTICULO 80 Bis.- El personal militar, superior y subalterno en situación de retiro y que en razón de tareas ajenas a las actividades militares (artículo 9, inciso 4) tenga derecho a percibir un beneficio previsional de carácter civil, se ajustará a las siguientes condiciones:
+1. La percepción del haber de retiro y los beneficios previsionales emergentes de la Ley 20.572, sus modificatorias y complementarias, así como los resultantes de regímenes provinciales o municipales análogos, no son acumulables.
+El personal militar retirado que se encontrara percibiendo alguno de los beneficios previsionales mencionados precedentemente, tendrá un plazo máximo de sesenta (60) días contados desde la promulgación de la presente ley o desde la fecha que le sea otorgado, para optar entre dicho beneficio y el haber de retiro. En caso de que se optase por el beneficio del régimen previsional nacional, provincial o municipal cesará también automáticamente el derecho a pensión de los familiares a que se refiere el artículo 82 de la presente ley. Si el fallecimiento del causante ocurriera mientras ocupa el cargo cuyo desempeño diera lugar al beneficio previsional nacional, provincial o municipal, el plazo de sesenta (60) días para la opción, será acordado a sus deudos.
+En todos los casos la opción tendrá carácter definitivo. De no ejercerse la misma por parte del causante o sus derecho habientes, se entenderá de pleno derecho que se ha optado por el beneficio previsional civil.
+2. El personal militar podrá acumular a su haber de retiro, una jubilación emergente de regímenes para trabajadores autónomos o en relación de dependencia, no pudiendo la suma de los haberes de las prestaciones acumuladas, superar el haber mensual y suplementos generales máximos del grado de General de Brigada. A tal efecto, cuando corresponda, se reducirá, exclusivamente, el haber del beneficio civil hasta que, adicionado al de la prestación militar que perciba el beneficiario, alcance el límite señalado salvo que de ese modo aquel beneficio quedara reducido a un monto inferior al mínimo legal.
+En este último supuesto, el haber del beneficio civil será igual al mínimo que otorgue el régimen previsional de que se trate.
+(Artículo incorporado por art. 2° de la Ley N° 22.477 B.O. 3/8/1981).
+TITULO IV
+PENSIONISTAS DE PERSONAL MILITAR
+CAPITULO I
+GENERALIDADES
