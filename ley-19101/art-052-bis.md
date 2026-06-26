@@ -1,0 +1,5 @@
+ARTICULO 52 Bis.- El militar que en tiempo de paz, con motivo de acontecimientos extraordinarios que revisten carácter de función de guerra, realice aislado o en ejercicio del mando, un acto heroico que le causare la muerte, podrá ser ascendido al grado inmediato superior, aún cuando no haya cumplido en su grado, el tiempo mínimo para el ascenso que determina esta Ley. En todos los casos, el mérito extraordinario deberá ser comprobado documentalmente en la forma que reglamente cada Fuerza".
+El militar ascendido en virtud de lo dispuesto en el párrafo anterior, se considerará muerto a consecuencia de un acto del servicio, cualquiera sea la situación en que revistara al tiempo de su fallecimiento. (Párrafo incorporado por art. 1° de la Ley N° 21.876 B.O. 26/9/1978. Por art. 2° de la misma norma se establece que la vinculación establecida por el párrafo incorporado, regirá para todos los casos en que se haya aplicado el art. 52 bis de la presente Ley.)
+(Artículo incorporado por art. 1° de la Ley N° 19.604 B.O. 9/5/1972).
+CAPITULO IV
+HABERES
