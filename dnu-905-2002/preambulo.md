@@ -1,4 +1,3 @@
-Ir al texto actualizado.
 REORDENAMIENTO DEL SISTEMA FINANCIERO
 Decreto 905/2002
 Canje de los Depósitos en el Sistema Financiero. Emisión y Oferta Pública de Bonos. Beneficios para los Tenedores de Bonos. Depósitos a la Vista. Sistema Libre de Depósitos a la Vista. Compensación para las Entidades Financieras. Entidades Financieras. Obligaciones del Tesoro Nacional. Disposiciones Complementarias y Transitorias. Deróganse los Decretos Nros. 494/2002 y 620/2002.
