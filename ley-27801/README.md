@@ -1,0 +1,11 @@
+# Ley 27.801: DISPOSICIONES
+
+EL OBJETO DE LA PRESENTE LEY ES EL ESTABLECIMIENTO DEL REGIMEN PENAL APLICABLE A LAS PERSONAS ADOLESCENTES, DESDE LOS CATORCE (14) AÑOS DE EDAD HASTA LAS CERO (0) HORAS DEL DIA EN QUE CUMPLAN DIECIOCHO (18) AÑOS DE EDAD, CUANDO FUERAN IMPUTADAS POR UN HECHO TIPIFICADO COMO DELITO EN EL CODIGO PENAL O EN LAS LEYES PENALES ESPECIALES VIGENTES O QUE SE DICTEN EN EL FUTURO.
+
+Sancionada: 2026-02-27 · Boletín Oficial: 2026-03-09 (N° 35866) · InfoLEG id 423722
+
+| Versión | En vigor desde | Fuente |
+| --- | --- | --- |
+| texto original | 2026-09-05 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/420000-424999/423722/norma.htm> |
+
+Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
