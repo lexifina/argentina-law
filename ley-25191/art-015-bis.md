@@ -1,0 +1,6 @@
+ARTICULO 15 bis. — Los montos fijos de base previstos en las escalas del artículo 15 de la presente ley se ajustarán anualmente, a partir del 1º de enero de 2027, considerando la variación anual de la Unidad de Valor Adquisitivo (UVA), operada entre los meses de enero a diciembre del año calendario inmediato anterior al del ajuste.
+A los fines de la presente actualización, no resultarán aplicables las disposiciones prohibitivas previstas en los artículos 7° y 10 de la ley 23.928 y sus modificatorias.
+Los montos determinados por aplicación de lo dispuesto en el primer párrafo del presente artículo resultarán de aplicación obligatoria para la sustanciación de sumarios y actas de infracción labradas durante el año calendario que se inicie a partir de cada actualización. Para la cancelación de las sanciones previstas, se considerará el monto vigente al momento de su cancelación. El Registro Nacional de Trabajadores Rurales y Empleadores (RENATRE) publicará las tablas de valores aplicables para cada año calendario.
+(Artículo incorporado por art. 15 de la Ley Nº 27.826 B.O. 9/10/2026. Ver art. 16 de la norma de referencia, efectos. Vigencia: a partir del día de su publicación en el Boletín Oficial de la República Argentina.)
+CAPITULO V
+Sistema Integral de Prestaciones por Desempleo
