@@ -1,0 +1,3 @@
+ARTÍCULO 39 bis.- Los contratos del Mercado a Término del MERCADO ELÉCTRICO MAYORISTA (MEM), independientemente de su localización y de la fuente de generación eléctrica, se ejecutan a través del SISTEMA ARGENTINO DE INTERCONEXIÓN (SADI) y son necesarios para el cumplimiento de los objetivos de la política nacional en la materia establecidos en el artículo 2° y para asegurar el abastecimiento de la demanda de energía eléctrica en los términos de tales objetivos, por lo que todo acto o norma de autoridad local que los impida, obstaculice o encarezca, interfiere con el cumplimiento de aquellos.
+CAPÍTULO X
+Tarifas
