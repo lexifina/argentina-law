@@ -7,5 +7,6 @@ Sancionada: 2026-02-05 · Boletín Oficial: 2026-02-06 (N° 35847) · InfoLEG id
 | Versión | En vigor desde | Fuente |
 | --- | --- | --- |
 | texto original | 2026-02-06 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/420000-424999/422981/norma.htm> |
+| texto actualizado (InfoLEG) | 2026-11-06 | <https://servicios.infoleg.gob.ar/infolegInternet/anexos/420000-424999/422981/texact.htm> |
 
 Texto: InfoLEG (Ministerio de Justicia), datos abiertos CC BY 4.0. Para todo lo que importe, lea el original.
