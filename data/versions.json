@@ -8838,6 +8838,1995 @@
      "sha256": "c1e609d34543c5ab92c92bba163a7c95f3b153fcda0ab68c5c9d5abec72ee8f6"
     }
    ]
+  },
+  {
+   "slug": "ley-26957",
+   "short": "L26957",
+   "title": "Ley 26.957: SERVICIOS AEREOS ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE INDONESIA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26957-233069/texto",
+   "versions": [
+    {
+     "from": "2014-08-14",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26957-233069/texto",
+     "sha256": "d347e0b01ebc7b54cf9b3f568bf7e6b2e282fd3de6a21239d5d9c4e7420f3655"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26956",
+   "short": "L26956",
+   "title": "Ley 26.956: TRASNPORTE AEREO ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE TURQUIA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26956-233068/texto",
+   "versions": [
+    {
+     "from": "2014-08-14",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26956-233068/texto",
+     "sha256": "811cd02a2bad2b686a56dc38b6507f9b72c011b17edf1531fa5a130f5ba95dc8"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26947",
+   "short": "L26947",
+   "title": "Ley 26.947: DIA NACIONAL DEL ENFERMO CELIACO",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26947-233017/texto",
+   "versions": [
+    {
+     "from": "2014-08-13",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26947-233017/texto",
+     "sha256": "46afb81846eb0db3e4384cdba101e2dd199468af80dac03fe9534a514a0e30eb"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26943",
+   "short": "L26943",
+   "title": "Ley 26.943: DECRETO N° 4.362/1955 - ACADEMIA DEL FOLKLORE DE LA REPUBLICA ARGENTINA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26943-231412/texto",
+   "versions": [
+    {
+     "from": "2014-07-04",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26943-231412/texto",
+     "sha256": "6656a0f3a50d7d64c99ee5763cb09835033eda821b66ad9f503717d273c22fc9"
+    }
+   ]
+  },
+  {
+   "slug": "ley-22961",
+   "short": "L22961",
+   "title": "Ley 22.961: CONSUMO DE ENERGIA ELECTRICA - SUSPENDESE APLICACION DE IMPUESTOS",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22961-228072/texto",
+   "versions": [
+    {
+     "from": "2014-04-03",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-22961-228072/texto",
+     "sha256": "b7f7c17c1a39c1f5d846fdc9bf6f70989f400e2c7d5db7e2f70d81436bf06b66"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26917",
+   "short": "L26917",
+   "title": "Ley 26.917: SISTEMA NACIONAL DE BIBLIOTECAS ESCOLARES Y UNIDADES DE INFORMACION EDUCATIVAS",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26917-225024/texto",
+   "versions": [
+    {
+     "from": "2014-01-23",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 14,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26917-225024/texto",
+     "sha256": "d18dcaf7a1c52a7a32330f2e4127e386ca48aa1e6e7b2a35dd5a521dcee4e9bf"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26925",
+   "short": "L26925",
+   "title": "Ley 26.925: DIA MUNDIAL DEL ALZHEIMER",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26925-224584/texto",
+   "versions": [
+    {
+     "from": "2014-01-09",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26925-224584/texto",
+     "sha256": "0c5dc3993048dde4bb5026c46730e8f02f17f16bd9eafd3e36608ccf0b85209d"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26923",
+   "short": "L26923",
+   "title": "Ley 26.923: EQUIPOS COMPATIBLES CON ORTESIS Y PROTESIS AUDITIVAS PARA PERSONAS HIPOACUSICAS",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26923-224585/texto",
+   "versions": [
+    {
+     "from": "2014-01-09",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 10,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26923-224585/texto",
+     "sha256": "217f5b925b2db00009ccd29902ef257b0462ce73a8bc2e0886052d93e17318c1"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26919",
+   "short": "L26919",
+   "title": "Ley 26.919: LEY N° 26216 - PRORROGA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26919-224455/texto",
+   "versions": [
+    {
+     "from": "2014-01-08",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26919-224455/texto",
+     "sha256": "c157dfd0f2095397972b4771816e33f02c421e0b666fca2be9fce5ad808d49e1"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26924",
+   "short": "L26924",
+   "title": "Ley 26.924: CAPITAL NACIONAL DE LA CHACARERA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26924-224457/texto",
+   "versions": [
+    {
+     "from": "2014-01-08",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26924-224457/texto",
+     "sha256": "03df626423a6d613eee03b709b106676ad11f221f202c436ab6593f608dd2429"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26921",
+   "short": "L26921",
+   "title": "Ley 26.921: CONVENIO SOBRE EL TRABAJO DECENTE PARA LAS TRABAJADORAS Y LOS TRABAJADORES DOMESTICOS - APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26921-224300/texto",
+   "versions": [
+    {
+     "from": "2014-01-02",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26921-224300/texto",
+     "sha256": "a3508cb715bfd1a1c8592facde4432c4d399adcb1766e45783357d77b01f9374"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26920",
+   "short": "L26920",
+   "title": "Ley 26.920: CONVENIO SOBRE EL TRABAJO MARITIMO 2006 - APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26920-224302/texto",
+   "versions": [
+    {
+     "from": "2014-01-02",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26920-224302/texto",
+     "sha256": "e83b7b5b2c15250d305df2516edb22c339efd4a12bd64339f61c41ca35bb2d3f"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26901",
+   "short": "L26901",
+   "title": "Ley 26.901: CALAFATE - CAPITAL NACIONAL DE LOS GLACIARES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26901-223588/texto",
+   "versions": [
+    {
+     "from": "2013-12-20",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26901-223588/texto",
+     "sha256": "89a0a4f0046aedcc08539f45a027087e07adfdc93f1a658f668cb40bad64ee79"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26915",
+   "short": "L26915",
+   "title": "Ley 26.915: LEY 26.659 - MODIFICACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26915-223453/texto",
+   "versions": [
+    {
+     "from": "2013-12-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 12,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26915-223453/texto",
+     "sha256": "abff226dff275c1721b0948d88a2235c51c34992f4ff5e1bcdaae40bdecb4601"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26908",
+   "short": "L26908",
+   "title": "Ley 26.908: POZO DE PETROLEO Nº 1",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26908-223385/texto",
+   "versions": [
+    {
+     "from": "2013-12-15",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26908-223385/texto",
+     "sha256": "4e3311ca5480f33abfc0d68edd97a55b639c8ebe851881d88f2a15c3b656a1be"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26909",
+   "short": "L26909",
+   "title": "Ley 26.909: ARTICULO 239 - DEROGASE",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26909-223337/texto",
+   "versions": [
+    {
+     "from": "2013-12-14",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26909-223337/texto",
+     "sha256": "d63d17908750f33eb23c8714b77ce2983856cf83d1ecd0fe2055f238863389e9"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26898",
+   "short": "L26898",
+   "title": "Ley 26.898: SEÑORA PRESIDENTA DE LA NACION - AUTORIZACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26898-221640/texto",
+   "versions": [
+    {
+     "from": "2013-11-10",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26898-221640/texto",
+     "sha256": "ad9e8c1753545843422ccea12a3edf861d141e39f989d0faef27de4e3be3c4ec"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26890",
+   "short": "L26890",
+   "title": "Ley 26.890: ACUERDO PARA LA CONSTITUCION DE LA ACADEMIA INTERNACIONAL  - APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26890-220709/texto",
+   "versions": [
+    {
+     "from": "2013-10-16",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26890-220709/texto",
+     "sha256": "ad504744cb9f4a1167234d492c78d3c226cbd8cd9ffdaa572874e9f800ec751f"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26889",
+   "short": "L26889",
+   "title": "Ley 26.889: RECONOCIMIENTO DE TITULOS Y CERTIFICADOS DE ESTUDIOS",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26889-220648/texto",
+   "versions": [
+    {
+     "from": "2013-10-13",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26889-220648/texto",
+     "sha256": "e012c18a71d818340b76abed2fc3620764940d6e21d67dd4184eb6697c5133f8"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26882",
+   "short": "L26882",
+   "title": "Ley 26.882: TRATADO SOBRE ASISTENCIA JURIDICA MUTUA EN ASUNTOS PENALES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26882-218360/texto",
+   "versions": [
+    {
+     "from": "2013-08-21",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26882-218360/texto",
+     "sha256": "c982b61f1d81e460d4514192508ebe549b1cf0fd744bfaf72d93a726a8a24511"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26881",
+   "short": "L26881",
+   "title": "Ley 26.881: ACUERDO DE SEDE ENTRE LA REP ARG Y LA CONFERENCIA DE LA HAYA DE DERECHO INTERNACIONAL PRIVADO",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26881-218311/texto",
+   "versions": [
+    {
+     "from": "2013-08-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26881-218311/texto",
+     "sha256": "e61476cb2731866f19c472ff1d7e022be4e4cc395de43787c0841c50659a661c"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26872",
+   "short": "L26872",
+   "title": "Ley 26.872: PATOLOGIA MAMARIA.",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26872-218211/texto",
+   "versions": [
+    {
+     "from": "2013-08-16",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26872-218211/texto",
+     "sha256": "c9da92e33ff7eadd827d811b157d092f2d9c46ad88615cd0512224478effae3b"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26878",
+   "short": "L26878",
+   "title": "Ley 26.878: DIA NACIONAL DEL JOVEN EMPRESARIO",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26878-218148/texto",
+   "versions": [
+    {
+     "from": "2013-08-15",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26878-218148/texto",
+     "sha256": "bec8d94dbee4f4d6560271877c7eb333a8d0ac8099d0d887d90c093e6f3664fb"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26877",
+   "short": "L26877",
+   "title": "Ley 26.877: CENTROS DE ESTUDIANTES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26877-218150/texto",
+   "versions": [
+    {
+     "from": "2013-08-15",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 13,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26877-218150/texto",
+     "sha256": "5688e0da2f6efe8f85af3f7c74594161054a17364274425c6715c3d30c37aae2"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26863",
+   "short": "L26863",
+   "title": "Ley 26.863: CIRCUNSCRIPCION II, SECCION B, CHACRA 120, PARCELA 305 - TRANSFIERESE",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26863-217125/texto",
+   "versions": [
+    {
+     "from": "2013-07-17",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 7,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26863-217125/texto",
+     "sha256": "bf7bc2e70411a58f5a45520c0daaf9a3fe7d5ffdcf3cf8a44b04785fefb24b40"
+    }
+   ]
+  },
+  {
+   "slug": "ley-21811",
+   "short": "L21811",
+   "title": "Ley 21.811: ACUERDO POR CANJE DE NOTAS CON BOLIVIA - APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-21811-217193/texto",
+   "versions": [
+    {
+     "from": "2013-07-17",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-21811-217193/texto",
+     "sha256": "ebb86cfdfe5d49d0f07d3c7a5ed686e6b6e1db6d7d64a30db8497eabeac4e814"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26864",
+   "short": "L26864",
+   "title": "Ley 26.864: COOPERACION EN LOS USOS PACIFICOS DEL ESPACIO ULTRATERRESTRE",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26864-216984/texto",
+   "versions": [
+    {
+     "from": "2013-07-13",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26864-216984/texto",
+     "sha256": "6121cdafa584ba73a5e0c58a05544e9376a9597451dd35acc99903c848ed1bb1"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26867",
+   "short": "L26867",
+   "title": "Ley 26.867: EXTRADICION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26867-216986/texto",
+   "versions": [
+    {
+     "from": "2013-07-13",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26867-216986/texto",
+     "sha256": "c31af12e3ad9cbaea14807ef7b7918408742714b35cde49722b94cdeab2ddd7a"
+    }
+   ]
+  },
+  {
+   "slug": "ley-26866",
+   "short": "L26866",
+   "title": "Ley 26.866: CIUDAD DE SAN CARLOS CENTRO - DECLARACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26866-216985/texto",
+   "versions": [
+    {
+     "from": "2013-07-13",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-26866-216985/texto",
+     "sha256": "02e28b983f807e9bddc99e3d50537d6da2539085973d660aabe00545b0e33744"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27827",
+   "short": "L27827",
+   "title": "Ley 27.827: HEROE NACIONAL AL BRIGADIER ESTANISLAO LOPEZ 'PATRIARCA DEL FEDERALISMO ARGENTINO'",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27827-431080/texto",
+   "versions": [
+    {
+     "from": "2026-10-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27827-431080/texto",
+     "sha256": "880f26661eb4bad28a70707c4c8e8f7022526abdd4c5de88fcf6f077d698a995"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27824",
+   "short": "L27824",
+   "title": "Ley 27.824: TRATADO DE EXTRADICION ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE CHILE",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27824-430236/texto",
+   "versions": [
+    {
+     "from": "2026-09-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27824-430236/texto",
+     "sha256": "e1872d192cf8e127243da4d758300a59e6737806cca8dfdac069ca49a84792dc"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27825",
+   "short": "L27825",
+   "title": "Ley 27.825: TRANSMISION ELECTRONICA DE SOLICITUDES DE COOPERACION JURIDICA INTERNACIONAL",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27825-430238/texto",
+   "versions": [
+    {
+     "from": "2026-09-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27825-430238/texto",
+     "sha256": "0c86eb5d62ad208b9fd79047d008c55fc4aff14e96c0e5f6b09ca58ff5f8f1f1"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27819",
+   "short": "L27819",
+   "title": "Ley 27.819: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27819-430079/texto",
+   "versions": [
+    {
+     "from": "2026-09-24",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27819-430079/texto",
+     "sha256": "2964bfd1d1abb2c92ad69c43761807d37bfd802ad030e530535694c4fa801fb0"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27823",
+   "short": "L27823",
+   "title": "Ley 27.823: CAMINO DE BROCHERO",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27823-430088/texto",
+   "versions": [
+    {
+     "from": "2026-09-24",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 6,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27823-430088/texto",
+     "sha256": "46437ec3765ff55aa5e5381f6e36c8662b6afaae058adc5ca9a449dcfe4ed19a"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27821",
+   "short": "L27821",
+   "title": "Ley 27.821: DISPOSICIONES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27821-430084/texto",
+   "versions": [
+    {
+     "from": "2026-09-24",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 8,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27821-430084/texto",
+     "sha256": "ecac7c9856f95f2c3ddf17b3dbe637c9a6697a1989326f3c9a92a365e51d8084"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27820",
+   "short": "L27820",
+   "title": "Ley 27.820: CAPITAL SIMBOLICA DE LA REPUBLICA ARGENTINA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27820-430082/texto",
+   "versions": [
+    {
+     "from": "2026-09-24",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27820-430082/texto",
+     "sha256": "14c61d1ae53a2cd30e147374c10fe5f25ca1b64ba2a1a116732f4530c31dd9fc"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27815",
+   "short": "L27815",
+   "title": "Ley 27.815: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27815-427762/texto",
+   "versions": [
+    {
+     "from": "2026-07-26",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27815-427762/texto",
+     "sha256": "528992179518a90b32bdf06d56879f2bc762e3a4b09066a82e6f7b42ea0075ac"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27817",
+   "short": "L27817",
+   "title": "Ley 27.817: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27817-427766/texto",
+   "versions": [
+    {
+     "from": "2026-07-26",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27817-427766/texto",
+     "sha256": "464feddde9f351261701f71b360fb79167fcb1a69bb71585c72df98f16388d83"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27816",
+   "short": "L27816",
+   "title": "Ley 27.816: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27816-427764/texto",
+   "versions": [
+    {
+     "from": "2026-07-26",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27816-427764/texto",
+     "sha256": "7432c584f7c286ec40e763b8d72fee225432aec7da6623078834c0e749b9aef3"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27818",
+   "short": "L27818",
+   "title": "Ley 27.818: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27818-427187/texto",
+   "versions": [
+    {
+     "from": "2026-07-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 7,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27818-427187/texto",
+     "sha256": "c5ff9092e1196ff8967b2ef4b3fff39bee556fc36d62265ab9f900da96d7ac89"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27811",
+   "short": "L27811",
+   "title": "Ley 27.811: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27811-426787/texto",
+   "versions": [
+    {
+     "from": "2026-06-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27811-426787/texto",
+     "sha256": "946798093531ef6160cf4b4990ad527843cb3192a83b6d871b38ee36c865d04f"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27810",
+   "short": "L27810",
+   "title": "Ley 27.810: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27810-426783/texto",
+   "versions": [
+    {
+     "from": "2026-06-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27810-426783/texto",
+     "sha256": "8a254838362c2fd0c7413756d92310cc582554c28c76c33cbadc628077ba6951"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27806",
+   "short": "L27806",
+   "title": "Ley 27.806: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27806-426781/texto",
+   "versions": [
+    {
+     "from": "2026-06-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27806-426781/texto",
+     "sha256": "5b2deb737285ac785a5ee286a11a1d51e6a656d7ac89e853dbd6ff8838917b3a"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27809",
+   "short": "L27809",
+   "title": "Ley 27.809: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27809-426786/texto",
+   "versions": [
+    {
+     "from": "2026-06-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27809-426786/texto",
+     "sha256": "7bea320974b1ad4f55fbe2fc14e40de6e9870f836483568bbddc7608947a53a2"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27807",
+   "short": "L27807",
+   "title": "Ley 27.807: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27807-426785/texto",
+   "versions": [
+    {
+     "from": "2026-06-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27807-426785/texto",
+     "sha256": "eb7f8879aa49fa300bceceeea14c16751b927c032446e0fefdda3148ff06359c"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27813",
+   "short": "L27813",
+   "title": "Ley 27.813: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27813-426780/texto",
+   "versions": [
+    {
+     "from": "2026-06-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27813-426780/texto",
+     "sha256": "7855b106ae1e43af45b5c836086c88f27134177d51cdab0497b1a8097a252b21"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27808",
+   "short": "L27808",
+   "title": "Ley 27.808: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27808-426784/texto",
+   "versions": [
+    {
+     "from": "2026-06-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27808-426784/texto",
+     "sha256": "50ceac98a33bd67a25b74112f50df1149088736cc3df12672d2b29e5a312ed96"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27789",
+   "short": "L27789",
+   "title": "Ley 27.789: ACUERDO MATERIA DE SERVICIOS AEREOS REGULARES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27789-413067/texto",
+   "versions": [
+    {
+     "from": "2025-06-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27789-413067/texto",
+     "sha256": "eb6046021d04cbdf2f4d4f787df2ed426007033a109b8ca5b65f42b28e74f4d6"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27787",
+   "short": "L27787",
+   "title": "Ley 27.787: TRASLADO DE PERSONAS CONDENADAS Y COOPERACION EN EL CUMPLIMIENTO DE SENTENCIAS PENALES - APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27787-412994/texto",
+   "versions": [
+    {
+     "from": "2025-05-30",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27787-412994/texto",
+     "sha256": "2e6c59d5c48a28149a95429e0d47e26f8ce93cbf086553147419a6de39e1c76f"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27785",
+   "short": "L27785",
+   "title": "Ley 27.785: MODIFICACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27785-410382/texto",
+   "versions": [
+    {
+     "from": "2025-03-08",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 22,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27785-410382/texto",
+     "sha256": "2882bd327289bfa6d27d0aeca90862469ca4f2e7a1a2e07ce9b91c4efcf68df5"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27766",
+   "short": "L27766",
+   "title": "Ley 27.766: ACUERDO SOBRE FACILITACION DEL COMERCIO DEL MERCOSUR",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27766-405466/texto",
+   "versions": [
+    {
+     "from": "2024-10-30",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27766-405466/texto",
+     "sha256": "dc65a08d2f474bf25008e27b1f22b9d8ea65ca6703439b7e866f385dddcabf11"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27779",
+   "short": "L27779",
+   "title": "Ley 27.779: ACUERDO PARA LA PROMOCION Y PROTECCION RECIPROCAS DE INVERSIONES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27779-405464/texto",
+   "versions": [
+    {
+     "from": "2024-10-30",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27779-405464/texto",
+     "sha256": "b81b04e043fb4ed0629994f3ad907f44835b4525057812fc7dc17f4c7a137f86"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27771",
+   "short": "L27771",
+   "title": "Ley 27.771: CONVENIO DE SEGURIDAD SOCIAL",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27771-405470/texto",
+   "versions": [
+    {
+     "from": "2024-10-30",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27771-405470/texto",
+     "sha256": "2b6f181b61e5605ed062711ee2f7c1ad48f78eb90936aa0b53398f88292745bb"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27764",
+   "short": "L27764",
+   "title": "Ley 27.764: ACUERDO COOPERACION PARA LA PREVENCION Y LUCHA CONTRA EL TRAFICO ILICITO Y LA RESTITUCION DE BIENES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27764-405462/texto",
+   "versions": [
+    {
+     "from": "2024-10-30",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27764-405462/texto",
+     "sha256": "a56b43c100d225ad09f9c5798c21c6453efc60b2ce198ec328e3ffa68247b742"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27762",
+   "short": "L27762",
+   "title": "Ley 27.762: APROBACION - SEGURIDAD DE LOS BUQUES PESQUEROS",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27762-405460/texto",
+   "versions": [
+    {
+     "from": "2024-10-30",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27762-405460/texto",
+     "sha256": "ae3b3252dc07ef700ad522fc1b5bfc679fde5a90957e51bdb46fd98ac53ea163"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27774",
+   "short": "L27774",
+   "title": "Ley 27.774: ACUERDO EXENCION RECIPROCA IMPUESTOS - OPERACION DE AERONAVES EN EL TRANSPORTE INTERNACIONAL",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27774-405399/texto",
+   "versions": [
+    {
+     "from": "2024-10-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27774-405399/texto",
+     "sha256": "63a56a109b4456bc55a0b3fbc4cc93af415de6850746c9779f9cc07707db38c4"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27777",
+   "short": "L27777",
+   "title": "Ley 27.777: AUTORIZACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27777-405405/texto",
+   "versions": [
+    {
+     "from": "2024-10-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27777-405405/texto",
+     "sha256": "2788137f1eb7389e4d64ad3a217c20cc8da6d537b448cfec2dae829539800710"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27770",
+   "short": "L27770",
+   "title": "Ley 27.770: CONVENIO SOBRE SEGURIDAD SOCIAL",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27770-405412/texto",
+   "versions": [
+    {
+     "from": "2024-10-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27770-405412/texto",
+     "sha256": "0e46c4805d00414434a04f8c791619c3282f90df5c6a192d065d5b54a5ed642a"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27760",
+   "short": "L27760",
+   "title": "Ley 27.760: CONVENCION RELATIVA A LA ORGANIZACION INTERNACIONAL DE AYUDAS A LA NAVEGACION MARITIMA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27760-405410/texto",
+   "versions": [
+    {
+     "from": "2024-10-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27760-405410/texto",
+     "sha256": "4b647cac459c5be3c7572000768e978b02541b3d7306d21f247e89cec60ee40d"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27772",
+   "short": "L27772",
+   "title": "Ley 27.772: CONVENIO CONSTITUTIVO DEL FONDO COMUN PARA PRODUCTOS BASICOS",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27772-405418/texto",
+   "versions": [
+    {
+     "from": "2024-10-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27772-405418/texto",
+     "sha256": "016d3776e63ba4227078b19dcee4592720412a40002cb396f516e5c13d6b6249"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27775",
+   "short": "L27775",
+   "title": "Ley 27.775: ACUERDO BILATERAL SOBRE SERVICIOS AEREOS",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27775-405403/texto",
+   "versions": [
+    {
+     "from": "2024-10-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27775-405403/texto",
+     "sha256": "431091f56954182c553fdd4bbfa808196e024447943c44a7458e89bda55af8b1"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27773",
+   "short": "L27773",
+   "title": "Ley 27.773: ENMIENDAS - APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27773-405420/texto",
+   "versions": [
+    {
+     "from": "2024-10-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27773-405420/texto",
+     "sha256": "e3230a7871492d4e61dc83ef0d49b95c0ba6b2e9df94b4e03e876498ca48684b"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27763",
+   "short": "L27763",
+   "title": "Ley 27.763: CONVENIO INTERNACIONAL DEL ACEITE DE OLIVA Y DE LAS ACEITUNAS DE MESA DE 2015",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27763-405416/texto",
+   "versions": [
+    {
+     "from": "2024-10-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27763-405416/texto",
+     "sha256": "ee149f5a234817b226c23752ae5944314f80f535a4e8906c75a38e645085f26d"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27758",
+   "short": "L27758",
+   "title": "Ley 27.758: DIA NACIONAL POR LA MEMORIA DE LOS 44 HEROES Y HEROINA DEL SUBMARINO ARA 'SAN JUAN'",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27758-405339/texto",
+   "versions": [
+    {
+     "from": "2024-10-26",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27758-405339/texto",
+     "sha256": "c6213a1b2ea36d51ff7e1814a7de6cdf9eefb75df2c6e5cb803b5d976bc24828"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27755",
+   "short": "L27755",
+   "title": "Ley 27.755: DIA DE LOS DERECHOS DE SOBERANIA SOBRE LA PLATAFORMA CONTINENTAL",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27755-403835/texto",
+   "versions": [
+    {
+     "from": "2024-09-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27755-403835/texto",
+     "sha256": "5083e2c44ead9f13e9dae60092033ed56a4512cd194350bc1c13351791c5e04a"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27751",
+   "short": "L27751",
+   "title": "Ley 27.751: TRATADO DE EXTRADICION ENTRE LA REPUBLICA ARGENTINA Y RUMANIA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27751-403827/texto",
+   "versions": [
+    {
+     "from": "2024-09-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27751-403827/texto",
+     "sha256": "06c8705d45b94c47bbb49da6dcac2e89a1383db7065771e69122673bec3e419f"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27745",
+   "short": "L27745",
+   "title": "Ley 27.745: TRATADO DE EXTRADICION ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA CHECA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27745-403814/texto",
+   "versions": [
+    {
+     "from": "2024-09-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27745-403814/texto",
+     "sha256": "147f01b97bc9e0b535581f9476e90e0c283908b56cc3014816b26fd31afd9304"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27748",
+   "short": "L27748",
+   "title": "Ley 27.748: CONVENCION I DE 1907 PARA EL ARREGLO PACIFICO DE LOS CONFLICTOS INTERNACIONALES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27748-403821/texto",
+   "versions": [
+    {
+     "from": "2024-09-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27748-403821/texto",
+     "sha256": "27f5495b5fe5c11536e5076077718c9fcfd3318f77db780e3c4766794810020a"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27749",
+   "short": "L27749",
+   "title": "Ley 27.749: ACUERDO DE COOPERACION TECNICA ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE FILIPINAS",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27749-403823/texto",
+   "versions": [
+    {
+     "from": "2024-09-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27749-403823/texto",
+     "sha256": "07e745b0b809c8e7c03adc9026fa279f27aaa2e51f266526188cf6823682049f"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27746",
+   "short": "L27746",
+   "title": "Ley 27.746: ACUERDO SOBRE SERVICIOS AEREOS ENTRE LA REPUBLICA ARGENTINA Y EL REINO DE LOS PAISES BAJOS",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27746-403816/texto",
+   "versions": [
+    {
+     "from": "2024-09-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27746-403816/texto",
+     "sha256": "591483f3cf44c9d93f27830cdd50eeee30d2ce139cf74e8a8e95439aeaaa2547"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27741",
+   "short": "L27741",
+   "title": "Ley 27.741: DIA DE LAS IGLESIAS EVANGELICAS Y PROTESTANTES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27741-398697/texto",
+   "versions": [
+    {
+     "from": "2024-05-09",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27741-398697/texto",
+     "sha256": "41488ac75be7aeb97dfd59f46dccd886fece231ababedd7f4642709628af9646"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27726",
+   "short": "L27726",
+   "title": "Ley 27.726: DISPOSICIONES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27726-391364/texto",
+   "versions": [
+    {
+     "from": "2023-10-21",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 29,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27726-391364/texto",
+     "sha256": "442c6719844da8b571069671e33b46ff85a18f26338bde1d643a16db932131bc"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27722",
+   "short": "L27722",
+   "title": "Ley 27.722: DESEMPEÑO DE CARGOS - AUTORIZACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27722-387430/texto",
+   "versions": [
+    {
+     "from": "2023-08-06",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27722-387430/texto",
+     "sha256": "5f7aeb387acc1620cf1d56a55f74c2f1e4f35c27039685249d7b026ddcc694bb"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27723",
+   "short": "L27723",
+   "title": "Ley 27.723: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27723-387277/texto",
+   "versions": [
+    {
+     "from": "2023-08-04",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27723-387277/texto",
+     "sha256": "fa2eb68db3196742ce6a8e823579c0cd7c00120901cecc0aff1f71d556e8c5fb"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27719",
+   "short": "L27719",
+   "title": "Ley 27.719: DIA NACIONAL DE LA COMUNIDAD EMPRESARIAL",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27719-387130/texto",
+   "versions": [
+    {
+     "from": "2023-08-02",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27719-387130/texto",
+     "sha256": "4bf9e2040c04e52cdd17e9d3acd34595fa56790a3f4d191ee25ec75f0e4e8a0e"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27720",
+   "short": "L27720",
+   "title": "Ley 27.720: DIA NACIONAL DEL KIMCHI EN LA ARGENTINA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27720-387132/texto",
+   "versions": [
+    {
+     "from": "2023-08-02",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 6,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27720-387132/texto",
+     "sha256": "f439c73fb5bbd6b94550773c244f3d5e020d625e96a67233d08c898645664238"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27717",
+   "short": "L27717",
+   "title": "Ley 27.717: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27717-383417/texto",
+   "versions": [
+    {
+     "from": "2023-05-19",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27717-383417/texto",
+     "sha256": "fe6e4d0cc32925153a5e7ef212711297aa6c06dae469296e1c6a30a365426433"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27716",
+   "short": "L27716",
+   "title": "Ley 27.716: DIAGNOSTICO DE TRISOMIA 21/SINDROME DE DOWN - DISPOSICIONES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27716-383415/texto",
+   "versions": [
+    {
+     "from": "2023-05-19",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 12,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27716-383415/texto",
+     "sha256": "0d843a529e6a8e8948f15997dca58e71120c5d1a3617f910deac63f85f17a86b"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27714",
+   "short": "L27714",
+   "title": "Ley 27.714: LEY N° 24.449 - MODIFICACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27714-383043/texto",
+   "versions": [
+    {
+     "from": "2023-05-12",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27714-383043/texto",
+     "sha256": "011d1de676e6ffe89ae9ea5d06467efd50a0e9ee4a1033e0925716a60088e7a7"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27708",
+   "short": "L27708",
+   "title": "Ley 27.708: LEY Nº 22.990 - MODIFICACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27708-382187/texto",
+   "versions": [
+    {
+     "from": "2023-04-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 7,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27708-382187/texto",
+     "sha256": "9c1e1cac1acc14629f8b8ac778fde268b6633e50494395f8342037447650fa3d"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27700",
+   "short": "L27700",
+   "title": "Ley 27.700: JERARQUIA CONSTITUCIONAL - OTORGASE",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27700-375740/texto",
+   "versions": [
+    {
+     "from": "2022-12-09",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27700-375740/texto",
+     "sha256": "abacd795d122a256e23ee613f2a51f5a51036971790801b9289f7e649361b8db"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27697",
+   "short": "L27697",
+   "title": "Ley 27.697: CESION DE JURISDICCION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27697-375744/texto",
+   "versions": [
+    {
+     "from": "2022-12-09",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 7,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27697-375744/texto",
+     "sha256": "f2279ba43e1ffd6888394ce72eb52230303578713ea46608d896294e61a72f0c"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27692",
+   "short": "L27692",
+   "title": "Ley 27.692: LEY 20655 - MODIFICACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27692-374223/texto",
+   "versions": [
+    {
+     "from": "2022-11-13",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27692-374223/texto",
+     "sha256": "ae0c2412ca16b538e7e3ebf04c97dd1262776a3fcb695aeb0d594d108c4107a9"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27812",
+   "short": "L27812",
+   "title": "Ley 27.812: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27812-426782/texto",
+   "versions": [
+    {
+     "from": "2026-06-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27812-426782/texto",
+     "sha256": "8651472a4855ddcc97fb81a00b52522e7de6ac40d07a0e325ce24fafea894f86"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27803",
+   "short": "L27803",
+   "title": "Ley 27.803: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27803-424673/texto",
+   "versions": [
+    {
+     "from": "2026-04-19",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27803-424673/texto",
+     "sha256": "078d6a274b98b53645c54134d37984ad30f0b729e3ca555b7ac579d539cb8daa"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27768",
+   "short": "L27768",
+   "title": "Ley 27.768: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27768-405468/texto",
+   "versions": [
+    {
+     "from": "2024-10-30",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27768-405468/texto",
+     "sha256": "503532c1d3955a17de71bd375306d031c5cd02a256cdc607507a7ca39411e8ac"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27761",
+   "short": "L27761",
+   "title": "Ley 27.761: PROTOCOLO DE ENMIENDA DEL ACUERDO DE MARRAKECH",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27761-405472/texto",
+   "versions": [
+    {
+     "from": "2024-10-30",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27761-405472/texto",
+     "sha256": "bfde879679685f0e17c97d8793070a5d57dba741f9d0f98495f3daecb65a272e"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27769",
+   "short": "L27769",
+   "title": "Ley 27.769: ENMIENDA AL PROTOCOLO DE MONTEVIDEO SOBRE EL COMERCIO DE SERVICIOS DEL MERCOSUR - APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27769-405424/texto",
+   "versions": [
+    {
+     "from": "2024-10-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27769-405424/texto",
+     "sha256": "1f96b404597d6fae1bad92d9ee698dc0b12ed2022727f0a04af96111df70f174"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27767",
+   "short": "L27767",
+   "title": "Ley 27.767: PROTOCOLO DE CONTRATACIONES PUBLICAS DEL MERCOSUR",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27767-405422/texto",
+   "versions": [
+    {
+     "from": "2024-10-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27767-405422/texto",
+     "sha256": "021d3a525cc26a2bf4a7465548f1324dce7dd175dd8ca52dc83862d539901441"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27780",
+   "short": "L27780",
+   "title": "Ley 27.780: CONVENIO PARA ELIMINACION DOBLE IMPOSICION DE IMPUESTOS Y PREVENCION DE EVASION FISCAL",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27780-405414/texto",
+   "versions": [
+    {
+     "from": "2024-10-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 3,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27780-405414/texto",
+     "sha256": "92f281d052cb01f1b5ae9533a61674b7c5ac732631ba771752a538cf037fb06d"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27750",
+   "short": "L27750",
+   "title": "Ley 27.750: TRATADO DE EXTRADICION ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA FEDERATIVA DEL BRASIL",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27750-403825/texto",
+   "versions": [
+    {
+     "from": "2024-09-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27750-403825/texto",
+     "sha256": "0177614d9b5cfe9e1ca84ab0db3db38aedbefb3f0e919f09ffe196acaadc02af"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27752",
+   "short": "L27752",
+   "title": "Ley 27.752: ENMIENDAS - APRUEBANSE",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27752-403829/texto",
+   "versions": [
+    {
+     "from": "2024-09-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27752-403829/texto",
+     "sha256": "15346dcdeb1c379e33562f252c2f1a7558d9f9a30e0c06f3c57c5d7bd5723af3"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27747",
+   "short": "L27747",
+   "title": "Ley 27.747: ACUERDO DE COOPERACION EN EL SECTOR DE LA DEFENSA ENTRE ITALIA Y ARGENTINA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27747-403818/texto",
+   "versions": [
+    {
+     "from": "2024-09-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27747-403818/texto",
+     "sha256": "b9467b96d980ac65282c086c5eebcd7e8da6c6db5d879774f0fbdabbac4c00c3"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27704",
+   "short": "L27704",
+   "title": "Ley 27.704: TRANSFERENCIA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27704-376860/texto",
+   "versions": [
+    {
+     "from": "2022-12-29",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 8,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27704-376860/texto",
+     "sha256": "ca552dcafa36b64955d6e8c7c11222ef72cfbe09d950fea4369ad3446851914f"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27703",
+   "short": "L27703",
+   "title": "Ley 27.703: TRANSFERENCIA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27703-376858/texto",
+   "versions": [
+    {
+     "from": "2022-12-29",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 8,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27703-376858/texto",
+     "sha256": "60d75291473c0662f200499fff1a3274778219955b4590059e1e6b7e1ac08995"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27691",
+   "short": "L27691",
+   "title": "Ley 27.691: LEY 27.047 - MODIFICACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27691-374225/texto",
+   "versions": [
+    {
+     "from": "2022-11-13",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27691-374225/texto",
+     "sha256": "314f647b68478c5bfaba7175c34aea989489d31c9910efedbd9cddfe4f7e5d43"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27688",
+   "short": "L27688",
+   "title": "Ley 27.688: ENTRADA DE TROPAS EXTRANJERAS Y SALIDA  DE FUERZAS NACIONALES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27688-372717/texto",
+   "versions": [
+    {
+     "from": "2022-10-15",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27688-372717/texto",
+     "sha256": "48d23f48622ace4204711eebe4a2e800483819e78ee961c3c91e2f8bae1a232d"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27689",
+   "short": "L27689",
+   "title": "Ley 27.689: CREACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27689-372424/texto",
+   "versions": [
+    {
+     "from": "2022-10-12",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27689-372424/texto",
+     "sha256": "0169bfe892dad26b665ffa1c36d2f496105c96036cc673056dc560efb70de954"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27683",
+   "short": "L27683",
+   "title": "Ley 27.683: DIA Y SEMANA NACIONAL DEL ARBOL",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27683-371486/texto",
+   "versions": [
+    {
+     "from": "2022-09-25",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 6,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27683-371486/texto",
+     "sha256": "c25ec1f97104f5edf9a3a5a9e3be7351ed1c2d472dba30b8bb7f3babeeeb4fdc"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27681",
+   "short": "L27681",
+   "title": "Ley 27.681: DIA NACIONAL DEL PISTERO SOCORRISTA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27681-370115/texto",
+   "versions": [
+    {
+     "from": "2022-08-31",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27681-370115/texto",
+     "sha256": "b6c3123350dcfe6230d0bea076778beea543b1c6d91776344545e2f6fa44bda0"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27670",
+   "short": "L27670",
+   "title": "Ley 27.670: ACEPTASE CESION DE JURISDICCION Y DOMINIO",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27670-367539/texto",
+   "versions": [
+    {
+     "from": "2022-07-16",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 12,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27670-367539/texto",
+     "sha256": "19576fa30ba0a6b90e6e4b81eab6c375c8c6ab0060e008ed6c3dc2474bf68b6a"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27663",
+   "short": "L27663",
+   "title": "Ley 27.663: DECLARACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27663-358819/texto",
+   "versions": [
+    {
+     "from": "2022-01-06",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 6,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27663-358819/texto",
+     "sha256": "718ec5de7cd3afe9a293bff790eae7c126410cc6ba69177b6cb227cf0294e800"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27662",
+   "short": "L27662",
+   "title": "Ley 27.662: DECLARACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27662-358827/texto",
+   "versions": [
+    {
+     "from": "2022-01-06",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 6,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27662-358827/texto",
+     "sha256": "2a79ca436cee614cfd4b94ca92fac8467f913b293bbc63b4b65bae1a06b20624"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27657",
+   "short": "L27657",
+   "title": "Ley 27.657: LEY 26820 - MODIFICACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27657-358632/texto",
+   "versions": [
+    {
+     "from": "2022-01-02",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27657-358632/texto",
+     "sha256": "7ea8ce3159dc06edb1783ac3fc38b6bf4b8d472ced16e1150ff74db059dcfc96"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27658",
+   "short": "L27658",
+   "title": "Ley 27.658: TRANSFERENCIA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27658-358634/texto",
+   "versions": [
+    {
+     "from": "2022-01-02",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 8,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27658-358634/texto",
+     "sha256": "48d33bdd5fd4d55fd38d7db5bbf324d290e8057c5971e4493631c9cffc1a8d66"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27665",
+   "short": "L27665",
+   "title": "Ley 27.665: MONTAÑISMO",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27665-358628/texto",
+   "versions": [
+    {
+     "from": "2022-01-02",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 13,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27665-358628/texto",
+     "sha256": "1e42a2201613d077c896fd79b84ed8370bea93ee4c60e7b30b20bdca666eaf87"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27649",
+   "short": "L27649",
+   "title": "Ley 27.649: TRANSFERENCIA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27649-356826/texto",
+   "versions": [
+    {
+     "from": "2021-11-26",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 6,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27649-356826/texto",
+     "sha256": "b99ee55c1fadcbc40cee8f4322d2d5b41a9c2723dbe291ad898fbdbec39bc435"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27652",
+   "short": "L27652",
+   "title": "Ley 27.652: DISPOSICIONES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27652-356674/texto",
+   "versions": [
+    {
+     "from": "2021-11-24",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 12,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27652-356674/texto",
+     "sha256": "76ff504e08b055ed6eb4d8f9c2728acf079f80717ebc0129a2b39c221e65a816"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27645",
+   "short": "L27645",
+   "title": "Ley 27.645: AUTORIZASE LA ENTRADA DE TROPAS EXTRANJERAS AL TERRITORIO NACIONAL Y LA SALIDA DE FUERZAS NACIONALES",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27645-356529/texto",
+   "versions": [
+    {
+     "from": "2021-11-20",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27645-356529/texto",
+     "sha256": "9b55801f2e23c9c65519d4821737a229a30c1c47c20fd99e8c41bf101f0ba612"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27641",
+   "short": "L27641",
+   "title": "Ley 27.641: SEGURIDAD SOCIAL",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27641-353954/texto",
+   "versions": [
+    {
+     "from": "2021-09-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27641-353954/texto",
+     "sha256": "5768753080f592336225b265bf7e535fb0cc8c149c786a7f40ab92a83680dda1"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27634",
+   "short": "L27634",
+   "title": "Ley 27.634: APROBACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27634-351759/texto",
+   "versions": [
+    {
+     "from": "2021-07-16",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27634-351759/texto",
+     "sha256": "662133dff55b9e057d4e6739639a66d63b02fca3274f7b89256ea60db363c11f"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27628",
+   "short": "L27628",
+   "title": "Ley 27.628: DIA DEL ELECTRODEPENDIENTE POR CUESTIONES DE SALUD",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27628-351045/texto",
+   "versions": [
+    {
+     "from": "2021-06-26",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 6,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27628-351045/texto",
+     "sha256": "79ce8269257e7eeeca7d691416dcd4f393a503ad8584c81b64213d41210e1f6b"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27623",
+   "short": "L27623",
+   "title": "Ley 27.623: TRANSFERENCIA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27623-350779/texto",
+   "versions": [
+    {
+     "from": "2021-06-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 11,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27623-350779/texto",
+     "sha256": "1b2e363990dead82817f04334bcd623aec0e0a2e43f96a231598e91d49370c2e"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27625",
+   "short": "L27625",
+   "title": "Ley 27.625: TRANSFERENCIA",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27625-350783/texto",
+   "versions": [
+    {
+     "from": "2021-06-18",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27625-350783/texto",
+     "sha256": "5c2231c39b041f1c5940c9a26946ed6c2b0f56da4935aa8ffd2ba7724faffc72"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27620",
+   "short": "L27620",
+   "title": "Ley 27.620: DIA NACIONAL DEL 'DESAGRAVIO AL PUEBLO TUCUMANO POR EL CIERRE MASIVO DE INGENIOS AZUCAREROS...",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27620-350339/texto",
+   "versions": [
+    {
+     "from": "2021-06-06",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27620-350339/texto",
+     "sha256": "f0526d8ca239b6ba3302589ae375fd9970a4593bcae2fa5aaa1c53e3d982cc5c"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27607",
+   "short": "L27607",
+   "title": "Ley 27.607: ACUERDASE AUTORIZACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27607-346036/texto",
+   "versions": [
+    {
+     "from": "2021-01-15",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27607-346036/texto",
+     "sha256": "27197c57211bbe1df4593d8ad48a22cfc0377f891f2a914e5bb23214e87b1528"
+    }
+   ]
+  },
+  {
+   "slug": "ley-27604",
+   "short": "L27604",
+   "title": "Ley 27.604: LEY N° 26.815 - MODIFICACION",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27604-345627/texto",
+   "versions": [
+    {
+     "from": "2021-01-02",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27604-345627/texto",
+     "sha256": "b6308cb7b61dcfb50e15d191e44581f923a271aa880f02cb68779b3a1a3bf36d"
+    }
+   ]
   }
  ]
 }
