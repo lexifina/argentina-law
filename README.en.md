@@ -11,7 +11,7 @@ The national law of Argentina as a git history: one file per article, one commit
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Argentina's national law, which global-law reads at `argentina/national/acts/`.
 
-**What is in it now:** the Constitution and 138 national codes and laws, among them the Código Civil y Comercial, the Código Penal and the Ley de Contrato de Trabajo, with 775 versions in force from 1933 to 2026; 7 of the laws have since been repealed, and their history ends with a version that has no provisions. 6 more versions, due to take effect later, are on the `futuro` branch. [`data/versions.json`](data/versions.json) lists every act with the day each version took effect; [`data/laws.csv`](data/laws.csv) lists every norm the record names, with its dates.
+**What is in it now:** the Constitution and 526 national codes and laws, among them the Código Civil y Comercial, the Código Penal and the Ley de Contrato de Trabajo, with 1163 versions in force from 1933 to 2026; 7 of the laws have since been repealed, and their history ends with a version that has no provisions. 6 more versions, due to take effect later, are on the `futuro` branch. [`data/versions.json`](data/versions.json) lists every act with the day each version took effect; [`data/laws.csv`](data/laws.csv) lists every norm the record names, with its dates.
 
 Each act is a folder named after it (`ley-20744/`, `codigo-civil-y-comercial/`), with one file per article: `ley-20744/art-245.md` is art. 245 of the Ley de Contrato de Trabajo (Ley 20.744, texto ordenado 1976). The four acts taken from Argentina.gob.ar are one file each, `texto.md`. Each folder's `README.md` lists its provisions and when each changed.
 
@@ -58,14 +58,14 @@ Each change is credited to the law or decree that made it, with an address that 
 ## How it is checked
 
 - Today's rebuilt text of every act InfoLEG consolidates is compared, article by article, with InfoLEG's consolidated text of the retrieval day: 0 differences in wording, apart from the few listed in `REPRODUCE.md` (such as "integral" in art. 86 of the Código Penal, which Decreto 14/2021 vetoed and InfoLEG keeps with a note). The acts that start from a 2013 capture were also checked against later captures (2014 to 2025).
-- `tools/check_repo.py` reads every version back from git on the day it took effect and on the day before; both must match the corpus, whose sha256 is in `data/corpus.sha256`: 781 versions of 139 acts, 0 mismatches ([`REPRODUCE.md`](REPRODUCE.md)).
+- `tools/check_repo.py` reads every version back from git on the day it took effect and on the day before; both must match the corpus, whose sha256 is in `data/corpus.sha256`: 1169 versions of 527 acts, 0 mismatches ([`REPRODUCE.md`](REPRODUCE.md)).
 - The same corpus gives the same commit hashes (`tools/build.py`); `REPRODUCE.md` records that no second build has been compared yet.
 - History is append-only: no merge commits on `main`, no commit dates that go backwards, nothing dated in the future, and every commit's trailers parse.
 - [vulnerabilities/](vulnerabilities/README.en.md): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
 
 ## What it does not show
 
-- **All national law.** These are 139 acts, not the whole statute book; regulatory decrees and resolutions that only complement an act, and case law, are not here.
+- **All national law.** These are 527 acts, not the whole statute book; regulatory decrees and resolutions that only complement an act, and case law, are not here.
 - **Changes before an act's first version**, which are inside that first commit: for example the Constitution before 1994, the Ley de Contrato de Trabajo before 1976 and the Código Penal before 1985. InfoLEG serves no older text of the Códigos Procesales Civil y Comercial and Penal, Ley 24.522 or the Código Aduanero, so they start from 2013 captures of InfoLEG's pages, dated by the capture day; Leyes 13.064, 17.671, 22.431 and 27.351 are today's text only.
 - **Changes that leave the words alone**: suspensions, emergency measures, court rulings (such as those on the labour chapter of DNU 70/2023) and treaties given constitutional hierarchy have no commit.
 - **Headings, notes and vetoed words.** Headings of books, titles and chapters are not kept, InfoLEG's notes are removed, and words vetoed on promulgation are left out.
