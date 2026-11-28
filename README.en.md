@@ -60,7 +60,7 @@ Each change is credited to the law or decree that made it, with an address that 
 - Today's rebuilt text of every act InfoLEG consolidates is compared, article by article, with InfoLEG's consolidated text of the retrieval day: 0 differences in wording, apart from the few listed in `REPRODUCE.md` (such as "integral" in art. 86 of the Código Penal, which Decreto 14/2021 vetoed and InfoLEG keeps with a note). The acts that start from a 2013 capture were also checked against later captures (2014 to 2025).
 - `tools/check_repo.py` reads every version back from git on the day it took effect and on the day before; both must match the corpus, whose sha256 is in `data/corpus.sha256`: 781 versions of 139 acts, 0 mismatches ([`REPRODUCE.md`](REPRODUCE.md)).
 - The same corpus gives the same commit hashes (`tools/build.py`); `REPRODUCE.md` records that no second build has been compared yet.
-- History is append-only (`tools/append.py`): no merge commits on `main`, no commit dates that go backwards, nothing dated in the future, and every commit's trailers parse.
+- History is append-only: no merge commits on `main`, no commit dates that go backwards, nothing dated in the future, and every commit's trailers parse.
 - [vulnerabilities/](vulnerabilities/README.en.md): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
 
 ## What it does not show
