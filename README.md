@@ -11,7 +11,7 @@ El derecho nacional de la Argentina como historia de git: un archivo por artícu
 
 Forma parte de [lexifina/global-law](https://github.com/lexifina/global-law), una única historia de git para el derecho de todos los países: este es el derecho nacional de la Argentina, que global-law lee en `argentina/national/acts/`.
 
-**Qué contiene ahora:** la Constitución y 296 códigos y leyes nacionales, entre ellos el Código Civil y Comercial, el Código Penal y la Ley de Contrato de Trabajo, con 933 versiones vigentes desde 1933 hasta 2026; 7 de esas leyes fueron derogadas después, y su historia termina con una versión sin disposiciones. Otras 6 versiones, que entrarán en vigencia más adelante, están en la rama `futuro`. [`data/versions.json`](data/versions.json) enumera cada norma con el día en que entró en vigencia cada versión; [`data/laws.csv`](data/laws.csv) enumera todas las normas que el registro menciona, con sus fechas.
+**Qué contiene ahora:** la Constitución y 138 códigos y leyes nacionales, entre ellos el Código Civil y Comercial, el Código Penal y la Ley de Contrato de Trabajo, con 775 versiones vigentes desde 1933 hasta 2026; 7 de esas leyes fueron derogadas después, y su historia termina con una versión sin disposiciones. Otras 6 versiones, que entrarán en vigencia más adelante, están en la rama `futuro`. [`data/versions.json`](data/versions.json) enumera cada norma con el día en que entró en vigencia cada versión; [`data/laws.csv`](data/laws.csv) enumera todas las normas que el registro menciona, con sus fechas.
 
 Cada norma es una carpeta con su nombre (`ley-20744/`, `codigo-civil-y-comercial/`), con un archivo por artículo: `ley-20744/art-245.md` es el art. 245 de la Ley de Contrato de Trabajo (Ley 20.744, texto ordenado 1976). Las cuatro normas tomadas de Argentina.gob.ar son un solo archivo cada una, `texto.md`. El `README.md` de cada carpeta enumera sus disposiciones y cuándo cambió cada una.
 
@@ -58,14 +58,14 @@ Cada cambio se atribuye a la ley o al decreto que lo hizo, con una dirección qu
 ## Cómo se verifica
 
 - El texto reconstruido a hoy de cada norma que InfoLEG actualiza se compara, artículo por artículo, con el texto actualizado de InfoLEG del día de la descarga: 0 diferencias de redacción, salvo las pocas que enumera `REPRODUCE.md` (como "integral" en el art. 86 del Código Penal, que el Decreto 14/2021 vetó y que InfoLEG conserva con una nota). Las normas que parten de una captura de 2013 también se cotejaron con capturas posteriores (de 2014 a 2025).
-- `tools/check_repo.py` vuelve a leer desde git cada versión el día en que entró en vigencia y el día anterior; ambas lecturas deben coincidir con el corpus, cuyo sha256 está en `data/corpus.sha256`: 939 versiones de 297 normas, 0 discrepancias ([`REPRODUCE.md`](REPRODUCE.md)).
+- `tools/check_repo.py` vuelve a leer desde git cada versión el día en que entró en vigencia y el día anterior; ambas lecturas deben coincidir con el corpus, cuyo sha256 está en `data/corpus.sha256`: 781 versiones de 139 normas, 0 discrepancias ([`REPRODUCE.md`](REPRODUCE.md)).
 - El mismo corpus produce los mismos hashes de commit (`tools/build.py`); `REPRODUCE.md` deja constancia de que todavía no se ha comparado una segunda compilación.
 - La historia solo admite agregados: no hay commits de fusión (merge) en `main`, ni fechas de commit que retrocedan, ni nada fechado en el futuro, y los trailers de todos los commits se analizan sin errores.
 - [vulnerabilities/](vulnerabilities/): posibles errores de redacción en este derecho, hallados por los detectores de global-law y revisados a mano. Aún no se ha ejecutado.
 
 ## Qué no muestra
 
-- **Todo el derecho nacional.** Son 297 normas, no la totalidad de la legislación; no están aquí los decretos reglamentarios ni las resoluciones que solo complementan una norma, ni la jurisprudencia.
+- **Todo el derecho nacional.** Son 139 normas, no la totalidad de la legislación; no están aquí los decretos reglamentarios ni las resoluciones que solo complementan una norma, ni la jurisprudencia.
 - **Los cambios anteriores a la primera versión de una norma**, que quedan dentro de ese primer commit: por ejemplo, la Constitución antes de 1994, la Ley de Contrato de Trabajo antes de 1976 y el Código Penal antes de 1985. InfoLEG no ofrece ningún texto más antiguo de los Códigos Procesales Civil y Comercial y Penal, de la Ley 24.522 ni del Código Aduanero, por lo que estos parten de capturas de 2013 de las páginas de InfoLEG, fechadas el día de la captura; de las Leyes 13.064, 17.671, 22.431 y 27.351 solo está el texto actual.
 - **Los cambios que no tocan el texto**: las suspensiones, las medidas de emergencia, los fallos judiciales (como los referidos al capítulo laboral del DNU 70/2023) y los tratados con jerarquía constitucional no tienen commit.
 - **Encabezados, notas y palabras vetadas.** No se conservan los encabezados de libros, títulos y capítulos, se eliminan las notas de InfoLEG y se omiten las palabras vetadas en la promulgación.

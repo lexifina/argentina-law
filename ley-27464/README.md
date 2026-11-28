@@ -1,0 +1,10 @@
+# Ley 27.464: CAPITAL NACIONAL DEL CARNAVAL ARTESANAL
+
+L27464 · 1 versions, from 2018-11-24 (latest in force: 2018-11-24) · <https://www.argentina.gob.ar/normativa/nacional/ley-27464-316382/texto>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Art. 1 | [art-001.md](art-001.md) | 0 |  |
+| Art. 2 | [art-002.md](art-002.md) | 0 |  |
+| Cierre y anexos | [cierre.md](cierre.md) | 0 |  |
+| Preambulo | [preambulo.md](preambulo.md) | 0 |  |
