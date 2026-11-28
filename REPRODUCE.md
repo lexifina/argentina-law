@@ -205,13 +205,130 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `ley-26960` | Ley 26.960: CONVENCION PARA REDUCIR LOS CASOS DE APATRIDIA | 1 | 2014-08-15 to 2014-08-15 |
 | `ley-26959` | Ley 26.959: DIA NACIONAL DE LA SALUD MENTAL | 1 | 2014-08-15 to 2014-08-15 |
 | `ley-26955` | Ley 26.955: ACUERDO ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA FEDERATIVA DE BRASIL | 1 | 2014-08-15 to 2014-08-15 |
+| `ley-26957` | Ley 26.957: SERVICIOS AEREOS ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE INDONESIA | 1 | 2014-08-14 to 2014-08-14 |
+| `ley-26956` | Ley 26.956: TRASNPORTE AEREO ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE TURQUIA | 1 | 2014-08-14 to 2014-08-14 |
+| `ley-26947` | Ley 26.947: DIA NACIONAL DEL ENFERMO CELIACO | 1 | 2014-08-13 to 2014-08-13 |
+| `ley-26943` | Ley 26.943: DECRETO N° 4.362/1955 - ACADEMIA DEL FOLKLORE DE LA REPUBLICA ARGENTINA | 1 | 2014-07-04 to 2014-07-04 |
+| `ley-22961` | Ley 22.961: CONSUMO DE ENERGIA ELECTRICA - SUSPENDESE APLICACION DE IMPUESTOS | 1 | 2014-04-03 to 2014-04-03 |
+| `ley-26917` | Ley 26.917: SISTEMA NACIONAL DE BIBLIOTECAS ESCOLARES Y UNIDADES DE INFORMACION EDUCATIVAS | 1 | 2014-01-23 to 2014-01-23 |
+| `ley-26925` | Ley 26.925: DIA MUNDIAL DEL ALZHEIMER | 1 | 2014-01-09 to 2014-01-09 |
+| `ley-26923` | Ley 26.923: EQUIPOS COMPATIBLES CON ORTESIS Y PROTESIS AUDITIVAS PARA PERSONAS HIPOACUSICAS | 1 | 2014-01-09 to 2014-01-09 |
+| `ley-26919` | Ley 26.919: LEY N° 26216 - PRORROGA | 1 | 2014-01-08 to 2014-01-08 |
+| `ley-26924` | Ley 26.924: CAPITAL NACIONAL DE LA CHACARERA | 1 | 2014-01-08 to 2014-01-08 |
+| `ley-26921` | Ley 26.921: CONVENIO SOBRE EL TRABAJO DECENTE PARA LAS TRABAJADORAS Y LOS TRABAJADORES DOMESTICOS - APROBACION | 1 | 2014-01-02 to 2014-01-02 |
+| `ley-26920` | Ley 26.920: CONVENIO SOBRE EL TRABAJO MARITIMO 2006 - APROBACION | 1 | 2014-01-02 to 2014-01-02 |
+| `ley-26901` | Ley 26.901: CALAFATE - CAPITAL NACIONAL DE LOS GLACIARES | 1 | 2013-12-20 to 2013-12-20 |
+| `ley-26915` | Ley 26.915: LEY 26.659 - MODIFICACION | 1 | 2013-12-18 to 2013-12-18 |
+| `ley-26908` | Ley 26.908: POZO DE PETROLEO Nº 1 | 1 | 2013-12-15 to 2013-12-15 |
+| `ley-26909` | Ley 26.909: ARTICULO 239 - DEROGASE | 1 | 2013-12-14 to 2013-12-14 |
+| `ley-26898` | Ley 26.898: SEÑORA PRESIDENTA DE LA NACION - AUTORIZACION | 1 | 2013-11-10 to 2013-11-10 |
+| `ley-26890` | Ley 26.890: ACUERDO PARA LA CONSTITUCION DE LA ACADEMIA INTERNACIONAL  - APROBACION | 1 | 2013-10-16 to 2013-10-16 |
+| `ley-26889` | Ley 26.889: RECONOCIMIENTO DE TITULOS Y CERTIFICADOS DE ESTUDIOS | 1 | 2013-10-13 to 2013-10-13 |
+| `ley-26882` | Ley 26.882: TRATADO SOBRE ASISTENCIA JURIDICA MUTUA EN ASUNTOS PENALES | 1 | 2013-08-21 to 2013-08-21 |
+| `ley-26881` | Ley 26.881: ACUERDO DE SEDE ENTRE LA REP ARG Y LA CONFERENCIA DE LA HAYA DE DERECHO INTERNACIONAL PRIVADO | 1 | 2013-08-18 to 2013-08-18 |
+| `ley-26872` | Ley 26.872: PATOLOGIA MAMARIA. | 1 | 2013-08-16 to 2013-08-16 |
+| `ley-26878` | Ley 26.878: DIA NACIONAL DEL JOVEN EMPRESARIO | 1 | 2013-08-15 to 2013-08-15 |
+| `ley-26877` | Ley 26.877: CENTROS DE ESTUDIANTES | 1 | 2013-08-15 to 2013-08-15 |
+| `ley-26863` | Ley 26.863: CIRCUNSCRIPCION II, SECCION B, CHACRA 120, PARCELA 305 - TRANSFIERESE | 1 | 2013-07-17 to 2013-07-17 |
+| `ley-21811` | Ley 21.811: ACUERDO POR CANJE DE NOTAS CON BOLIVIA - APROBACION | 1 | 2013-07-17 to 2013-07-17 |
+| `ley-26864` | Ley 26.864: COOPERACION EN LOS USOS PACIFICOS DEL ESPACIO ULTRATERRESTRE | 1 | 2013-07-13 to 2013-07-13 |
+| `ley-26867` | Ley 26.867: EXTRADICION | 1 | 2013-07-13 to 2013-07-13 |
+| `ley-26866` | Ley 26.866: CIUDAD DE SAN CARLOS CENTRO - DECLARACION | 1 | 2013-07-13 to 2013-07-13 |
+| `ley-27827` | Ley 27.827: HEROE NACIONAL AL BRIGADIER ESTANISLAO LOPEZ 'PATRIARCA DEL FEDERALISMO ARGENTINO' | 1 | 2026-10-18 to 2026-10-18 |
+| `ley-27824` | Ley 27.824: TRATADO DE EXTRADICION ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE CHILE | 1 | 2026-09-27 to 2026-09-27 |
+| `ley-27825` | Ley 27.825: TRANSMISION ELECTRONICA DE SOLICITUDES DE COOPERACION JURIDICA INTERNACIONAL | 1 | 2026-09-27 to 2026-09-27 |
+| `ley-27819` | Ley 27.819: APROBACION | 1 | 2026-09-24 to 2026-09-24 |
+| `ley-27823` | Ley 27.823: CAMINO DE BROCHERO | 1 | 2026-09-24 to 2026-09-24 |
+| `ley-27821` | Ley 27.821: DISPOSICIONES | 1 | 2026-09-24 to 2026-09-24 |
+| `ley-27820` | Ley 27.820: CAPITAL SIMBOLICA DE LA REPUBLICA ARGENTINA | 1 | 2026-09-24 to 2026-09-24 |
+| `ley-27815` | Ley 27.815: APROBACION | 1 | 2026-07-26 to 2026-07-26 |
+| `ley-27817` | Ley 27.817: APROBACION | 1 | 2026-07-26 to 2026-07-26 |
+| `ley-27816` | Ley 27.816: APROBACION | 1 | 2026-07-26 to 2026-07-26 |
+| `ley-27818` | Ley 27.818: APROBACION | 1 | 2026-07-01 to 2026-07-01 |
+| `ley-27811` | Ley 27.811: APROBACION | 1 | 2026-06-27 to 2026-06-27 |
+| `ley-27810` | Ley 27.810: APROBACION | 1 | 2026-06-27 to 2026-06-27 |
+| `ley-27806` | Ley 27.806: APROBACION | 1 | 2026-06-27 to 2026-06-27 |
+| `ley-27809` | Ley 27.809: APROBACION | 1 | 2026-06-27 to 2026-06-27 |
+| `ley-27807` | Ley 27.807: APROBACION | 1 | 2026-06-27 to 2026-06-27 |
+| `ley-27813` | Ley 27.813: APROBACION | 1 | 2026-06-27 to 2026-06-27 |
+| `ley-27808` | Ley 27.808: APROBACION | 1 | 2026-06-27 to 2026-06-27 |
+| `ley-27789` | Ley 27.789: ACUERDO MATERIA DE SERVICIOS AEREOS REGULARES | 1 | 2025-06-01 to 2025-06-01 |
+| `ley-27787` | Ley 27.787: TRASLADO DE PERSONAS CONDENADAS Y COOPERACION EN EL CUMPLIMIENTO DE SENTENCIAS PENALES - APROBACION | 1 | 2025-05-30 to 2025-05-30 |
+| `ley-27785` | Ley 27.785: MODIFICACION | 1 | 2025-03-08 to 2025-03-08 |
+| `ley-27766` | Ley 27.766: ACUERDO SOBRE FACILITACION DEL COMERCIO DEL MERCOSUR | 1 | 2024-10-30 to 2024-10-30 |
+| `ley-27779` | Ley 27.779: ACUERDO PARA LA PROMOCION Y PROTECCION RECIPROCAS DE INVERSIONES | 1 | 2024-10-30 to 2024-10-30 |
+| `ley-27771` | Ley 27.771: CONVENIO DE SEGURIDAD SOCIAL | 1 | 2024-10-30 to 2024-10-30 |
+| `ley-27764` | Ley 27.764: ACUERDO COOPERACION PARA LA PREVENCION Y LUCHA CONTRA EL TRAFICO ILICITO Y LA RESTITUCION DE BIENES | 1 | 2024-10-30 to 2024-10-30 |
+| `ley-27762` | Ley 27.762: APROBACION - SEGURIDAD DE LOS BUQUES PESQUEROS | 1 | 2024-10-30 to 2024-10-30 |
+| `ley-27774` | Ley 27.774: ACUERDO EXENCION RECIPROCA IMPUESTOS - OPERACION DE AERONAVES EN EL TRANSPORTE INTERNACIONAL | 1 | 2024-10-27 to 2024-10-27 |
+| `ley-27777` | Ley 27.777: AUTORIZACION | 1 | 2024-10-27 to 2024-10-27 |
+| `ley-27770` | Ley 27.770: CONVENIO SOBRE SEGURIDAD SOCIAL | 1 | 2024-10-27 to 2024-10-27 |
+| `ley-27760` | Ley 27.760: CONVENCION RELATIVA A LA ORGANIZACION INTERNACIONAL DE AYUDAS A LA NAVEGACION MARITIMA | 1 | 2024-10-27 to 2024-10-27 |
+| `ley-27772` | Ley 27.772: CONVENIO CONSTITUTIVO DEL FONDO COMUN PARA PRODUCTOS BASICOS | 1 | 2024-10-27 to 2024-10-27 |
+| `ley-27775` | Ley 27.775: ACUERDO BILATERAL SOBRE SERVICIOS AEREOS | 1 | 2024-10-27 to 2024-10-27 |
+| `ley-27773` | Ley 27.773: ENMIENDAS - APROBACION | 1 | 2024-10-27 to 2024-10-27 |
+| `ley-27763` | Ley 27.763: CONVENIO INTERNACIONAL DEL ACEITE DE OLIVA Y DE LAS ACEITUNAS DE MESA DE 2015 | 1 | 2024-10-27 to 2024-10-27 |
+| `ley-27758` | Ley 27.758: DIA NACIONAL POR LA MEMORIA DE LOS 44 HEROES Y HEROINA DEL SUBMARINO ARA 'SAN JUAN' | 1 | 2024-10-26 to 2024-10-26 |
+| `ley-27755` | Ley 27.755: DIA DE LOS DERECHOS DE SOBERANIA SOBRE LA PLATAFORMA CONTINENTAL | 1 | 2024-09-18 to 2024-09-18 |
+| `ley-27751` | Ley 27.751: TRATADO DE EXTRADICION ENTRE LA REPUBLICA ARGENTINA Y RUMANIA | 1 | 2024-09-18 to 2024-09-18 |
+| `ley-27745` | Ley 27.745: TRATADO DE EXTRADICION ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA CHECA | 1 | 2024-09-18 to 2024-09-18 |
+| `ley-27748` | Ley 27.748: CONVENCION I DE 1907 PARA EL ARREGLO PACIFICO DE LOS CONFLICTOS INTERNACIONALES | 1 | 2024-09-18 to 2024-09-18 |
+| `ley-27749` | Ley 27.749: ACUERDO DE COOPERACION TECNICA ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE FILIPINAS | 1 | 2024-09-18 to 2024-09-18 |
+| `ley-27746` | Ley 27.746: ACUERDO SOBRE SERVICIOS AEREOS ENTRE LA REPUBLICA ARGENTINA Y EL REINO DE LOS PAISES BAJOS | 1 | 2024-09-18 to 2024-09-18 |
+| `ley-27741` | Ley 27.741: DIA DE LAS IGLESIAS EVANGELICAS Y PROTESTANTES | 1 | 2024-05-09 to 2024-05-09 |
+| `ley-27726` | Ley 27.726: DISPOSICIONES | 1 | 2023-10-21 to 2023-10-21 |
+| `ley-27722` | Ley 27.722: DESEMPEÑO DE CARGOS - AUTORIZACION | 1 | 2023-08-06 to 2023-08-06 |
+| `ley-27723` | Ley 27.723: APROBACION | 1 | 2023-08-04 to 2023-08-04 |
+| `ley-27719` | Ley 27.719: DIA NACIONAL DE LA COMUNIDAD EMPRESARIAL | 1 | 2023-08-02 to 2023-08-02 |
+| `ley-27720` | Ley 27.720: DIA NACIONAL DEL KIMCHI EN LA ARGENTINA | 1 | 2023-08-02 to 2023-08-02 |
+| `ley-27717` | Ley 27.717: APROBACION | 1 | 2023-05-19 to 2023-05-19 |
+| `ley-27716` | Ley 27.716: DIAGNOSTICO DE TRISOMIA 21/SINDROME DE DOWN - DISPOSICIONES | 1 | 2023-05-19 to 2023-05-19 |
+| `ley-27714` | Ley 27.714: LEY N° 24.449 - MODIFICACION | 1 | 2023-05-12 to 2023-05-12 |
+| `ley-27708` | Ley 27.708: LEY Nº 22.990 - MODIFICACION | 1 | 2023-04-27 to 2023-04-27 |
+| `ley-27700` | Ley 27.700: JERARQUIA CONSTITUCIONAL - OTORGASE | 1 | 2022-12-09 to 2022-12-09 |
+| `ley-27697` | Ley 27.697: CESION DE JURISDICCION | 1 | 2022-12-09 to 2022-12-09 |
+| `ley-27692` | Ley 27.692: LEY 20655 - MODIFICACION | 1 | 2022-11-13 to 2022-11-13 |
+| `ley-27812` | Ley 27.812: APROBACION | 1 | 2026-06-27 to 2026-06-27 |
+| `ley-27803` | Ley 27.803: APROBACION | 1 | 2026-04-19 to 2026-04-19 |
+| `ley-27768` | Ley 27.768: APROBACION | 1 | 2024-10-30 to 2024-10-30 |
+| `ley-27761` | Ley 27.761: PROTOCOLO DE ENMIENDA DEL ACUERDO DE MARRAKECH | 1 | 2024-10-30 to 2024-10-30 |
+| `ley-27769` | Ley 27.769: ENMIENDA AL PROTOCOLO DE MONTEVIDEO SOBRE EL COMERCIO DE SERVICIOS DEL MERCOSUR - APROBACION | 1 | 2024-10-27 to 2024-10-27 |
+| `ley-27767` | Ley 27.767: PROTOCOLO DE CONTRATACIONES PUBLICAS DEL MERCOSUR | 1 | 2024-10-27 to 2024-10-27 |
+| `ley-27780` | Ley 27.780: CONVENIO PARA ELIMINACION DOBLE IMPOSICION DE IMPUESTOS Y PREVENCION DE EVASION FISCAL | 1 | 2024-10-27 to 2024-10-27 |
+| `ley-27750` | Ley 27.750: TRATADO DE EXTRADICION ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA FEDERATIVA DEL BRASIL | 1 | 2024-09-18 to 2024-09-18 |
+| `ley-27752` | Ley 27.752: ENMIENDAS - APRUEBANSE | 1 | 2024-09-18 to 2024-09-18 |
+| `ley-27747` | Ley 27.747: ACUERDO DE COOPERACION EN EL SECTOR DE LA DEFENSA ENTRE ITALIA Y ARGENTINA | 1 | 2024-09-18 to 2024-09-18 |
+| `ley-27704` | Ley 27.704: TRANSFERENCIA | 1 | 2022-12-29 to 2022-12-29 |
+| `ley-27703` | Ley 27.703: TRANSFERENCIA | 1 | 2022-12-29 to 2022-12-29 |
+| `ley-27691` | Ley 27.691: LEY 27.047 - MODIFICACION | 1 | 2022-11-13 to 2022-11-13 |
+| `ley-27688` | Ley 27.688: ENTRADA DE TROPAS EXTRANJERAS Y SALIDA  DE FUERZAS NACIONALES | 1 | 2022-10-15 to 2022-10-15 |
+| `ley-27689` | Ley 27.689: CREACION | 1 | 2022-10-12 to 2022-10-12 |
+| `ley-27683` | Ley 27.683: DIA Y SEMANA NACIONAL DEL ARBOL | 1 | 2022-09-25 to 2022-09-25 |
+| `ley-27681` | Ley 27.681: DIA NACIONAL DEL PISTERO SOCORRISTA | 1 | 2022-08-31 to 2022-08-31 |
+| `ley-27670` | Ley 27.670: ACEPTASE CESION DE JURISDICCION Y DOMINIO | 1 | 2022-07-16 to 2022-07-16 |
+| `ley-27663` | Ley 27.663: DECLARACION | 1 | 2022-01-06 to 2022-01-06 |
+| `ley-27662` | Ley 27.662: DECLARACION | 1 | 2022-01-06 to 2022-01-06 |
+| `ley-27657` | Ley 27.657: LEY 26820 - MODIFICACION | 1 | 2022-01-02 to 2022-01-02 |
+| `ley-27658` | Ley 27.658: TRANSFERENCIA | 1 | 2022-01-02 to 2022-01-02 |
+| `ley-27665` | Ley 27.665: MONTAÑISMO | 1 | 2022-01-02 to 2022-01-02 |
+| `ley-27649` | Ley 27.649: TRANSFERENCIA | 1 | 2021-11-26 to 2021-11-26 |
+| `ley-27652` | Ley 27.652: DISPOSICIONES | 1 | 2021-11-24 to 2021-11-24 |
+| `ley-27645` | Ley 27.645: AUTORIZASE LA ENTRADA DE TROPAS EXTRANJERAS AL TERRITORIO NACIONAL Y LA SALIDA DE FUERZAS NACIONALES | 1 | 2021-11-20 to 2021-11-20 |
+| `ley-27641` | Ley 27.641: SEGURIDAD SOCIAL | 1 | 2021-09-18 to 2021-09-18 |
+| `ley-27634` | Ley 27.634: APROBACION | 1 | 2021-07-16 to 2021-07-16 |
+| `ley-27628` | Ley 27.628: DIA DEL ELECTRODEPENDIENTE POR CUESTIONES DE SALUD | 1 | 2021-06-26 to 2021-06-26 |
+| `ley-27623` | Ley 27.623: TRANSFERENCIA | 1 | 2021-06-18 to 2021-06-18 |
+| `ley-27625` | Ley 27.625: TRANSFERENCIA | 1 | 2021-06-18 to 2021-06-18 |
+| `ley-27620` | Ley 27.620: DIA NACIONAL DEL 'DESAGRAVIO AL PUEBLO TUCUMANO POR EL CIERRE MASIVO DE INGENIOS AZUCAREROS... | 1 | 2021-06-06 to 2021-06-06 |
+| `ley-27607` | Ley 27.607: ACUERDASE AUTORIZACION | 1 | 2021-01-15 to 2021-01-15 |
+| `ley-27604` | Ley 27.604: LEY N° 26.815 - MODIFICACION | 1 | 2021-01-02 to 2021-01-02 |
 
-The build made 670 commits:
+The build made 787 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 15 | baseline texts where the record starts |
-| 655 | named laws, court decisions and treaties |
+| 772 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
@@ -219,8 +336,8 @@ The build made 670 commits:
 Other counts:
 - 5 commits on the branch `futuro`: laws not yet in force on 2026-11-28.
 - 6 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 636 laws in the record.
-- 1435 tags.
+- 751 laws in the record.
+- 1687 tags.
 
 ## Dates
 
@@ -232,7 +349,7 @@ When a law gives no date of its own, the default rule applies: Código Civil y C
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `12df62c859c9eb401e6c84ce3497f3297ca90f02845c2564ea285230f464f5cf` (13643278 bytes).
+- Corpus: sha256 `66b546190fbcc8e8aee1ad204a7535d31aff980dda5af82d563e9ab45337b697` (14062887 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.12.10; git version 2.46.0.windows.1.
 
@@ -646,6 +763,7 @@ No second build of this corpus has been compared yet.
 - Ley 22431: Latest express textual amendment: Ley 27.793, articles 10 and 11, published 22 September 2025. Its official text has no special commencement clause for these substitutions; the ninth day after publication under the corpus default rule (Código Civil y Comercial articles 5 and 6) is 1 October 2025. The official text and its explanatory notes are retained in one file; no legal words were edited.
 - Ley 27351: The official record offers original text only. All 15 linked complementary measures are listed in the official relationship page; none lists a textual amendment to this law. Official publication 17 May 2017 gives 26 May 2017, the ninth day after publication under the corpus default rule (Código Civil y Comercial articles 5 and 6); the law contains no special commencement clause. The official text and its explanatory notes are retained in one file; no legal words were edited.
 - Rotation batch 1: each act is the "Norma original" text of Argentina.gob.ar/normativa (InfoLEG data, Creative Commons Attribution 4.0), chosen from the InfoLEG open-data table as a national law with no recorded modifier other than its promulgation decree, so the original text is its whole record. In-force day: the act's own commencement clause where it has one; otherwise the ninth day after publication in the Boletin Oficial (Codigo Civil y Comercial arts. 5-6; before 1 August 2015 Codigo Civil art. 2). The basis is in each commit's In-force-basis trailer. Laws whose clause could not be read with certainty, laws with tables or images in the text and individual measures (pensions, honours) are held and not committed.
+- Rotation batch 2: each act is the "Norma original" text of Argentina.gob.ar/normativa (InfoLEG data, Creative Commons Attribution 4.0), chosen from the InfoLEG open-data table as a national law with no recorded modifier other than its promulgation decree, so the original text is its whole record. In-force day: the act's own commencement clause where it has one; otherwise the ninth day after publication in the Boletin Oficial (Codigo Civil y Comercial arts. 5-6; before 1 August 2015 Codigo Civil art. 2). The basis is in each commit's In-force-basis trailer. Laws whose clause could not be read with certainty, laws with tables or images in the text and individual measures (pensions, honours) are held and not committed.
 
 ## What AI did and did not do
 
@@ -701,3 +819,4 @@ Model use at data-build time:
 - Batch 17za: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
 - A model wrote extraction and validation code and assessed source dates. No model wrote or corrected law text.
 - Rotation batch 1: none at data-build time; parsing is deterministic code.
+- Rotation batch 2: none at data-build time; parsing is deterministic code.
