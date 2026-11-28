@@ -1,6 +1,6 @@
 # How this repository was made (Argentina)
 
-This file is written by the build on 2026-11-05, the day the source data was retrieved.
+This file is written by the build on 2026-11-28, the day the source data was retrieved.
 
 ## Sources
 
@@ -16,6 +16,8 @@ This file is written by the build on 2026-11-05, the day the source data was ret
 | Internet Archive Wayback Machine (captures of InfoLEG's Código Aduanero sub-pages) | <https://web.archive.org/> | 2026-10-29 | Served by the Internet Archive under its Terms of Use (https://archive.org/about/terms.php). The captured pages are InfoLEG's consolidated texts (Fuente: InfoLEG, Ministerio de Justicia de la Nación). |
 | legalize-ar (Legalize project), checked, no text used | <https://github.com/legalize-dev/legalize-ar> | 2026-10-29 | Data: CC BY 4.0 (atribución obligatoria a SAIJ): "Datos legislativos provistos por el Ministerio de Justicia de la República Argentina a través de la Dirección Nacional del Sistema Argentino de Información Jurídica (SAIJ). Publicados en https://datos.jus.gob.ar bajo licencia Creative Commons Atribución 4.0 Internacional." Pipeline: MIT (https://github.com/legalize-dev/legalize-pipeline). |
 | Ministerio de Justicia, Leyes Argentinas (Argentina.gob.ar) | <https://www.argentina.gob.ar/normativa> | 2026-11-05 | Creative Commons Atribución 4.0 Internacional (CC BY 4.0); Argentina.gob.ar / Ministerio de Justicia |
+| Argentina.gob.ar - Normativa nacional (InfoLEG data) | <https://www.argentina.gob.ar/normativa> | 2026-11-28 | Creative Commons Atribucion 4.0 Internacional (footer of argentina.gob.ar); Fuente: InfoLEG - Ministerio de Justicia de la Nacion. |
+| Base InfoLEG de normativa nacional (datos.jus.gob.ar) | <https://datos.jus.gob.ar/dataset/base-de-datos-legislativos-infoleg> | 2026-11-28 | Creative Commons Attribution 4.0 |
 
 Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
 
@@ -162,20 +164,63 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `ley-17671` | Ley 17.671 de Identificación, Registro y Clasificación del Potencial Humano Nacional | 1 | 2025-11-11 to 2025-11-11 |
 | `ley-22431` | Ley 22.431 del Sistema de Protección Integral de las Personas con Discapacidad | 1 | 2025-10-01 to 2025-10-01 |
 | `ley-27351` | Ley 27.351 de Electrodependientes por Cuestiones de Salud | 1 | 2017-05-26 to 2017-05-26 |
+| `ley-27033` | Ley 27.033: PROTOCOLO SOBRE EL COMERCIO DE SERVICIOS - APRUEBASE | 1 | 2015-01-09 to 2015-01-09 |
+| `ley-27032` | Ley 27.032: ACUERDO MARCO SOBRE COOPERACION TECNICA - APRUEBASE | 1 | 2015-01-09 to 2015-01-09 |
+| `ley-27036` | Ley 27.036: ACUERDO COMERCIAL - APRUEBASE | 1 | 2015-01-08 to 2015-01-08 |
+| `ley-27038` | Ley 27.038: CIUDAD DE PICO TRUNCADO - CAPITAL NACIONAL DEL HIDROGENO | 1 | 2015-01-08 to 2015-01-08 |
+| `ley-27035` | Ley 27.035: PROTOCOLO RELATIVO A LA COMISION INTERNACIONAL DE ESTADO CIVIL - APROBACION | 1 | 2015-01-07 to 2015-01-07 |
+| `ley-27030` | Ley 27.030: ACUERDO DE COOPERACION TECNICA - APROBACION | 1 | 2015-01-02 to 2015-01-02 |
+| `ley-27028` | Ley 27.028: COOPERACION EN MATERIA DE TELECOMUNICACIONES, SERVICIOS POSTALES Y SEGURIDAD INFORMACION Y REDES | 1 | 2014-12-31 to 2014-12-31 |
+| `ley-27029` | Ley 27.029: ACUERDO DE COOPERACION TECNICA - APROBACION | 1 | 2014-12-31 to 2014-12-31 |
+| `ley-27079` | Ley 27.079: MODIFICACION | 1 | 2014-12-28 to 2014-12-28 |
+| `ley-27027` | Ley 27.027: PROTOCOLO DE MONTEVIDEO SOBRE COMPROMISO CON LA DEMOCRACIA EN EL MERCOSUR - APROBACION | 1 | 2014-12-27 to 2014-12-27 |
+| `ley-27026` | Ley 27.026: INSTRUMENTOS DE ENMIENDA - APRUEBANSE | 1 | 2014-12-27 to 2014-12-27 |
+| `ley-27025` | Ley 27.025: CONSTITUCION DE LA UNION POSTAL DE LAS AMERICAS, ESPAÑA Y PORTUGAL | 1 | 2014-12-27 to 2014-12-27 |
+| `ley-27020` | Ley 27.020: ACUERDO DE COOPERACION EN MATERIA DE BECAS DE ESTUDIO - APRUEBASE | 1 | 2014-12-26 to 2014-12-26 |
+| `ley-27019` | Ley 27.019: CONVENIO DE RECONOCIMIENTO DE TITULOS Y CERTIFICADOS DE ESTUDIOS | 1 | 2014-12-26 to 2014-12-26 |
+| `ley-27021` | Ley 27.021: TRATADO DE EXTRADICION - APRUEBASE | 1 | 2014-12-26 to 2014-12-26 |
+| `ley-27010` | Ley 27.010: DOBLE IMPOSICION EN MATERIA DE IMPUESTOS ENTRE ARGENTINA Y SUIZA | 1 | 2014-12-20 to 2014-12-20 |
+| `ley-27012` | Ley 27.012: SANIDAD ANIMAL | 1 | 2014-12-18 to 2014-12-18 |
+| `ley-27013` | Ley 27.013: EDIFICIO AUDITORIA GENERAL DE LA NACION - PRESIDENTE DR. RAUL RICARDO ALFONSIN | 1 | 2014-12-18 to 2014-12-18 |
+| `ley-27006` | Ley 27.006: ESCUELA NORMAL SUPERIOR JUSTO JOSE DE URQUIZA | 1 | 2014-12-05 to 2014-12-05 |
+| `ley-27005` | Ley 27.005: PROTOCOLO FACULTATIVO DE LA CONVENCION SOBRE LOS DERECHOS DEL NIÑO - APROBACION | 1 | 2014-12-04 to 2014-12-04 |
+| `ley-27004` | Ley 27.004: PUENTE 'CARLOS ALBERTO DAVIT' | 1 | 2014-11-30 to 2014-11-30 |
+| `ley-27000` | Ley 27.000: ACUERDO DE SEDE - APROBACION | 1 | 2014-11-26 to 2014-11-26 |
+| `ley-26997` | Ley 26.997: UNIVERSIDAD NACIONAL DE LAS ARTES | 1 | 2014-11-23 to 2014-11-23 |
+| `ley-26999` | Ley 26.999: CONVENIO DE RECONOCIMIENTO MUTUO DE TITULOS, DIPLOMAS Y GRADOS ACADEMICOS ENTRE ARGENTINA Y ECUADOR | 1 | 2014-11-21 to 2014-11-21 |
+| `ley-27002` | Ley 27.002: DIA NACIONAL DE LA JUVENTUD | 1 | 2014-11-20 to 2014-11-20 |
+| `ley-27003` | Ley 27.003: CONVENIO DE RECONOCIMIENTO MUTUO DE TITULOS DE EDUCACION SUPERIOR ENTRE ARGENTINA Y UCRANIA | 1 | 2014-11-19 to 2014-11-19 |
+| `ley-26989` | Ley 26.989: SISTEMA BRAILLE - INSTRUCTIVO DE SEGURIDAD - IMPLEMENTACION | 1 | 2014-11-13 to 2014-11-13 |
+| `ley-26990` | Ley 26.990: DIA NACIONAL DE LA MEMORIA EN EL DEPORTE | 1 | 2014-11-12 to 2014-11-12 |
+| `ley-26986` | Ley 26.986: AUMENTO DE LOS RECURSOS DE CAPITAL Y MODIFICACIONES AL CONVENIO CONSTITUTIVO - APROBACION | 1 | 2014-10-16 to 2014-10-16 |
+| `ley-26980` | Ley 26.980: CONVENCION INTERAMERICANA PARA EL CUMPLIMIENTO DE CONDENAS PENALES EN EL EXTRANJERO - APROBACION | 1 | 2014-10-05 to 2014-10-05 |
+| `ley-26977` | Ley 26.977: CONVENIO PARA EL CUMPLIMIENTO DE CONDENAS PENALES - APROBACION | 1 | 2014-10-03 to 2014-10-03 |
+| `ley-26972` | Ley 26.972: TRATADO DE EXTRADICION - APROBACION | 1 | 2014-10-02 to 2014-10-02 |
+| `ley-26973` | Ley 26.973: ACUERDO COMPLEMENTARIO AL ACUERDO DE ASISTENCIA JURIDICA MUTUA EN ASUNTOS PENALES | 1 | 2014-10-01 to 2014-10-01 |
+| `ley-26965` | Ley 26.965: FRAY MAMERTO ESQUIU - RECONOCIMIENTO | 1 | 2014-09-12 to 2014-09-12 |
+| `ley-26966` | Ley 26.966: CREACION DEL CENTRO DE INVESTIGACION Y EXTENSION FORESTAL ANDINO PATAGONICO | 1 | 2014-09-12 to 2014-09-12 |
+| `ley-26969` | Ley 26.969: COOPERACION EN LOS USOS PACIFICOS DE LA ENERGIA NUCLEAR | 1 | 2014-09-10 to 2014-09-10 |
+| `ley-26948` | Ley 26.948: CONVENIO DE SEGURIDAD SOCIAL - APROBACION | 1 | 2014-09-10 to 2014-09-10 |
+| `ley-26946` | Ley 26.946: DIA DEL DIRECTOR/A AUDIOVISUAL | 1 | 2014-08-17 to 2014-08-17 |
+| `ley-26960` | Ley 26.960: CONVENCION PARA REDUCIR LOS CASOS DE APATRIDIA | 1 | 2014-08-15 to 2014-08-15 |
+| `ley-26959` | Ley 26.959: DIA NACIONAL DE LA SALUD MENTAL | 1 | 2014-08-15 to 2014-08-15 |
+| `ley-26955` | Ley 26.955: ACUERDO ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA FEDERATIVA DE BRASIL | 1 | 2014-08-15 to 2014-08-15 |
 
-The build made 629 commits:
+The build made 670 commits:
 
 | Commits | Kind |
 | ---: | --- |
-| 139 | first version of an act |
-| 490 | one law on its in-force day |
+| 15 | baseline texts where the record starts |
+| 655 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
+| 0 | corrections to the existing record |
+| 0 | printing or layout changes |
 
 Other counts:
-- 5 commits on the branch `futuro`: laws not yet in force on 2026-11-05.
+- 5 commits on the branch `futuro`: laws not yet in force on 2026-11-28.
 - 6 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 596 laws in the record.
-- 1374 tags.
+- 636 laws in the record.
+- 1435 tags.
 
 ## Dates
 
@@ -187,13 +232,13 @@ When a law gives no date of its own, the default rule applies: Código Civil y C
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `6a0c4f7b4085580fdeb9ab4ed4665ed7801d604515c8d337081c7dbefa6628de` (13519036 bytes).
-- Builder blob hashes (`git hash-object`): `build.py` `3024ff164c261807dfc4d5b7b1b4a2cde4357da1`, `check.py` `5d719354ea4c62d240c93d2cae446307d81d9e81`, `on.py` `aff48cf1b68d50c7ba8f399ca32261871c301824`.
-- Python 3.14.4; git version 2.53.0.
+- Corpus: sha256 `12df62c859c9eb401e6c84ce3497f3297ca90f02845c2564ea285230f464f5cf` (13643278 bytes).
+- Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
+- Python 3.12.10; git version 2.46.0.windows.1.
 
 ## Checks
 
-781 versions of 139 acts read back from git on the day each took effect and on the day before: 0 mismatches. Trailers: 0 commits whose trailers git cannot parse. Health: 0 merge commits on main, 0 commit dates that go backwards, 0 commits dated after the build.
+Not yet run for this build.
 
 No second build of this corpus has been compared yet.
 
@@ -600,10 +645,11 @@ No second build of this corpus has been compared yet.
 - Ley 17671: Latest source-cited measure: Decreto 793/2025, published 11 November 2025; the consolidated text expressly states commencement on its publication day for the ministry-reference rule. The official text and its explanatory notes are retained in one file; no legal words were edited.
 - Ley 22431: Latest express textual amendment: Ley 27.793, articles 10 and 11, published 22 September 2025. Its official text has no special commencement clause for these substitutions; the ninth day after publication under the corpus default rule (Código Civil y Comercial articles 5 and 6) is 1 October 2025. The official text and its explanatory notes are retained in one file; no legal words were edited.
 - Ley 27351: The official record offers original text only. All 15 linked complementary measures are listed in the official relationship page; none lists a textual amendment to this law. Official publication 17 May 2017 gives 26 May 2017, the ninth day after publication under the corpus default rule (Código Civil y Comercial articles 5 and 6); the law contains no special commencement clause. The official text and its explanatory notes are retained in one file; no legal words were edited.
+- Rotation batch 1: each act is the "Norma original" text of Argentina.gob.ar/normativa (InfoLEG data, Creative Commons Attribution 4.0), chosen from the InfoLEG open-data table as a national law with no recorded modifier other than its promulgation decree, so the original text is its whole record. In-force day: the act's own commencement clause where it has one; otherwise the ninth day after publication in the Boletin Oficial (Codigo Civil y Comercial arts. 5-6; before 1 August 2015 Codigo Civil art. 2). The basis is in each commit's In-force-basis trailer. Laws whose clause could not be read with certainty, laws with tables or images in the text and individual measures (pensions, honours) are held and not committed.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
@@ -654,3 +700,4 @@ Model use at data-build time:
 - Batch 17z: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
 - Batch 17za: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
 - A model wrote extraction and validation code and assessed source dates. No model wrote or corrected law text.
+- Rotation batch 1: none at data-build time; parsing is deterministic code.
