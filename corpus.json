@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/national/acts",
+ "path": "argentina/national/acts",
+ "scope": "selected-acts",
+ "acts": 180,
+ "future_branch": "futuro",
+ "publisher": "InfoLEG (Ministerio de Justicia de la Nación)",
+ "name": "Argentina",
+ "language": "es",
+ "coverage": "180 acts of Argentina with every dated version the source gives (816 versions), in force from 1933-10-09 to 2026-11-28",
+ "history": "in-force",
+ "history_from": "1933-10-09",
+ "record_to": "2026-11-28",
+ "checked_on": "2026-11-28",
+ "record_note": "Texts from InfoLEG (Ministerio de Justicia de la Nación).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}

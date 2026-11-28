@@ -60,7 +60,7 @@ Cada cambio se atribuye a la ley o al decreto que lo hizo, con una dirección qu
 - El texto reconstruido a hoy de cada norma que InfoLEG actualiza se compara, artículo por artículo, con el texto actualizado de InfoLEG del día de la descarga: 0 diferencias de redacción, salvo las pocas que enumera `REPRODUCE.md` (como "integral" en el art. 86 del Código Penal, que el Decreto 14/2021 vetó y que InfoLEG conserva con una nota). Las normas que parten de una captura de 2013 también se cotejaron con capturas posteriores (de 2014 a 2025).
 - `tools/check_repo.py` vuelve a leer desde git cada versión el día en que entró en vigencia y el día anterior; ambas lecturas deben coincidir con el corpus, cuyo sha256 está en `data/corpus.sha256`: 781 versiones de 139 normas, 0 discrepancias ([`REPRODUCE.md`](REPRODUCE.md)).
 - El mismo corpus produce los mismos hashes de commit (`tools/build.py`); `REPRODUCE.md` deja constancia de que todavía no se ha comparado una segunda compilación.
-- La historia solo admite agregados (`tools/append.py`): no hay commits de fusión (merge) en `main`, ni fechas de commit que retrocedan, ni nada fechado en el futuro, y los trailers de todos los commits se analizan sin errores.
+- La historia solo admite agregados: no hay commits de fusión (merge) en `main`, ni fechas de commit que retrocedan, ni nada fechado en el futuro, y los trailers de todos los commits se analizan sin errores.
 - [vulnerabilities/](vulnerabilities/): posibles errores de redacción en este derecho, hallados por los detectores de global-law y revisados a mano. Aún no se ha ejecutado.
 
 ## Qué no muestra
