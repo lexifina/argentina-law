@@ -998,56 +998,56 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
+The source readers and builders were developed under Lexifina's direction with AI coding assistants.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- None at data-build time: Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5); no model reads, writes, summarises or corrects legal text.
-- Leyes 26.061, 25.675, 26.485 and 24.449: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- None at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- None at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5). The title lines left out were listed by the code and read by Claude Code; no model reads, writes or corrects legal text.
-- None at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5). The title lines left out were listed by the code and read by Claude Code; no model reads, writes or corrects legal text.
-- Batch 8: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 9: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 10: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 11: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 12: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 13: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 14: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 15: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 16: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17a: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17ab: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17ac: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17ad: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17ae: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17b: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17c: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17d: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17e: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17f: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17g: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17j: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17k: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17l: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17m: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17n: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17o: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17p: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17q: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17r: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17s: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17t: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17u: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17v: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17w: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17x: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17y: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17z: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
-- Batch 17za: none at data-build time; Lexifina's code is deterministic code written with Claude Code (claude-opus-5-5).
+- None at data-build time: Lexifina's code is deterministic code written with an AI model; no model reads, writes, summarises or corrects legal text.
+- Leyes 26.061, 25.675, 26.485 and 24.449: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- None at data-build time; Lexifina's code is deterministic code written with an AI model.
+- None at data-build time; Lexifina's code is deterministic code written with an AI model. The title lines left out were listed by the code and read by an AI model; no model reads, writes or corrects legal text.
+- None at data-build time; Lexifina's code is deterministic code written with an AI model. The title lines left out were listed by the code and read by an AI model; no model reads, writes or corrects legal text.
+- Batch 8: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 9: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 10: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 11: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 12: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 13: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 14: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 15: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 16: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17a: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17ab: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17ac: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17ad: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17ae: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17b: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17c: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17d: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17e: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17f: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17g: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17j: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17k: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17l: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17m: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17n: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17o: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17p: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17q: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17r: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17s: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17t: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17u: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17v: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17w: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17x: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17y: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17z: none at data-build time; Lexifina's code is deterministic code written with an AI model.
+- Batch 17za: none at data-build time; Lexifina's code is deterministic code written with an AI model.
 - A model wrote extraction and validation code and assessed source dates. No model wrote or corrected law text.
 - Rotation batch 1: none at data-build time; parsing is deterministic code.
 - Rotation batch 2: none at data-build time; parsing is deterministic code.

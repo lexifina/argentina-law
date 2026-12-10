@@ -84,7 +84,7 @@ Each change is credited to the law or decree that made it, with an address that 
 
 See [`LICENSE`](LICENSE). The legal texts are official texts of the Argentine Nation, reproduced with the attribution "Fuente: InfoLEG - Información Legislativa, Ministerio de Justicia de la Nación (www.infoleg.gob.ar)"; InfoLEG's pages publish no licence and the texts' copyright status is not confirmed, while the InfoLEG dataset (norm types, numbers, dates and titles) is CC BY 4.0. Lexifina's own contributions (the arrangement, commit messages, tables and tools) are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
