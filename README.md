@@ -84,7 +84,7 @@ Cada cambio se atribuye a la ley o al decreto que lo hizo, con una dirección qu
 
 Véase [`LICENSE`](LICENSE). Los textos normativos son textos oficiales de la Nación Argentina, reproducidos con la atribución "Fuente: InfoLEG - Información Legislativa, Ministerio de Justicia de la Nación (www.infoleg.gob.ar)"; las páginas de InfoLEG no publican ninguna licencia y la situación de los textos en materia de derecho de autor no está confirmada, mientras que el conjunto de datos InfoLEG (tipos, números, fechas y títulos de las normas) tiene licencia CC BY 4.0. Las contribuciones propias de Lexifina (la organización, los mensajes de commit, las tablas y las herramientas) son CC0 1.0.
 
-Ningún modelo de IA escribió, tradujo ni corrigió texto normativo, y ninguno se ejecuta durante la compilación; los scripts los escribió Claude Code con Claude Opus 5.5 (véase [`REPRODUCE.md`](REPRODUCE.md)).
+Ningún modelo de IA escribió, tradujo ni corrigió texto normativo, y ninguno se ejecuta durante la compilación; los scripts los escribió an AI model con an AI model (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 
