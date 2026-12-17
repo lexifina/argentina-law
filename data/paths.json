@@ -2,6 +2,20 @@
 "layout": "<kind>/[<year>/]<act id>",
 "since": "2026-12-17",
 "note": "Act folders before the layout move were at the repository root, named by the act id (slug); paths maps each id to its folder: leyes/<year>/ley-N/ (year of sancion, else of publication; sin-fecha where none is recorded), decretos-de-necesidad-y-urgencia/<year>/dnu-N-YYYY/, decretos-leyes/<id>/, codigos/<id>/. Ids not listed keep their folder (constitucion, international/).",
+"place": [
+[
+"codigo-.+",
+"codigos/\\g<0>"
+],
+[
+"decreto-ley-.+",
+"decretos-leyes/\\g<0>"
+],
+[
+"dnu-\\d+-(1[6-9]\\d\\d|20[0-2]\\d)",
+"decretos-de-necesidad-y-urgencia/\\1/\\g<0>"
+]
+],
 "paths": {
 "codigo-aduanero": "codigos/codigo-aduanero",
 "codigo-civil-y-comercial": "codigos/codigo-civil-y-comercial",
