@@ -13,7 +13,7 @@ Forma parte de [lexifina/global-law](https://github.com/lexifina/global-law), un
 
 **Qué contiene ahora:** la Constitución y 526 códigos y leyes nacionales, entre ellos el Código Civil y Comercial, el Código Penal y la Ley de Contrato de Trabajo, con 1163 versiones vigentes desde 1933 hasta 2026; 7 de esas leyes fueron derogadas después, y su historia termina con una versión sin disposiciones. Otras 6 versiones, que entrarán en vigencia más adelante, están en la rama `futuro`. [`data/versions.json`](data/versions.json) enumera cada norma con el día en que entró en vigencia cada versión; [`data/laws.csv`](data/laws.csv) enumera todas las normas que el registro menciona, con sus fechas.
 
-Cada norma es una carpeta con su nombre (`ley-20744/`, `codigo-civil-y-comercial/`), con un archivo por artículo: `ley-20744/art-245.md` es el art. 245 de la Ley de Contrato de Trabajo (Ley 20.744, texto ordenado 1976). Las cuatro normas tomadas de Argentina.gob.ar son un solo archivo cada una, `texto.md`. El `README.md` de cada carpeta enumera sus disposiciones y cuándo cambió cada una.
+Cada norma es una carpeta con su nombre, dentro de una carpeta por tipo de norma y, para las leyes y los DNU, por año (`leyes/2000/ley-25326/`, `codigos/codigo-civil-y-comercial/`, `leyes/sin-fecha/ley-20744/` cuando el registro no da el año; véase [`STRUCTURE.md`](STRUCTURE.md)), con un archivo por artículo: `leyes/sin-fecha/ley-20744/art-245.md` es el art. 245 de la Ley de Contrato de Trabajo (Ley 20.744, texto ordenado 1976). Las cuatro normas tomadas de Argentina.gob.ar son un solo archivo cada una, `texto.md`. El `README.md` de cada carpeta enumera sus disposiciones y cuándo cambió cada una.
 
 El texto está en español, tal como lo publica InfoLEG (o Argentina.gob.ar), sin las notas de InfoLEG. InfoLEG conserva solo dos textos de cada norma, el texto original y el texto actualizado de hoy, por lo que las versiones intermedias se reconstruyen aplicando las instrucciones publicadas por cada norma modificatoria, en el orden de su entrada en vigencia.
 
@@ -21,9 +21,9 @@ El texto está en español, tal como lo publica InfoLEG (o Argentina.gob.ar), si
 
 | Pregunta | Comando |
 | --- | --- |
-| Todos los cambios del art. 245 de la Ley de Contrato de Trabajo | `git log -p --word-diff -- ley-20744/art-245.md` |
-| ¿Qué ley escribió cada párrafo del art. 245? | `git blame ley-20744/art-245.md` |
-| Todas las versiones de la Ley de Contrato de Trabajo, con el día en que entró en vigencia cada una | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- ley-20744 ":^ley-20744/README.md"` |
+| Todos los cambios del art. 245 de la Ley de Contrato de Trabajo | `git log --follow -p --word-diff -- leyes/sin-fecha/ley-20744/art-245.md` |
+| ¿Qué ley escribió cada párrafo del art. 245? | `git blame leyes/sin-fecha/ley-20744/art-245.md` |
+| Todas las versiones de la Ley de Contrato de Trabajo, con el día en que entró en vigencia cada una | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- leyes/sin-fecha/ley-20744 ley-20744 ":^*/README.md"` |
 | El art. 245 vigente al 1 de enero de 2023 | `python tools/en_vigor_el.py 2023-01-01 ley-20744 245` |
 
 **Fuera de git**, también alojamos este registro de forma pública y gratuita:
@@ -40,7 +40,7 @@ Ambos asistentes leen el registro a través del conector gratuito Global law (MC
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add argentina/national/acts
-python3 tools/law.py show 2026-01-01 argentina/national/acts/ley-20744/art-245.md
+python3 tools/law.py show 2026-01-01 argentina/national/acts/leyes/sin-fecha/ley-20744/art-245.md
 ```
 
 Abierto en Claude Code, Cursor, VS Code o Codex, el clon también inicia un servidor MCP local con las mismas herramientas ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

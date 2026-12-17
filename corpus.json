@@ -15,7 +15,7 @@
  "record_note": "Texts from InfoLEG (Ministerio de Justicia de la Nación).",
  "in_force_trailer": "In-force",
  "citation": {
-  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "file": "(?:(?:leyes/(?:[0-9]{4}|sin-fecha)|decretos-de-necesidad-y-urgencia/[0-9]{4}|decretos-leyes|codigos)/)?([^/]+)/art-0*([0-9]+)\\.md",
   "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
  }
 }
