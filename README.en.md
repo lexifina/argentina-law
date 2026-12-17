@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** the Constitution and 526 national codes and laws, among them the Código Civil y Comercial, the Código Penal and the Ley de Contrato de Trabajo, with 1163 versions in force from 1933 to 2026; 7 of the laws have since been repealed, and their history ends with a version that has no provisions. 6 more versions, due to take effect later, are on the `futuro` branch. [`data/versions.json`](data/versions.json) lists every act with the day each version took effect; [`data/laws.csv`](data/laws.csv) lists every norm the record names, with its dates.
 
-Each act is a folder named after it (`ley-20744/`, `codigo-civil-y-comercial/`), with one file per article: `ley-20744/art-245.md` is art. 245 of the Ley de Contrato de Trabajo (Ley 20.744, texto ordenado 1976). The four acts taken from Argentina.gob.ar are one file each, `texto.md`. Each folder's `README.md` lists its provisions and when each changed.
+Each act is a folder named after it, inside a folder for its kind of norm and, for Leyes and DNU, its year (`leyes/2000/ley-25326/`, `codigos/codigo-civil-y-comercial/`, `leyes/sin-fecha/ley-20744/` where the record gives no year; see [`STRUCTURE.md`](STRUCTURE.md)), with one file per article: `leyes/sin-fecha/ley-20744/art-245.md` is art. 245 of the Ley de Contrato de Trabajo (Ley 20.744, texto ordenado 1976). The four acts taken from Argentina.gob.ar are one file each, `texto.md`. Each folder's `README.md` lists its provisions and when each changed.
 
 The text is in Spanish, as InfoLEG (or Argentina.gob.ar) publishes it, with InfoLEG's notes left out. InfoLEG keeps only two texts of each norm, the text as enacted and today's consolidated text, so the versions in between are rebuilt by applying each amending norm's own published instructions in order of entry into force.
 
@@ -21,9 +21,9 @@ The text is in Spanish, as InfoLEG (or Argentina.gob.ar) publishes it, with Info
 
 | Question | Command |
 | --- | --- |
-| Every change to art. 245 of the Ley de Contrato de Trabajo | `git log -p --word-diff -- ley-20744/art-245.md` |
-| Which law wrote each paragraph of art. 245? | `git blame ley-20744/art-245.md` |
-| Every version of the Ley de Contrato de Trabajo, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- ley-20744 ":^ley-20744/README.md"` |
+| Every change to art. 245 of the Ley de Contrato de Trabajo | `git log --follow -p --word-diff -- leyes/sin-fecha/ley-20744/art-245.md` |
+| Which law wrote each paragraph of art. 245? | `git blame leyes/sin-fecha/ley-20744/art-245.md` |
+| Every version of the Ley de Contrato de Trabajo, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- leyes/sin-fecha/ley-20744 ley-20744 ":^*/README.md"` |
 | Art. 245 as in force on 1 January 2023 | `python tools/en_vigor_el.py 2023-01-01 ley-20744 245` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add argentina/national/acts
-python3 tools/law.py show 2026-01-01 argentina/national/acts/ley-20744/art-245.md
+python3 tools/law.py show 2026-01-01 argentina/national/acts/leyes/sin-fecha/ley-20744/art-245.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

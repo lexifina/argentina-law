@@ -16,19 +16,32 @@ import sys
 from pathlib import Path
 
 
+def folders(act: str) -> list[str]:
+    """The norm's folder now (data/paths.json: leyes/2000/ley-25326, codigos/codigo-penal, ...) and the top-level
+    folder it had before the layout move of 2026-12-17 (ley-25326, codigo-penal), which older commits hold."""
+    import json
+    out = subprocess.run(['git', 'show', 'main:data/paths.json'], capture_output=True, text=True, encoding='utf-8')
+    try:
+        now = json.loads(out.stdout).get('paths', {}).get(act) if out.returncode == 0 else None
+    except ValueError:
+        now = None
+    return [now, act] if now else [act]
+
+
 def article(act: str, unit: str) -> str:
     m = re.fullmatch(r'(\d+)(-?[a-z-]*)', unit)
     if not m:
         return unit
+    dirs = folders(act)
     files = set()
     for ref in ('main', 'futuro'):
-        out = subprocess.run(['git', 'ls-tree', '-r', '--name-only', ref, f'{act}/'], capture_output=True,
-                             text=True, encoding='utf-8')
+        out = subprocess.run(['git', 'ls-tree', '-r', '--name-only', ref, *[f'{d}/' for d in dirs]],
+                             capture_output=True, text=True, encoding='utf-8')
         files.update(out.stdout.split())
     suffix = '-' + m.group(2).lstrip('-') if m.group(2) else ''
     for width in (3, 4):
         key = f'art-{int(m.group(1)):0{width}d}{suffix}'
-        if f'{act}/{key}.md' in files:
+        if any(f'{d}/{key}.md' in files for d in dirs):
             return key
     return unit
 

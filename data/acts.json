@@ -23,7 +23,7 @@
   },
   {
    "slug": "codigo-civil-y-comercial",
-   "path": "codigo-civil-y-comercial",
+   "path": "codigos/codigo-civil-y-comercial",
    "id": "Ley 26.994",
    "eli": null,
    "title": "Código Civil y Comercial de la Nación",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "ley-25326",
-   "path": "ley-25326",
+   "path": "leyes/2000/ley-25326",
    "id": "Ley 25.326",
    "eli": null,
    "title": "Ley 25.326 de Protección de los Datos Personales",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "codigo-penal",
-   "path": "codigo-penal",
+   "path": "codigos/codigo-penal",
    "id": null,
    "eli": null,
    "title": "Código Penal de la Nación Argentina (Ley 11.179, texto ordenado 1984)",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "ley-20744",
-   "path": "ley-20744",
+   "path": "leyes/sin-fecha/ley-20744",
    "id": null,
    "eli": null,
    "title": "Ley de Contrato de Trabajo (Ley 20.744, texto ordenado 1976)",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "codigo-procesal-penal-federal",
-   "path": "codigo-procesal-penal-federal",
+   "path": "codigos/codigo-procesal-penal-federal",
    "id": null,
    "eli": null,
    "title": "Código Procesal Penal Federal (Ley 27.063, texto ordenado 2019)",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "ley-19550",
-   "path": "ley-19550",
+   "path": "leyes/sin-fecha/ley-19550",
    "id": null,
    "eli": null,
    "title": "Ley General de Sociedades (Ley 19.550, texto ordenado 1984)",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "ley-24240",
-   "path": "ley-24240",
+   "path": "leyes/1993/ley-24240",
    "id": "Ley 24.240",
    "eli": null,
    "title": "Ley 24.240 de Defensa del Consumidor",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "ley-19549",
-   "path": "ley-19549",
+   "path": "leyes/1972/ley-19549",
    "id": "Ley 19.549",
    "eli": null,
    "title": "Ley 19.549 de Procedimientos Administrativos",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "ley-26061",
-   "path": "ley-26061",
+   "path": "leyes/2005/ley-26061",
    "id": "Ley 26.061",
    "eli": null,
    "title": "Ley 26.061 de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "ley-25675",
-   "path": "ley-25675",
+   "path": "leyes/2002/ley-25675",
    "id": "Ley 25.675",
    "eli": null,
    "title": "Ley 25.675 General del Ambiente",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "ley-26485",
-   "path": "ley-26485",
+   "path": "leyes/2009/ley-26485",
    "id": "Ley 26.485",
    "eli": null,
    "title": "Ley 26.485 de Protección Integral para Prevenir, Sancionar y Erradicar la Violencia contra las Mujeres en los Ámbitos en que Desarrollen sus Relaciones Interpersonales",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "ley-24449",
-   "path": "ley-24449",
+   "path": "leyes/1994/ley-24449",
    "id": "Ley 24.449",
    "eli": null,
    "title": "Ley 24.449 de Tránsito",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "ley-23551",
-   "path": "ley-23551",
+   "path": "leyes/1988/ley-23551",
    "id": "Ley 23.551",
    "eli": null,
    "title": "Ley 23.551 de Asociaciones Sindicales",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "ley-26657",
-   "path": "ley-26657",
+   "path": "leyes/2010/ley-26657",
    "id": "Ley 26.657",
    "eli": null,
    "title": "Ley 26.657 Nacional de Salud Mental",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "ley-25164",
-   "path": "ley-25164",
+   "path": "leyes/1999/ley-25164",
    "id": "Ley 25.164",
    "eli": null,
    "title": "Ley 25.164 Marco de Regulación de Empleo Público Nacional",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "codigo-procesal-civil-y-comercial",
-   "path": "codigo-procesal-civil-y-comercial",
+   "path": "codigos/codigo-procesal-civil-y-comercial",
    "id": null,
    "eli": null,
    "title": "Código Procesal Civil y Comercial de la Nación (Ley 17.454, texto ordenado 1981)",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "codigo-procesal-penal",
-   "path": "codigo-procesal-penal",
+   "path": "codigos/codigo-procesal-penal",
    "id": null,
    "eli": null,
    "title": "Código Procesal Penal de la Nación (Ley 23.984)",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "ley-24522",
-   "path": "ley-24522",
+   "path": "leyes/sin-fecha/ley-24522",
    "id": null,
    "eli": null,
    "title": "Ley 24.522 de Concursos y Quiebras",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "codigo-aduanero",
-   "path": "codigo-aduanero",
+   "path": "codigos/codigo-aduanero",
    "id": null,
    "eli": null,
    "title": "Código Aduanero (Ley 22.415)",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "ley-24557",
-   "path": "ley-24557",
+   "path": "leyes/1995/ley-24557",
    "id": "Ley 24.557",
    "eli": null,
    "title": "Ley 24.557 sobre Riesgos del Trabajo",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "ley-24660",
-   "path": "ley-24660",
+   "path": "leyes/1996/ley-24660",
    "id": "Ley 24.660",
    "eli": null,
    "title": "Ley 24.660 de Ejecución de la Pena Privativa de la Libertad",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "ley-22362",
-   "path": "ley-22362",
+   "path": "leyes/1980/ley-22362",
    "id": "Ley 22.362",
    "eli": null,
    "title": "Ley 22.362 de Marcas y Designaciones",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "ley-23661",
-   "path": "ley-23661",
+   "path": "leyes/1988/ley-23661",
    "id": "Ley 23.661",
    "eli": null,
    "title": "Ley 23.661 del Sistema Nacional del Seguro de Salud",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "ley-17418",
-   "path": "ley-17418",
+   "path": "leyes/1967/ley-17418",
    "id": "Ley 17.418",
    "eli": null,
    "title": "Ley 17.418 de Seguros",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "ley-27275",
-   "path": "ley-27275",
+   "path": "leyes/2016/ley-27275",
    "id": "Ley 27.275",
    "eli": null,
    "title": "Ley 27.275 de Derecho de Acceso a la Información Pública",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "ley-23592",
-   "path": "ley-23592",
+   "path": "leyes/1988/ley-23592",
    "id": "Ley 23.592",
    "eli": null,
    "title": "Ley 23.592 de Actos Discriminatorios",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "ley-25520",
-   "path": "ley-25520",
+   "path": "leyes/2001/ley-25520",
    "id": "Ley 25.520",
    "eli": null,
    "title": "Ley 25.520 de Inteligencia Nacional",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "ley-25871",
-   "path": "ley-25871",
+   "path": "leyes/2003/ley-25871",
    "id": "Ley 25.871",
    "eli": null,
    "title": "Ley 25.871 de Migraciones",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "ley-23737",
-   "path": "ley-23737",
+   "path": "leyes/1989/ley-23737",
    "id": "Ley 23.737",
    "eli": null,
    "title": "Ley 23.737 de Tenencia y Tráfico de Estupefacientes",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "ley-23660",
-   "path": "ley-23660",
+   "path": "leyes/1988/ley-23660",
    "id": "Ley 23.660",
    "eli": null,
    "title": "Ley 23.660 de Obras Sociales",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "ley-24013",
-   "path": "ley-24013",
+   "path": "leyes/1991/ley-24013",
    "id": "Ley 24.013",
    "eli": null,
    "title": "Ley 24.013 Nacional de Empleo",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "ley-26522",
-   "path": "ley-26522",
+   "path": "leyes/2009/ley-26522",
    "id": "Ley 26.522",
    "eli": null,
    "title": "Ley 26.522 de Servicios de Comunicación Audiovisual",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "ley-25246",
-   "path": "ley-25246",
+   "path": "leyes/2000/ley-25246",
    "id": "Ley 25.246",
    "eli": null,
    "title": "Ley 25.246 de Encubrimiento y Lavado de Activos de Origen Delictivo",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "ley-11723",
-   "path": "ley-11723",
+   "path": "leyes/1933/ley-11723",
    "id": "Ley 11.723",
    "eli": null,
    "title": "Ley 11.723 de Propiedad Intelectual",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "ley-26831",
-   "path": "ley-26831",
+   "path": "leyes/2012/ley-26831",
    "id": "Ley 26.831",
    "eli": null,
    "title": "Ley 26.831 de Mercado de Capitales",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "ley-25188",
-   "path": "ley-25188",
+   "path": "leyes/1999/ley-25188",
    "id": "Ley 25.188",
    "eli": null,
    "title": "Ley 25.188 de Ética en el Ejercicio de la Función Pública",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "ley-25506",
-   "path": "ley-25506",
+   "path": "leyes/2001/ley-25506",
    "id": "Ley 25.506",
    "eli": null,
    "title": "Ley 25.506 de Firma Digital",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "ley-26529",
-   "path": "ley-26529",
+   "path": "leyes/2009/ley-26529",
    "id": "Ley 26.529",
    "eli": null,
    "title": "Ley 26.529 de Derechos del Paciente en su Relación con los Profesionales e Instituciones de la Salud",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "ley-26743",
-   "path": "ley-26743",
+   "path": "leyes/2012/ley-26743",
    "id": "Ley 26.743",
    "eli": null,
    "title": "Ley 26.743 de Identidad de Género",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "ley-27078",
-   "path": "ley-27078",
+   "path": "leyes/2014/ley-27078",
    "id": "Ley 27.078",
    "eli": null,
    "title": "Ley 27.078 Argentina Digital (Tecnologías de la Información y las Comunicaciones)",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "ley-26206",
-   "path": "ley-26206",
+   "path": "leyes/2006/ley-26206",
    "id": "Ley 26.206",
    "eli": null,
    "title": "Ley 26.206 de Educación Nacional",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "ley-26364",
-   "path": "ley-26364",
+   "path": "leyes/2008/ley-26364",
    "id": "Ley 26.364",
    "eli": null,
    "title": "Ley 26.364 de Prevención y Sanción de la Trata de Personas y Asistencia a sus Víctimas",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "ley-27401",
-   "path": "ley-27401",
+   "path": "leyes/2017/ley-27401",
    "id": "Ley 27.401",
    "eli": null,
    "title": "Ley 27.401 de Responsabilidad Penal de las Personas Jurídicas",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "ley-27442",
-   "path": "ley-27442",
+   "path": "leyes/2018/ley-27442",
    "id": "Ley 27.442",
    "eli": null,
    "title": "Ley 27.442 de Defensa de la Competencia",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "ley-24521",
-   "path": "ley-24521",
+   "path": "leyes/1995/ley-24521",
    "id": "Ley 24.521",
    "eli": null,
    "title": "Ley 24.521 de Educación Superior",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "ley-24083",
-   "path": "ley-24083",
+   "path": "leyes/1992/ley-24083",
    "id": "Ley 24.083",
    "eli": null,
    "title": "Ley 24.083 de Fondos Comunes de Inversión",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "ley-23576",
-   "path": "ley-23576",
+   "path": "leyes/1988/ley-23576",
    "id": "Ley 23.576",
    "eli": null,
    "title": "Ley 23.576 de Obligaciones Negociables",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "ley-26639",
-   "path": "ley-26639",
+   "path": "leyes/2010/ley-26639",
    "id": "Ley 26.639",
    "eli": null,
    "title": "Ley 26.639 de Presupuestos Mínimos para la Preservación de los Glaciares y del Ambiente Periglacial",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "ley-24051",
-   "path": "ley-24051",
+   "path": "leyes/1991/ley-24051",
    "id": "Ley 24.051",
    "eli": null,
    "title": "Ley 24.051 de Residuos Peligrosos",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "ley-27349",
-   "path": "ley-27349",
+   "path": "leyes/2017/ley-27349",
    "id": "Ley 27.349",
    "eli": null,
    "title": "Ley 27.349 de Apoyo al Capital Emprendedor",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "ley-27610",
-   "path": "ley-27610",
+   "path": "leyes/2020/ley-27610",
    "id": "Ley 27.610",
    "eli": null,
    "title": "Ley 27.610 de Acceso a la Interrupción Voluntaria del Embarazo",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "ley-24156",
-   "path": "ley-24156",
+   "path": "leyes/1992/ley-24156",
    "id": "Ley 24.156",
    "eli": null,
    "title": "Ley 24.156 de Administración Financiera y de los Sistemas de Control del Sector Público Nacional",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "ley-26215",
-   "path": "ley-26215",
+   "path": "leyes/2006/ley-26215",
    "id": "Ley 26.215",
    "eli": null,
    "title": "Ley 26.215 de Financiamiento de los Partidos Políticos",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "ley-27148",
-   "path": "ley-27148",
+   "path": "leyes/2015/ley-27148",
    "id": "Ley 27.148",
    "eli": null,
    "title": "Ley 27.148 Orgánica del Ministerio Público Fiscal",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "ley-27149",
-   "path": "ley-27149",
+   "path": "leyes/2015/ley-27149",
    "id": "Ley 27.149",
    "eli": null,
    "title": "Ley 27.149 Orgánica del Ministerio Público de la Defensa",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "ley-24937",
-   "path": "ley-24937",
+   "path": "leyes/1997/ley-24937",
    "id": "Ley 24.937",
    "eli": null,
    "title": "Ley 24.937 del Consejo de la Magistratura",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "ley-26727",
-   "path": "ley-26727",
+   "path": "leyes/2011/ley-26727",
    "id": "Ley 26.727",
    "eli": null,
    "title": "Ley 26.727 de Régimen de Trabajo Agrario",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "ley-26844",
-   "path": "ley-26844",
+   "path": "leyes/2013/ley-26844",
    "id": "Ley 26.844",
    "eli": null,
    "title": "Ley 26.844 de Régimen Especial de Contrato de Trabajo para el Personal de Casas Particulares",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "ley-26122",
-   "path": "ley-26122",
+   "path": "leyes/2006/ley-26122",
    "id": "Ley 26.122",
    "eli": null,
    "title": "Ley 26.122 de Régimen Legal de los Decretos de Necesidad y Urgencia, de Delegación Legislativa y de Promulgación Parcial de Leyes",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "ley-26150",
-   "path": "ley-26150",
+   "path": "leyes/2006/ley-26150",
    "id": "Ley 26.150",
    "eli": null,
    "title": "Ley 26.150 de Educación Sexual Integral",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "ley-25673",
-   "path": "ley-25673",
+   "path": "leyes/2002/ley-25673",
    "id": "Ley 25.673",
    "eli": null,
    "title": "Ley 25.673 de Salud Sexual y Procreación Responsable",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "ley-27350",
-   "path": "ley-27350",
+   "path": "leyes/2017/ley-27350",
    "id": "Ley 27.350",
    "eli": null,
    "title": "Ley 27.350 de Investigación Médica y Científica del Uso Medicinal de la Planta de Cannabis y sus Derivados",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "ley-27506",
-   "path": "ley-27506",
+   "path": "leyes/2019/ley-27506",
    "id": "Ley 27.506",
    "eli": null,
    "title": "Ley 27.506 de Régimen de Promoción de la Economía del Conocimiento",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "ley-26331",
-   "path": "ley-26331",
+   "path": "leyes/2007/ley-26331",
    "id": "Ley 26.331",
    "eli": null,
    "title": "Ley 26.331 de Presupuestos Mínimos de Protección Ambiental de los Bosques Nativos",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "ley-27555",
-   "path": "ley-27555",
+   "path": "leyes/2020/ley-27555",
    "id": "Ley 27.555",
    "eli": null,
    "title": "Ley 27.555 de Régimen Legal del Contrato de Teletrabajo",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "ley-26165",
-   "path": "ley-26165",
+   "path": "leyes/2006/ley-26165",
    "id": "Ley 26.165",
    "eli": null,
    "title": "Ley 26.165 General de Reconocimiento y Protección al Refugiado",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "ley-25917",
-   "path": "ley-25917",
+   "path": "leyes/2004/ley-25917",
    "id": "Ley 25.917",
    "eli": null,
    "title": "Ley 25.917 de Régimen Federal de Responsabilidad Fiscal",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "ley-23298",
-   "path": "ley-23298",
+   "path": "leyes/1985/ley-23298",
    "id": "Ley 23.298",
    "eli": null,
    "title": "Ley 23.298 Orgánica de los Partidos Políticos",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "ley-26571",
-   "path": "ley-26571",
+   "path": "leyes/2009/ley-26571",
    "id": "Ley 26.571",
    "eli": null,
    "title": "Ley 26.571 de Democratización de la Representación Política, la Transparencia y la Equidad Electoral",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "ley-19945",
-   "path": "ley-19945",
+   "path": "leyes/sin-fecha/ley-19945",
    "id": null,
    "eli": null,
    "title": "Código Electoral Nacional (Ley 19.945, texto ordenado 1983)",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "ley-20091",
-   "path": "ley-20091",
+   "path": "leyes/1973/ley-20091",
    "id": "Ley 20.091",
    "eli": null,
    "title": "Ley 20.091 de Entidades de Seguros y su Control",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "ley-25065",
-   "path": "ley-25065",
+   "path": "leyes/1998/ley-25065",
    "id": "Ley 25.065",
    "eli": null,
    "title": "Ley 25.065 de Tarjetas de Crédito",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "ley-25877",
-   "path": "ley-25877",
+   "path": "leyes/2004/ley-25877",
    "id": "Ley 25.877",
    "eli": null,
    "title": "Ley 25.877 de Ordenamiento del Régimen Laboral",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "ley-23546",
-   "path": "ley-23546",
+   "path": "leyes/1987/ley-23546",
    "id": "Ley 23.546",
    "eli": null,
    "title": "Ley 23.546 de Procedimiento para la Negociación Colectiva",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "ley-26773",
-   "path": "ley-26773",
+   "path": "leyes/2012/ley-26773",
    "id": "Ley 26.773",
    "eli": null,
    "title": "Ley 26.773 de Ordenamiento de la Reparación de los Daños derivados de los Accidentes de Trabajo y Enfermedades Profesionales",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "ley-23098",
-   "path": "ley-23098",
+   "path": "leyes/1984/ley-23098",
    "id": "Ley 23.098",
    "eli": null,
    "title": "Ley 23.098 de Procedimiento de Hábeas Corpus",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "ley-24059",
-   "path": "ley-24059",
+   "path": "leyes/1991/ley-24059",
    "id": "Ley 24.059",
    "eli": null,
    "title": "Ley 24.059 de Seguridad Interior",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "ley-25831",
-   "path": "ley-25831",
+   "path": "leyes/2003/ley-25831",
    "id": "Ley 25.831",
    "eli": null,
    "title": "Ley 25.831 de Régimen de Libre Acceso a la Información Pública Ambiental",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "ley-25612",
-   "path": "ley-25612",
+   "path": "leyes/2002/ley-25612",
    "id": "Ley 25.612",
    "eli": null,
    "title": "Ley 25.612 de Gestión Integral de Residuos Industriales y de Actividades de Servicios",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "ley-25916",
-   "path": "ley-25916",
+   "path": "leyes/2004/ley-25916",
    "id": "Ley 25.916",
    "eli": null,
    "title": "Ley 25.916 de Gestión de Residuos Domiciliarios",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "ley-22351",
-   "path": "ley-22351",
+   "path": "leyes/1980/ley-22351",
    "id": "Ley 22.351",
    "eli": null,
    "title": "Ley 22.351 de Parques Nacionales, Monumentos Naturales y Reservas Nacionales",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "ley-24196",
-   "path": "ley-24196",
+   "path": "leyes/1993/ley-24196",
    "id": "Ley 24.196",
    "eli": null,
    "title": "Ley 24.196 de Inversiones Mineras",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "ley-26005",
-   "path": "ley-26005",
+   "path": "leyes/2004/ley-26005",
    "id": "Ley 26.005",
    "eli": null,
    "title": "Ley 26.005 de Consorcios de Cooperación",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "ley-23947",
-   "path": "ley-23947",
+   "path": "leyes/1991/ley-23947",
    "id": "Ley 23.947",
    "eli": null,
    "title": "Ley 23.947 del Estatuto del Peluquero",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "ley-26427",
-   "path": "ley-26427",
+   "path": "leyes/2008/ley-26427",
    "id": "Ley 26.427",
    "eli": null,
    "title": "Ley 26.427 del Sistema de Pasantías Educativas",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "ley-25674",
-   "path": "ley-25674",
+   "path": "leyes/2002/ley-25674",
    "id": "Ley 25.674",
    "eli": null,
    "title": "Ley 25.674 de Participación Femenina en las Unidades de Negociación Colectiva y en los Cargos Sindicales",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "ley-24741",
-   "path": "ley-24741",
+   "path": "leyes/1996/ley-24741",
    "id": "Ley 24.741",
    "eli": null,
    "title": "Ley 24.741 de Obras Sociales Universitarias",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "ley-27348",
-   "path": "ley-27348",
+   "path": "leyes/2017/ley-27348",
    "id": "Ley 27.348",
    "eli": null,
    "title": "Ley 27.348 Complementaria de la Ley sobre Riesgos del Trabajo",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "ley-26589",
-   "path": "ley-26589",
+   "path": "leyes/2010/ley-26589",
    "id": "Ley 26.589",
    "eli": null,
    "title": "Ley 26.589 de Mediación y Conciliación",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "ley-24467",
-   "path": "ley-24467",
+   "path": "leyes/1995/ley-24467",
    "id": "Ley 24.467",
    "eli": null,
    "title": "Ley 24.467 de la Pequeña y Mediana Empresa",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "ley-14250",
-   "path": "ley-14250",
+   "path": "leyes/sin-fecha/ley-14250",
    "id": null,
    "eli": null,
    "title": "Ley 14.250 de Convenciones Colectivas de Trabajo (texto ordenado 2004)",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "ley-18345",
-   "path": "ley-18345",
+   "path": "leyes/sin-fecha/ley-18345",
    "id": null,
    "eli": null,
    "title": "Ley 18.345 de Organización y Procedimiento de la Justicia Nacional del Trabajo (texto ordenado 1998)",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "ley-26682",
-   "path": "ley-26682",
+   "path": "leyes/2011/ley-26682",
    "id": "Ley 26.682",
    "eli": null,
    "title": "Ley 26.682 Marco Regulatorio de la Medicina Prepaga",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "ley-24901",
-   "path": "ley-24901",
+   "path": "leyes/1997/ley-24901",
    "id": "Ley 24.901",
    "eli": null,
    "title": "Ley 24.901 del Sistema de Prestaciones Básicas en Habilitación y Rehabilitación Integral a favor de las Personas con Discapacidad",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "ley-26413",
-   "path": "ley-26413",
+   "path": "leyes/2008/ley-26413",
    "id": "Ley 26.413",
    "eli": null,
    "title": "Ley 26.413 del Registro del Estado Civil y Capacidad de las Personas",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "ley-23302",
-   "path": "ley-23302",
+   "path": "leyes/1985/ley-23302",
    "id": "Ley 23.302",
    "eli": null,
    "title": "Ley 23.302 sobre Política Indígena y Apoyo a las Comunidades Aborígenes",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "ley-26130",
-   "path": "ley-26130",
+   "path": "leyes/2006/ley-26130",
    "id": "Ley 26.130",
    "eli": null,
    "title": "Ley 26.130 de Régimen para las Intervenciones de Contracepción Quirúrgica",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "ley-26588",
-   "path": "ley-26588",
+   "path": "leyes/2009/ley-26588",
    "id": "Ley 26.588",
    "eli": null,
    "title": "Ley 26.588 de Enfermedad Celíaca",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "ley-20337",
-   "path": "ley-20337",
+   "path": "leyes/1973/ley-20337",
    "id": "Ley 20.337",
    "eli": null,
    "title": "Ley 20.337 de Cooperativas",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "ley-20321",
-   "path": "ley-20321",
+   "path": "leyes/1973/ley-20321",
    "id": "Ley 20.321",
    "eli": null,
    "title": "Ley 20.321 Orgánica para las Asociaciones Mutuales",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "ley-26190",
-   "path": "ley-26190",
+   "path": "leyes/2006/ley-26190",
    "id": "Ley 26.190",
    "eli": null,
    "title": "Ley 26.190 de Régimen de Fomento Nacional para el Uso de Fuentes Renovables de Energía destinada a la Producción de Energía Eléctrica",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "ley-20429",
-   "path": "ley-20429",
+   "path": "leyes/1973/ley-20429",
    "id": "Ley 20.429",
    "eli": null,
    "title": "Ley 20.429 Nacional de Armas y Explosivos",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "ley-24452",
-   "path": "ley-24452",
+   "path": "leyes/1995/ley-24452",
    "id": "Ley 24.452",
    "eli": null,
    "title": "Ley 24.452 de Cheques (Anexo I)",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "ley-16986",
-   "path": "ley-16986",
+   "path": "leyes/1966/ley-16986",
    "id": "Ley 16.986",
    "eli": null,
    "title": "Ley 16.986 de Acción de Amparo",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "ley-26854",
-   "path": "ley-26854",
+   "path": "leyes/2013/ley-26854",
    "id": "Ley 26.854",
    "eli": null,
    "title": "Ley 26.854 de Medidas Cautelares en las causas en las que es parte o interviene el Estado nacional",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "ley-21499",
-   "path": "ley-21499",
+   "path": "leyes/1977/ley-21499",
    "id": "Ley 21.499",
    "eli": null,
    "title": "Ley 21.499 de Expropiaciones",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "ley-19552",
-   "path": "ley-19552",
+   "path": "leyes/1972/ley-19552",
    "id": "Ley 19.552",
    "eli": null,
    "title": "Ley 19.552 de Servidumbre Administrativa de Electroducto",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "ley-24515",
-   "path": "ley-24515",
+   "path": "leyes/1995/ley-24515",
    "id": "Ley 24.515",
    "eli": null,
    "title": "Ley 24.515 del Instituto Nacional contra la Discriminación, la Xenofobia y el Racismo",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "ley-20680",
-   "path": "ley-20680",
+   "path": "leyes/1974/ley-20680",
    "id": "Ley 20.680",
    "eli": null,
    "title": "Ley 20.680 de Abastecimiento",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "ley-24946",
-   "path": "ley-24946",
+   "path": "leyes/1998/ley-24946",
    "id": "Ley 24.946",
    "eli": null,
    "title": "Ley 24.946 Orgánica del Ministerio Público",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "ley-24284",
-   "path": "ley-24284",
+   "path": "leyes/1993/ley-24284",
    "id": "Ley 24.284",
    "eli": null,
    "title": "Ley 24.284 de la Defensoría del Pueblo de la Nación",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "ley-23928",
-   "path": "ley-23928",
+   "path": "leyes/1991/ley-23928",
    "id": "Ley 23.928",
    "eli": null,
    "title": "Ley 23.928 de Convertibilidad",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "ley-26737",
-   "path": "ley-26737",
+   "path": "leyes/2011/ley-26737",
    "id": "Ley 26.737",
    "eli": null,
    "title": "Ley 26.737 de Protección al Dominio Nacional sobre la Propiedad, Posesión o Tenencia de las Tierras Rurales",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "ley-26993",
-   "path": "ley-26993",
+   "path": "leyes/2014/ley-26993",
    "id": "Ley 26.993",
    "eli": null,
    "title": "Ley 26.993 del Sistema de Resolución de Conflictos en las Relaciones de Consumo",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "ley-25156",
-   "path": "ley-25156",
+   "path": "leyes/1999/ley-25156",
    "id": "Ley 25.156",
    "eli": null,
    "title": "Ley 25.156 de Defensa de la Competencia",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "ley-24769",
-   "path": "ley-24769",
+   "path": "leyes/1996/ley-24769",
    "id": "Ley 24.769",
    "eli": null,
    "title": "Ley 24.769 Penal Tributaria",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "ley-22802",
-   "path": "ley-22802",
+   "path": "leyes/1983/ley-22802",
    "id": "Ley 22.802",
    "eli": null,
    "title": "Ley 22.802 de Lealtad Comercial",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "regimen-penal-tributario",
-   "path": "regimen-penal-tributario",
+   "path": "leyes/2017/regimen-penal-tributario",
    "id": "Ley 27.430",
    "eli": null,
    "title": "Régimen Penal Tributario (Ley 27.430, art. 279)",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "ley-25561",
-   "path": "ley-25561",
+   "path": "leyes/2002/ley-25561",
    "id": "Ley 25.561",
    "eli": null,
    "title": "Ley 25.561 de Emergencia Pública y de Reforma del Régimen Cambiario",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "ley-26160",
-   "path": "ley-26160",
+   "path": "leyes/2006/ley-26160",
    "id": "Ley 26.160",
    "eli": null,
    "title": "Ley 26.160 de Emergencia en materia de Posesión y Propiedad de las Tierras de las Comunidades Indígenas",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "ley-19587",
-   "path": "ley-19587",
+   "path": "leyes/1972/ley-19587",
    "id": "Ley 19.587",
    "eli": null,
    "title": "Ley 19.587 de Higiene y Seguridad en el Trabajo",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "ley-26951",
-   "path": "ley-26951",
+   "path": "leyes/2014/ley-26951",
    "id": "Ley 26.951",
    "eli": null,
    "title": "Ley 26.951 del Registro Nacional \"No Llame\"",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "ley-27499",
-   "path": "ley-27499",
+   "path": "leyes/2018/ley-27499",
    "id": "Ley 27.499",
    "eli": null,
    "title": "Ley 27.499 Micaela de Capacitación Obligatoria en Género",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "ley-27636",
-   "path": "ley-27636",
+   "path": "leyes/2021/ley-27636",
    "id": "Ley 27.636",
    "eli": null,
    "title": "Ley 27.636 de Promoción del Acceso al Empleo Formal para Personas Travestis, Transexuales y Transgénero \"Diana Sacayán - Lohana Berkins\"",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "ley-26425",
-   "path": "ley-26425",
+   "path": "leyes/2008/ley-26425",
    "id": "Ley 26.425",
    "eli": null,
    "title": "Ley 26.425 del Sistema Integrado Previsional Argentino",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "ley-26509",
-   "path": "ley-26509",
+   "path": "leyes/2009/ley-26509",
    "id": "Ley 26.509",
    "eli": null,
    "title": "Ley 26.509 del Sistema Nacional para la Prevención y Mitigación de Emergencias y Desastres Agropecuarios",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "ley-25551",
-   "path": "ley-25551",
+   "path": "leyes/2001/ley-25551",
    "id": "Ley 25.551",
    "eli": null,
    "title": "Ley 25.551 de Compre Trabajo Argentino",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "ley-24144",
-   "path": "ley-24144",
+   "path": "leyes/1992/ley-24144",
    "id": "Ley 24.144",
    "eli": null,
    "title": "Carta Orgánica del Banco Central de la República Argentina (Ley 24.144, art. 1)",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "ley-26862",
-   "path": "ley-26862",
+   "path": "leyes/2013/ley-26862",
    "id": "Ley 26.862",
    "eli": null,
    "title": "Ley 26.862 de Acceso Integral a los Procedimientos y Técnicas Médico-Asistenciales de Reproducción Médicamente Asistida",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "ley-26687",
-   "path": "ley-26687",
+   "path": "leyes/2011/ley-26687",
    "id": "Ley 26.687",
    "eli": null,
    "title": "Ley 26.687 de Regulación de la Publicidad, Promoción y Consumo de los Productos Elaborados con Tabaco",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "ley-24788",
-   "path": "ley-24788",
+   "path": "leyes/1997/ley-24788",
    "id": "Ley 24.788",
    "eli": null,
    "title": "Ley 24.788 Nacional de Lucha contra el Alcoholismo",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "ley-25929",
-   "path": "ley-25929",
+   "path": "leyes/2004/ley-25929",
    "id": "Ley 25.929",
    "eli": null,
    "title": "Ley 25.929 de Derechos de Padres e Hijos durante el Proceso de Nacimiento",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "ley-26396",
-   "path": "ley-26396",
+   "path": "leyes/2008/ley-26396",
    "id": "Ley 26.396",
    "eli": null,
    "title": "Ley 26.396 de Prevención y Control de los Trastornos Alimentarios",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "ley-27642",
-   "path": "ley-27642",
+   "path": "leyes/2021/ley-27642",
    "id": "Ley 27.642",
    "eli": null,
    "title": "Ley 27.642 de Promoción de la Alimentación Saludable",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "ley-13064",
-   "path": "ley-13064",
+   "path": "leyes/sin-fecha/ley-13064",
    "id": null,
    "eli": null,
    "title": "Ley 13.064 de Obras Públicas",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "ley-17671",
-   "path": "ley-17671",
+   "path": "leyes/sin-fecha/ley-17671",
    "id": null,
    "eli": null,
    "title": "Ley 17.671 de Identificación, Registro y Clasificación del Potencial Humano Nacional",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "ley-22431",
-   "path": "ley-22431",
+   "path": "leyes/sin-fecha/ley-22431",
    "id": null,
    "eli": null,
    "title": "Ley 22.431 del Sistema de Protección Integral de las Personas con Discapacidad",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "ley-27351",
-   "path": "ley-27351",
+   "path": "leyes/sin-fecha/ley-27351",
    "id": null,
    "eli": null,
    "title": "Ley 27.351 de Electrodependientes por Cuestiones de Salud",
@@ -2921,7 +2921,7 @@
   },
   {
    "slug": "ley-27033",
-   "path": "ley-27033",
+   "path": "leyes/2014/ley-27033",
    "id": "Ley 27.033",
    "eli": null,
    "title": "Ley 27.033: PROTOCOLO SOBRE EL COMERCIO DE SERVICIOS - APRUEBASE",
@@ -2942,7 +2942,7 @@
   },
   {
    "slug": "ley-27032",
-   "path": "ley-27032",
+   "path": "leyes/2014/ley-27032",
    "id": "Ley 27.032",
    "eli": null,
    "title": "Ley 27.032: ACUERDO MARCO SOBRE COOPERACION TECNICA - APRUEBASE",
@@ -2963,7 +2963,7 @@
   },
   {
    "slug": "ley-27036",
-   "path": "ley-27036",
+   "path": "leyes/2014/ley-27036",
    "id": "Ley 27.036",
    "eli": null,
    "title": "Ley 27.036: ACUERDO COMERCIAL - APRUEBASE",
@@ -2984,7 +2984,7 @@
   },
   {
    "slug": "ley-27038",
-   "path": "ley-27038",
+   "path": "leyes/2014/ley-27038",
    "id": "Ley 27.038",
    "eli": null,
    "title": "Ley 27.038: CIUDAD DE PICO TRUNCADO - CAPITAL NACIONAL DEL HIDROGENO",
@@ -3005,7 +3005,7 @@
   },
   {
    "slug": "ley-27035",
-   "path": "ley-27035",
+   "path": "leyes/2014/ley-27035",
    "id": "Ley 27.035",
    "eli": null,
    "title": "Ley 27.035: PROTOCOLO RELATIVO A LA COMISION INTERNACIONAL DE ESTADO CIVIL - APROBACION",
@@ -3026,7 +3026,7 @@
   },
   {
    "slug": "ley-27030",
-   "path": "ley-27030",
+   "path": "leyes/2014/ley-27030",
    "id": "Ley 27.030",
    "eli": null,
    "title": "Ley 27.030: ACUERDO DE COOPERACION TECNICA - APROBACION",
@@ -3047,7 +3047,7 @@
   },
   {
    "slug": "ley-27028",
-   "path": "ley-27028",
+   "path": "leyes/2014/ley-27028",
    "id": "Ley 27.028",
    "eli": null,
    "title": "Ley 27.028: COOPERACION EN MATERIA DE TELECOMUNICACIONES, SERVICIOS POSTALES Y SEGURIDAD INFORMACION Y REDES",
@@ -3068,7 +3068,7 @@
   },
   {
    "slug": "ley-27029",
-   "path": "ley-27029",
+   "path": "leyes/2014/ley-27029",
    "id": "Ley 27.029",
    "eli": null,
    "title": "Ley 27.029: ACUERDO DE COOPERACION TECNICA - APROBACION",
@@ -3089,7 +3089,7 @@
   },
   {
    "slug": "ley-27079",
-   "path": "ley-27079",
+   "path": "leyes/2014/ley-27079",
    "id": "Ley 27.079",
    "eli": null,
    "title": "Ley 27.079: MODIFICACION",
@@ -3110,7 +3110,7 @@
   },
   {
    "slug": "ley-27027",
-   "path": "ley-27027",
+   "path": "leyes/2014/ley-27027",
    "id": "Ley 27.027",
    "eli": null,
    "title": "Ley 27.027: PROTOCOLO DE MONTEVIDEO SOBRE COMPROMISO CON LA DEMOCRACIA EN EL MERCOSUR - APROBACION",
@@ -3131,7 +3131,7 @@
   },
   {
    "slug": "ley-27026",
-   "path": "ley-27026",
+   "path": "leyes/2014/ley-27026",
    "id": "Ley 27.026",
    "eli": null,
    "title": "Ley 27.026: INSTRUMENTOS DE ENMIENDA - APRUEBANSE",
@@ -3152,7 +3152,7 @@
   },
   {
    "slug": "ley-27025",
-   "path": "ley-27025",
+   "path": "leyes/2014/ley-27025",
    "id": "Ley 27.025",
    "eli": null,
    "title": "Ley 27.025: CONSTITUCION DE LA UNION POSTAL DE LAS AMERICAS, ESPAÑA Y PORTUGAL",
@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "ley-27020",
-   "path": "ley-27020",
+   "path": "leyes/2014/ley-27020",
    "id": "Ley 27.020",
    "eli": null,
    "title": "Ley 27.020: ACUERDO DE COOPERACION EN MATERIA DE BECAS DE ESTUDIO - APRUEBASE",
@@ -3194,7 +3194,7 @@
   },
   {
    "slug": "ley-27019",
-   "path": "ley-27019",
+   "path": "leyes/2014/ley-27019",
    "id": "Ley 27.019",
    "eli": null,
    "title": "Ley 27.019: CONVENIO DE RECONOCIMIENTO DE TITULOS Y CERTIFICADOS DE ESTUDIOS",
@@ -3215,7 +3215,7 @@
   },
   {
    "slug": "ley-27021",
-   "path": "ley-27021",
+   "path": "leyes/2014/ley-27021",
    "id": "Ley 27.021",
    "eli": null,
    "title": "Ley 27.021: TRATADO DE EXTRADICION - APRUEBASE",
@@ -3236,7 +3236,7 @@
   },
   {
    "slug": "ley-27010",
-   "path": "ley-27010",
+   "path": "leyes/2014/ley-27010",
    "id": "Ley 27.010",
    "eli": null,
    "title": "Ley 27.010: DOBLE IMPOSICION EN MATERIA DE IMPUESTOS ENTRE ARGENTINA Y SUIZA",
@@ -3257,7 +3257,7 @@
   },
   {
    "slug": "ley-27012",
-   "path": "ley-27012",
+   "path": "leyes/2014/ley-27012",
    "id": "Ley 27.012",
    "eli": null,
    "title": "Ley 27.012: SANIDAD ANIMAL",
@@ -3278,7 +3278,7 @@
   },
   {
    "slug": "ley-27013",
-   "path": "ley-27013",
+   "path": "leyes/2014/ley-27013",
    "id": "Ley 27.013",
    "eli": null,
    "title": "Ley 27.013: EDIFICIO AUDITORIA GENERAL DE LA NACION - PRESIDENTE DR. RAUL RICARDO ALFONSIN",
@@ -3299,7 +3299,7 @@
   },
   {
    "slug": "ley-27006",
-   "path": "ley-27006",
+   "path": "leyes/2014/ley-27006",
    "id": "Ley 27.006",
    "eli": null,
    "title": "Ley 27.006: ESCUELA NORMAL SUPERIOR JUSTO JOSE DE URQUIZA",
@@ -3320,7 +3320,7 @@
   },
   {
    "slug": "ley-27005",
-   "path": "ley-27005",
+   "path": "leyes/2014/ley-27005",
    "id": "Ley 27.005",
    "eli": null,
    "title": "Ley 27.005: PROTOCOLO FACULTATIVO DE LA CONVENCION SOBRE LOS DERECHOS DEL NIÑO - APROBACION",
@@ -3341,7 +3341,7 @@
   },
   {
    "slug": "ley-27004",
-   "path": "ley-27004",
+   "path": "leyes/2014/ley-27004",
    "id": "Ley 27.004",
    "eli": null,
    "title": "Ley 27.004: PUENTE 'CARLOS ALBERTO DAVIT'",
@@ -3362,7 +3362,7 @@
   },
   {
    "slug": "ley-27000",
-   "path": "ley-27000",
+   "path": "leyes/2014/ley-27000",
    "id": "Ley 27.000",
    "eli": null,
    "title": "Ley 27.000: ACUERDO DE SEDE - APROBACION",
@@ -3383,7 +3383,7 @@
   },
   {
    "slug": "ley-26997",
-   "path": "ley-26997",
+   "path": "leyes/2014/ley-26997",
    "id": "Ley 26.997",
    "eli": null,
    "title": "Ley 26.997: UNIVERSIDAD NACIONAL DE LAS ARTES",
@@ -3404,7 +3404,7 @@
   },
   {
    "slug": "ley-26999",
-   "path": "ley-26999",
+   "path": "leyes/2014/ley-26999",
    "id": "Ley 26.999",
    "eli": null,
    "title": "Ley 26.999: CONVENIO DE RECONOCIMIENTO MUTUO DE TITULOS, DIPLOMAS Y GRADOS ACADEMICOS ENTRE ARGENTINA Y ECUADOR",
@@ -3425,7 +3425,7 @@
   },
   {
    "slug": "ley-27002",
-   "path": "ley-27002",
+   "path": "leyes/2014/ley-27002",
    "id": "Ley 27.002",
    "eli": null,
    "title": "Ley 27.002: DIA NACIONAL DE LA JUVENTUD",
@@ -3446,7 +3446,7 @@
   },
   {
    "slug": "ley-27003",
-   "path": "ley-27003",
+   "path": "leyes/2014/ley-27003",
    "id": "Ley 27.003",
    "eli": null,
    "title": "Ley 27.003: CONVENIO DE RECONOCIMIENTO MUTUO DE TITULOS DE EDUCACION SUPERIOR ENTRE ARGENTINA Y UCRANIA",
@@ -3467,7 +3467,7 @@
   },
   {
    "slug": "ley-26989",
-   "path": "ley-26989",
+   "path": "leyes/2014/ley-26989",
    "id": "Ley 26.989",
    "eli": null,
    "title": "Ley 26.989: SISTEMA BRAILLE - INSTRUCTIVO DE SEGURIDAD - IMPLEMENTACION",
@@ -3488,7 +3488,7 @@
   },
   {
    "slug": "ley-26990",
-   "path": "ley-26990",
+   "path": "leyes/2014/ley-26990",
    "id": "Ley 26.990",
    "eli": null,
    "title": "Ley 26.990: DIA NACIONAL DE LA MEMORIA EN EL DEPORTE",
@@ -3509,7 +3509,7 @@
   },
   {
    "slug": "ley-26986",
-   "path": "ley-26986",
+   "path": "leyes/2014/ley-26986",
    "id": "Ley 26.986",
    "eli": null,
    "title": "Ley 26.986: AUMENTO DE LOS RECURSOS DE CAPITAL Y MODIFICACIONES AL CONVENIO CONSTITUTIVO - APROBACION",
@@ -3530,7 +3530,7 @@
   },
   {
    "slug": "ley-26980",
-   "path": "ley-26980",
+   "path": "leyes/2014/ley-26980",
    "id": "Ley 26.980",
    "eli": null,
    "title": "Ley 26.980: CONVENCION INTERAMERICANA PARA EL CUMPLIMIENTO DE CONDENAS PENALES EN EL EXTRANJERO - APROBACION",
@@ -3551,7 +3551,7 @@
   },
   {
    "slug": "ley-26977",
-   "path": "ley-26977",
+   "path": "leyes/2014/ley-26977",
    "id": "Ley 26.977",
    "eli": null,
    "title": "Ley 26.977: CONVENIO PARA EL CUMPLIMIENTO DE CONDENAS PENALES - APROBACION",
@@ -3572,7 +3572,7 @@
   },
   {
    "slug": "ley-26972",
-   "path": "ley-26972",
+   "path": "leyes/2014/ley-26972",
    "id": "Ley 26.972",
    "eli": null,
    "title": "Ley 26.972: TRATADO DE EXTRADICION - APROBACION",
@@ -3593,7 +3593,7 @@
   },
   {
    "slug": "ley-26973",
-   "path": "ley-26973",
+   "path": "leyes/2014/ley-26973",
    "id": "Ley 26.973",
    "eli": null,
    "title": "Ley 26.973: ACUERDO COMPLEMENTARIO AL ACUERDO DE ASISTENCIA JURIDICA MUTUA EN ASUNTOS PENALES",
@@ -3614,7 +3614,7 @@
   },
   {
    "slug": "ley-26965",
-   "path": "ley-26965",
+   "path": "leyes/2014/ley-26965",
    "id": "Ley 26.965",
    "eli": null,
    "title": "Ley 26.965: FRAY MAMERTO ESQUIU - RECONOCIMIENTO",
@@ -3635,7 +3635,7 @@
   },
   {
    "slug": "ley-26966",
-   "path": "ley-26966",
+   "path": "leyes/2014/ley-26966",
    "id": "Ley 26.966",
    "eli": null,
    "title": "Ley 26.966: CREACION DEL CENTRO DE INVESTIGACION Y EXTENSION FORESTAL ANDINO PATAGONICO",
@@ -3656,7 +3656,7 @@
   },
   {
    "slug": "ley-26969",
-   "path": "ley-26969",
+   "path": "leyes/2014/ley-26969",
    "id": "Ley 26.969",
    "eli": null,
    "title": "Ley 26.969: COOPERACION EN LOS USOS PACIFICOS DE LA ENERGIA NUCLEAR",
@@ -3677,7 +3677,7 @@
   },
   {
    "slug": "ley-26948",
-   "path": "ley-26948",
+   "path": "leyes/2014/ley-26948",
    "id": "Ley 26.948",
    "eli": null,
    "title": "Ley 26.948: CONVENIO DE SEGURIDAD SOCIAL - APROBACION",
@@ -3698,7 +3698,7 @@
   },
   {
    "slug": "ley-26946",
-   "path": "ley-26946",
+   "path": "leyes/2014/ley-26946",
    "id": "Ley 26.946",
    "eli": null,
    "title": "Ley 26.946: DIA DEL DIRECTOR/A AUDIOVISUAL",
@@ -3719,7 +3719,7 @@
   },
   {
    "slug": "ley-26960",
-   "path": "ley-26960",
+   "path": "leyes/2014/ley-26960",
    "id": "Ley 26.960",
    "eli": null,
    "title": "Ley 26.960: CONVENCION PARA REDUCIR LOS CASOS DE APATRIDIA",
@@ -3740,7 +3740,7 @@
   },
   {
    "slug": "ley-26959",
-   "path": "ley-26959",
+   "path": "leyes/2014/ley-26959",
    "id": "Ley 26.959",
    "eli": null,
    "title": "Ley 26.959: DIA NACIONAL DE LA SALUD MENTAL",
@@ -3761,7 +3761,7 @@
   },
   {
    "slug": "ley-26955",
-   "path": "ley-26955",
+   "path": "leyes/2014/ley-26955",
    "id": "Ley 26.955",
    "eli": null,
    "title": "Ley 26.955: ACUERDO ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA FEDERATIVA DE BRASIL",
@@ -3782,7 +3782,7 @@
   },
   {
    "slug": "ley-26957",
-   "path": "ley-26957",
+   "path": "leyes/2014/ley-26957",
    "id": "Ley 26.957",
    "eli": null,
    "title": "Ley 26.957: SERVICIOS AEREOS ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE INDONESIA",
@@ -3803,7 +3803,7 @@
   },
   {
    "slug": "ley-26956",
-   "path": "ley-26956",
+   "path": "leyes/2014/ley-26956",
    "id": "Ley 26.956",
    "eli": null,
    "title": "Ley 26.956: TRASNPORTE AEREO ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE TURQUIA",
@@ -3824,7 +3824,7 @@
   },
   {
    "slug": "ley-26947",
-   "path": "ley-26947",
+   "path": "leyes/2014/ley-26947",
    "id": "Ley 26.947",
    "eli": null,
    "title": "Ley 26.947: DIA NACIONAL DEL ENFERMO CELIACO",
@@ -3845,7 +3845,7 @@
   },
   {
    "slug": "ley-26943",
-   "path": "ley-26943",
+   "path": "leyes/2014/ley-26943",
    "id": "Ley 26.943",
    "eli": null,
    "title": "Ley 26.943: DECRETO N° 4.362/1955 - ACADEMIA DEL FOLKLORE DE LA REPUBLICA ARGENTINA",
@@ -3866,7 +3866,7 @@
   },
   {
    "slug": "ley-22961",
-   "path": "ley-22961",
+   "path": "leyes/1983/ley-22961",
    "id": "Ley 22.961",
    "eli": null,
    "title": "Ley 22.961: CONSUMO DE ENERGIA ELECTRICA - SUSPENDESE APLICACION DE IMPUESTOS",
@@ -3887,7 +3887,7 @@
   },
   {
    "slug": "ley-26917",
-   "path": "ley-26917",
+   "path": "leyes/2013/ley-26917",
    "id": "Ley 26.917",
    "eli": null,
    "title": "Ley 26.917: SISTEMA NACIONAL DE BIBLIOTECAS ESCOLARES Y UNIDADES DE INFORMACION EDUCATIVAS",
@@ -3908,7 +3908,7 @@
   },
   {
    "slug": "ley-26925",
-   "path": "ley-26925",
+   "path": "leyes/2013/ley-26925",
    "id": "Ley 26.925",
    "eli": null,
    "title": "Ley 26.925: DIA MUNDIAL DEL ALZHEIMER",
@@ -3929,7 +3929,7 @@
   },
   {
    "slug": "ley-26923",
-   "path": "ley-26923",
+   "path": "leyes/2013/ley-26923",
    "id": "Ley 26.923",
    "eli": null,
    "title": "Ley 26.923: EQUIPOS COMPATIBLES CON ORTESIS Y PROTESIS AUDITIVAS PARA PERSONAS HIPOACUSICAS",
@@ -3950,7 +3950,7 @@
   },
   {
    "slug": "ley-26919",
-   "path": "ley-26919",
+   "path": "leyes/2013/ley-26919",
    "id": "Ley 26.919",
    "eli": null,
    "title": "Ley 26.919: LEY N° 26216 - PRORROGA",
@@ -3971,7 +3971,7 @@
   },
   {
    "slug": "ley-26924",
-   "path": "ley-26924",
+   "path": "leyes/2013/ley-26924",
    "id": "Ley 26.924",
    "eli": null,
    "title": "Ley 26.924: CAPITAL NACIONAL DE LA CHACARERA",
@@ -3992,7 +3992,7 @@
   },
   {
    "slug": "ley-26921",
-   "path": "ley-26921",
+   "path": "leyes/2013/ley-26921",
    "id": "Ley 26.921",
    "eli": null,
    "title": "Ley 26.921: CONVENIO SOBRE EL TRABAJO DECENTE PARA LAS TRABAJADORAS Y LOS TRABAJADORES DOMESTICOS - APROBACION",
@@ -4013,7 +4013,7 @@
   },
   {
    "slug": "ley-26920",
-   "path": "ley-26920",
+   "path": "leyes/2013/ley-26920",
    "id": "Ley 26.920",
    "eli": null,
    "title": "Ley 26.920: CONVENIO SOBRE EL TRABAJO MARITIMO 2006 - APROBACION",
@@ -4034,7 +4034,7 @@
   },
   {
    "slug": "ley-26901",
-   "path": "ley-26901",
+   "path": "leyes/2013/ley-26901",
    "id": "Ley 26.901",
    "eli": null,
    "title": "Ley 26.901: CALAFATE - CAPITAL NACIONAL DE LOS GLACIARES",
@@ -4055,7 +4055,7 @@
   },
   {
    "slug": "ley-26915",
-   "path": "ley-26915",
+   "path": "leyes/2013/ley-26915",
    "id": "Ley 26.915",
    "eli": null,
    "title": "Ley 26.915: LEY 26.659 - MODIFICACION",
@@ -4076,7 +4076,7 @@
   },
   {
    "slug": "ley-26908",
-   "path": "ley-26908",
+   "path": "leyes/2013/ley-26908",
    "id": "Ley 26.908",
    "eli": null,
    "title": "Ley 26.908: POZO DE PETROLEO Nº 1",
@@ -4097,7 +4097,7 @@
   },
   {
    "slug": "ley-26909",
-   "path": "ley-26909",
+   "path": "leyes/2013/ley-26909",
    "id": "Ley 26.909",
    "eli": null,
    "title": "Ley 26.909: ARTICULO 239 - DEROGASE",
@@ -4118,7 +4118,7 @@
   },
   {
    "slug": "ley-26898",
-   "path": "ley-26898",
+   "path": "leyes/2013/ley-26898",
    "id": "Ley 26.898",
    "eli": null,
    "title": "Ley 26.898: SEÑORA PRESIDENTA DE LA NACION - AUTORIZACION",
@@ -4139,7 +4139,7 @@
   },
   {
    "slug": "ley-26890",
-   "path": "ley-26890",
+   "path": "leyes/2013/ley-26890",
    "id": "Ley 26.890",
    "eli": null,
    "title": "Ley 26.890: ACUERDO PARA LA CONSTITUCION DE LA ACADEMIA INTERNACIONAL  - APROBACION",
@@ -4160,7 +4160,7 @@
   },
   {
    "slug": "ley-26889",
-   "path": "ley-26889",
+   "path": "leyes/2013/ley-26889",
    "id": "Ley 26.889",
    "eli": null,
    "title": "Ley 26.889: RECONOCIMIENTO DE TITULOS Y CERTIFICADOS DE ESTUDIOS",
@@ -4181,7 +4181,7 @@
   },
   {
    "slug": "ley-26882",
-   "path": "ley-26882",
+   "path": "leyes/2013/ley-26882",
    "id": "Ley 26.882",
    "eli": null,
    "title": "Ley 26.882: TRATADO SOBRE ASISTENCIA JURIDICA MUTUA EN ASUNTOS PENALES",
@@ -4202,7 +4202,7 @@
   },
   {
    "slug": "ley-26881",
-   "path": "ley-26881",
+   "path": "leyes/2013/ley-26881",
    "id": "Ley 26.881",
    "eli": null,
    "title": "Ley 26.881: ACUERDO DE SEDE ENTRE LA REP ARG Y LA CONFERENCIA DE LA HAYA DE DERECHO INTERNACIONAL PRIVADO",
@@ -4223,7 +4223,7 @@
   },
   {
    "slug": "ley-26872",
-   "path": "ley-26872",
+   "path": "leyes/2013/ley-26872",
    "id": "Ley 26.872",
    "eli": null,
    "title": "Ley 26.872: PATOLOGIA MAMARIA.",
@@ -4244,7 +4244,7 @@
   },
   {
    "slug": "ley-26878",
-   "path": "ley-26878",
+   "path": "leyes/2013/ley-26878",
    "id": "Ley 26.878",
    "eli": null,
    "title": "Ley 26.878: DIA NACIONAL DEL JOVEN EMPRESARIO",
@@ -4265,7 +4265,7 @@
   },
   {
    "slug": "ley-26877",
-   "path": "ley-26877",
+   "path": "leyes/2013/ley-26877",
    "id": "Ley 26.877",
    "eli": null,
    "title": "Ley 26.877: CENTROS DE ESTUDIANTES",
@@ -4286,7 +4286,7 @@
   },
   {
    "slug": "ley-26863",
-   "path": "ley-26863",
+   "path": "leyes/2013/ley-26863",
    "id": "Ley 26.863",
    "eli": null,
    "title": "Ley 26.863: CIRCUNSCRIPCION II, SECCION B, CHACRA 120, PARCELA 305 - TRANSFIERESE",
@@ -4307,7 +4307,7 @@
   },
   {
    "slug": "ley-21811",
-   "path": "ley-21811",
+   "path": "leyes/1978/ley-21811",
    "id": "Ley 21.811",
    "eli": null,
    "title": "Ley 21.811: ACUERDO POR CANJE DE NOTAS CON BOLIVIA - APROBACION",
@@ -4328,7 +4328,7 @@
   },
   {
    "slug": "ley-26864",
-   "path": "ley-26864",
+   "path": "leyes/2013/ley-26864",
    "id": "Ley 26.864",
    "eli": null,
    "title": "Ley 26.864: COOPERACION EN LOS USOS PACIFICOS DEL ESPACIO ULTRATERRESTRE",
@@ -4349,7 +4349,7 @@
   },
   {
    "slug": "ley-26867",
-   "path": "ley-26867",
+   "path": "leyes/2013/ley-26867",
    "id": "Ley 26.867",
    "eli": null,
    "title": "Ley 26.867: EXTRADICION",
@@ -4370,7 +4370,7 @@
   },
   {
    "slug": "ley-26866",
-   "path": "ley-26866",
+   "path": "leyes/2013/ley-26866",
    "id": "Ley 26.866",
    "eli": null,
    "title": "Ley 26.866: CIUDAD DE SAN CARLOS CENTRO - DECLARACION",
@@ -4391,7 +4391,7 @@
   },
   {
    "slug": "ley-27827",
-   "path": "ley-27827",
+   "path": "leyes/2026/ley-27827",
    "id": "Ley 27.827",
    "eli": null,
    "title": "Ley 27.827: HEROE NACIONAL AL BRIGADIER ESTANISLAO LOPEZ 'PATRIARCA DEL FEDERALISMO ARGENTINO'",
@@ -4412,7 +4412,7 @@
   },
   {
    "slug": "ley-27824",
-   "path": "ley-27824",
+   "path": "leyes/2026/ley-27824",
    "id": "Ley 27.824",
    "eli": null,
    "title": "Ley 27.824: TRATADO DE EXTRADICION ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE CHILE",
@@ -4433,7 +4433,7 @@
   },
   {
    "slug": "ley-27825",
-   "path": "ley-27825",
+   "path": "leyes/2026/ley-27825",
    "id": "Ley 27.825",
    "eli": null,
    "title": "Ley 27.825: TRANSMISION ELECTRONICA DE SOLICITUDES DE COOPERACION JURIDICA INTERNACIONAL",
@@ -4454,7 +4454,7 @@
   },
   {
    "slug": "ley-27819",
-   "path": "ley-27819",
+   "path": "leyes/2026/ley-27819",
    "id": "Ley 27.819",
    "eli": null,
    "title": "Ley 27.819: APROBACION",
@@ -4475,7 +4475,7 @@
   },
   {
    "slug": "ley-27823",
-   "path": "ley-27823",
+   "path": "leyes/2026/ley-27823",
    "id": "Ley 27.823",
    "eli": null,
    "title": "Ley 27.823: CAMINO DE BROCHERO",
@@ -4496,7 +4496,7 @@
   },
   {
    "slug": "ley-27821",
-   "path": "ley-27821",
+   "path": "leyes/2026/ley-27821",
    "id": "Ley 27.821",
    "eli": null,
    "title": "Ley 27.821: DISPOSICIONES",
@@ -4517,7 +4517,7 @@
   },
   {
    "slug": "ley-27820",
-   "path": "ley-27820",
+   "path": "leyes/2026/ley-27820",
    "id": "Ley 27.820",
    "eli": null,
    "title": "Ley 27.820: CAPITAL SIMBOLICA DE LA REPUBLICA ARGENTINA",
@@ -4538,7 +4538,7 @@
   },
   {
    "slug": "ley-27815",
-   "path": "ley-27815",
+   "path": "leyes/2026/ley-27815",
    "id": "Ley 27.815",
    "eli": null,
    "title": "Ley 27.815: APROBACION",
@@ -4559,7 +4559,7 @@
   },
   {
    "slug": "ley-27817",
-   "path": "ley-27817",
+   "path": "leyes/2026/ley-27817",
    "id": "Ley 27.817",
    "eli": null,
    "title": "Ley 27.817: APROBACION",
@@ -4580,7 +4580,7 @@
   },
   {
    "slug": "ley-27816",
-   "path": "ley-27816",
+   "path": "leyes/2026/ley-27816",
    "id": "Ley 27.816",
    "eli": null,
    "title": "Ley 27.816: APROBACION",
@@ -4601,7 +4601,7 @@
   },
   {
    "slug": "ley-27818",
-   "path": "ley-27818",
+   "path": "leyes/2026/ley-27818",
    "id": "Ley 27.818",
    "eli": null,
    "title": "Ley 27.818: APROBACION",
@@ -4622,7 +4622,7 @@
   },
   {
    "slug": "ley-27811",
-   "path": "ley-27811",
+   "path": "leyes/2026/ley-27811",
    "id": "Ley 27.811",
    "eli": null,
    "title": "Ley 27.811: APROBACION",
@@ -4643,7 +4643,7 @@
   },
   {
    "slug": "ley-27810",
-   "path": "ley-27810",
+   "path": "leyes/2026/ley-27810",
    "id": "Ley 27.810",
    "eli": null,
    "title": "Ley 27.810: APROBACION",
@@ -4664,7 +4664,7 @@
   },
   {
    "slug": "ley-27806",
-   "path": "ley-27806",
+   "path": "leyes/2026/ley-27806",
    "id": "Ley 27.806",
    "eli": null,
    "title": "Ley 27.806: APROBACION",
@@ -4685,7 +4685,7 @@
   },
   {
    "slug": "ley-27809",
-   "path": "ley-27809",
+   "path": "leyes/2026/ley-27809",
    "id": "Ley 27.809",
    "eli": null,
    "title": "Ley 27.809: APROBACION",
@@ -4706,7 +4706,7 @@
   },
   {
    "slug": "ley-27807",
-   "path": "ley-27807",
+   "path": "leyes/2026/ley-27807",
    "id": "Ley 27.807",
    "eli": null,
    "title": "Ley 27.807: APROBACION",
@@ -4727,7 +4727,7 @@
   },
   {
    "slug": "ley-27813",
-   "path": "ley-27813",
+   "path": "leyes/2026/ley-27813",
    "id": "Ley 27.813",
    "eli": null,
    "title": "Ley 27.813: APROBACION",
@@ -4748,7 +4748,7 @@
   },
   {
    "slug": "ley-27808",
-   "path": "ley-27808",
+   "path": "leyes/2026/ley-27808",
    "id": "Ley 27.808",
    "eli": null,
    "title": "Ley 27.808: APROBACION",
@@ -4769,7 +4769,7 @@
   },
   {
    "slug": "ley-27789",
-   "path": "ley-27789",
+   "path": "leyes/2025/ley-27789",
    "id": "Ley 27.789",
    "eli": null,
    "title": "Ley 27.789: ACUERDO MATERIA DE SERVICIOS AEREOS REGULARES",
@@ -4790,7 +4790,7 @@
   },
   {
    "slug": "ley-27787",
-   "path": "ley-27787",
+   "path": "leyes/2025/ley-27787",
    "id": "Ley 27.787",
    "eli": null,
    "title": "Ley 27.787: TRASLADO DE PERSONAS CONDENADAS Y COOPERACION EN EL CUMPLIMIENTO DE SENTENCIAS PENALES - APROBACION",
@@ -4811,7 +4811,7 @@
   },
   {
    "slug": "ley-27785",
-   "path": "ley-27785",
+   "path": "leyes/2025/ley-27785",
    "id": "Ley 27.785",
    "eli": null,
    "title": "Ley 27.785: MODIFICACION",
@@ -4832,7 +4832,7 @@
   },
   {
    "slug": "ley-27766",
-   "path": "ley-27766",
+   "path": "leyes/2024/ley-27766",
    "id": "Ley 27.766",
    "eli": null,
    "title": "Ley 27.766: ACUERDO SOBRE FACILITACION DEL COMERCIO DEL MERCOSUR",
@@ -4853,7 +4853,7 @@
   },
   {
    "slug": "ley-27779",
-   "path": "ley-27779",
+   "path": "leyes/2024/ley-27779",
    "id": "Ley 27.779",
    "eli": null,
    "title": "Ley 27.779: ACUERDO PARA LA PROMOCION Y PROTECCION RECIPROCAS DE INVERSIONES",
@@ -4874,7 +4874,7 @@
   },
   {
    "slug": "ley-27771",
-   "path": "ley-27771",
+   "path": "leyes/2024/ley-27771",
    "id": "Ley 27.771",
    "eli": null,
    "title": "Ley 27.771: CONVENIO DE SEGURIDAD SOCIAL",
@@ -4895,7 +4895,7 @@
   },
   {
    "slug": "ley-27764",
-   "path": "ley-27764",
+   "path": "leyes/2024/ley-27764",
    "id": "Ley 27.764",
    "eli": null,
    "title": "Ley 27.764: ACUERDO COOPERACION PARA LA PREVENCION Y LUCHA CONTRA EL TRAFICO ILICITO Y LA RESTITUCION DE BIENES",
@@ -4916,7 +4916,7 @@
   },
   {
    "slug": "ley-27762",
-   "path": "ley-27762",
+   "path": "leyes/2024/ley-27762",
    "id": "Ley 27.762",
    "eli": null,
    "title": "Ley 27.762: APROBACION - SEGURIDAD DE LOS BUQUES PESQUEROS",
@@ -4937,7 +4937,7 @@
   },
   {
    "slug": "ley-27774",
-   "path": "ley-27774",
+   "path": "leyes/2024/ley-27774",
    "id": "Ley 27.774",
    "eli": null,
    "title": "Ley 27.774: ACUERDO EXENCION RECIPROCA IMPUESTOS - OPERACION DE AERONAVES EN EL TRANSPORTE INTERNACIONAL",
@@ -4958,7 +4958,7 @@
   },
   {
    "slug": "ley-27777",
-   "path": "ley-27777",
+   "path": "leyes/2024/ley-27777",
    "id": "Ley 27.777",
    "eli": null,
    "title": "Ley 27.777: AUTORIZACION",
@@ -4979,7 +4979,7 @@
   },
   {
    "slug": "ley-27770",
-   "path": "ley-27770",
+   "path": "leyes/2024/ley-27770",
    "id": "Ley 27.770",
    "eli": null,
    "title": "Ley 27.770: CONVENIO SOBRE SEGURIDAD SOCIAL",
@@ -5000,7 +5000,7 @@
   },
   {
    "slug": "ley-27760",
-   "path": "ley-27760",
+   "path": "leyes/2024/ley-27760",
    "id": "Ley 27.760",
    "eli": null,
    "title": "Ley 27.760: CONVENCION RELATIVA A LA ORGANIZACION INTERNACIONAL DE AYUDAS A LA NAVEGACION MARITIMA",
@@ -5021,7 +5021,7 @@
   },
   {
    "slug": "ley-27772",
-   "path": "ley-27772",
+   "path": "leyes/2024/ley-27772",
    "id": "Ley 27.772",
    "eli": null,
    "title": "Ley 27.772: CONVENIO CONSTITUTIVO DEL FONDO COMUN PARA PRODUCTOS BASICOS",
@@ -5042,7 +5042,7 @@
   },
   {
    "slug": "ley-27775",
-   "path": "ley-27775",
+   "path": "leyes/2024/ley-27775",
    "id": "Ley 27.775",
    "eli": null,
    "title": "Ley 27.775: ACUERDO BILATERAL SOBRE SERVICIOS AEREOS",
@@ -5063,7 +5063,7 @@
   },
   {
    "slug": "ley-27773",
-   "path": "ley-27773",
+   "path": "leyes/2024/ley-27773",
    "id": "Ley 27.773",
    "eli": null,
    "title": "Ley 27.773: ENMIENDAS - APROBACION",
@@ -5084,7 +5084,7 @@
   },
   {
    "slug": "ley-27763",
-   "path": "ley-27763",
+   "path": "leyes/2024/ley-27763",
    "id": "Ley 27.763",
    "eli": null,
    "title": "Ley 27.763: CONVENIO INTERNACIONAL DEL ACEITE DE OLIVA Y DE LAS ACEITUNAS DE MESA DE 2015",
@@ -5105,7 +5105,7 @@
   },
   {
    "slug": "ley-27758",
-   "path": "ley-27758",
+   "path": "leyes/2024/ley-27758",
    "id": "Ley 27.758",
    "eli": null,
    "title": "Ley 27.758: DIA NACIONAL POR LA MEMORIA DE LOS 44 HEROES Y HEROINA DEL SUBMARINO ARA 'SAN JUAN'",
@@ -5126,7 +5126,7 @@
   },
   {
    "slug": "ley-27755",
-   "path": "ley-27755",
+   "path": "leyes/2024/ley-27755",
    "id": "Ley 27.755",
    "eli": null,
    "title": "Ley 27.755: DIA DE LOS DERECHOS DE SOBERANIA SOBRE LA PLATAFORMA CONTINENTAL",
@@ -5147,7 +5147,7 @@
   },
   {
    "slug": "ley-27751",
-   "path": "ley-27751",
+   "path": "leyes/2024/ley-27751",
    "id": "Ley 27.751",
    "eli": null,
    "title": "Ley 27.751: TRATADO DE EXTRADICION ENTRE LA REPUBLICA ARGENTINA Y RUMANIA",
@@ -5168,7 +5168,7 @@
   },
   {
    "slug": "ley-27745",
-   "path": "ley-27745",
+   "path": "leyes/2024/ley-27745",
    "id": "Ley 27.745",
    "eli": null,
    "title": "Ley 27.745: TRATADO DE EXTRADICION ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA CHECA",
@@ -5189,7 +5189,7 @@
   },
   {
    "slug": "ley-27748",
-   "path": "ley-27748",
+   "path": "leyes/2024/ley-27748",
    "id": "Ley 27.748",
    "eli": null,
    "title": "Ley 27.748: CONVENCION I DE 1907 PARA EL ARREGLO PACIFICO DE LOS CONFLICTOS INTERNACIONALES",
@@ -5210,7 +5210,7 @@
   },
   {
    "slug": "ley-27749",
-   "path": "ley-27749",
+   "path": "leyes/2024/ley-27749",
    "id": "Ley 27.749",
    "eli": null,
    "title": "Ley 27.749: ACUERDO DE COOPERACION TECNICA ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA DE FILIPINAS",
@@ -5231,7 +5231,7 @@
   },
   {
    "slug": "ley-27746",
-   "path": "ley-27746",
+   "path": "leyes/2024/ley-27746",
    "id": "Ley 27.746",
    "eli": null,
    "title": "Ley 27.746: ACUERDO SOBRE SERVICIOS AEREOS ENTRE LA REPUBLICA ARGENTINA Y EL REINO DE LOS PAISES BAJOS",
@@ -5252,7 +5252,7 @@
   },
   {
    "slug": "ley-27741",
-   "path": "ley-27741",
+   "path": "leyes/2024/ley-27741",
    "id": "Ley 27.741",
    "eli": null,
    "title": "Ley 27.741: DIA DE LAS IGLESIAS EVANGELICAS Y PROTESTANTES",
@@ -5273,7 +5273,7 @@
   },
   {
    "slug": "ley-27726",
-   "path": "ley-27726",
+   "path": "leyes/2023/ley-27726",
    "id": "Ley 27.726",
    "eli": null,
    "title": "Ley 27.726: DISPOSICIONES",
@@ -5294,7 +5294,7 @@
   },
   {
    "slug": "ley-27722",
-   "path": "ley-27722",
+   "path": "leyes/2023/ley-27722",
    "id": "Ley 27.722",
    "eli": null,
    "title": "Ley 27.722: DESEMPEÑO DE CARGOS - AUTORIZACION",
@@ -5315,7 +5315,7 @@
   },
   {
    "slug": "ley-27723",
-   "path": "ley-27723",
+   "path": "leyes/2023/ley-27723",
    "id": "Ley 27.723",
    "eli": null,
    "title": "Ley 27.723: APROBACION",
@@ -5336,7 +5336,7 @@
   },
   {
    "slug": "ley-27719",
-   "path": "ley-27719",
+   "path": "leyes/2023/ley-27719",
    "id": "Ley 27.719",
    "eli": null,
    "title": "Ley 27.719: DIA NACIONAL DE LA COMUNIDAD EMPRESARIAL",
@@ -5357,7 +5357,7 @@
   },
   {
    "slug": "ley-27720",
-   "path": "ley-27720",
+   "path": "leyes/2023/ley-27720",
    "id": "Ley 27.720",
    "eli": null,
    "title": "Ley 27.720: DIA NACIONAL DEL KIMCHI EN LA ARGENTINA",
@@ -5378,7 +5378,7 @@
   },
   {
    "slug": "ley-27717",
-   "path": "ley-27717",
+   "path": "leyes/2023/ley-27717",
    "id": "Ley 27.717",
    "eli": null,
    "title": "Ley 27.717: APROBACION",
@@ -5399,7 +5399,7 @@
   },
   {
    "slug": "ley-27716",
-   "path": "ley-27716",
+   "path": "leyes/2023/ley-27716",
    "id": "Ley 27.716",
    "eli": null,
    "title": "Ley 27.716: DIAGNOSTICO DE TRISOMIA 21/SINDROME DE DOWN - DISPOSICIONES",
@@ -5420,7 +5420,7 @@
   },
   {
    "slug": "ley-27714",
-   "path": "ley-27714",
+   "path": "leyes/2023/ley-27714",
    "id": "Ley 27.714",
    "eli": null,
    "title": "Ley 27.714: LEY N° 24.449 - MODIFICACION",
@@ -5441,7 +5441,7 @@
   },
   {
    "slug": "ley-27708",
-   "path": "ley-27708",
+   "path": "leyes/2023/ley-27708",
    "id": "Ley 27.708",
    "eli": null,
    "title": "Ley 27.708: LEY Nº 22.990 - MODIFICACION",
@@ -5462,7 +5462,7 @@
   },
   {
    "slug": "ley-27700",
-   "path": "ley-27700",
+   "path": "leyes/2022/ley-27700",
    "id": "Ley 27.700",
    "eli": null,
    "title": "Ley 27.700: JERARQUIA CONSTITUCIONAL - OTORGASE",
@@ -5483,7 +5483,7 @@
   },
   {
    "slug": "ley-27697",
-   "path": "ley-27697",
+   "path": "leyes/2022/ley-27697",
    "id": "Ley 27.697",
    "eli": null,
    "title": "Ley 27.697: CESION DE JURISDICCION",
@@ -5504,7 +5504,7 @@
   },
   {
    "slug": "ley-27692",
-   "path": "ley-27692",
+   "path": "leyes/2022/ley-27692",
    "id": "Ley 27.692",
    "eli": null,
    "title": "Ley 27.692: LEY 20655 - MODIFICACION",
@@ -5525,7 +5525,7 @@
   },
   {
    "slug": "ley-27812",
-   "path": "ley-27812",
+   "path": "leyes/2026/ley-27812",
    "id": "Ley 27.812",
    "eli": null,
    "title": "Ley 27.812: APROBACION",
@@ -5546,7 +5546,7 @@
   },
   {
    "slug": "ley-27803",
-   "path": "ley-27803",
+   "path": "leyes/2026/ley-27803",
    "id": "Ley 27.803",
    "eli": null,
    "title": "Ley 27.803: APROBACION",
@@ -5567,7 +5567,7 @@
   },
   {
    "slug": "ley-27768",
-   "path": "ley-27768",
+   "path": "leyes/2024/ley-27768",
    "id": "Ley 27.768",
    "eli": null,
    "title": "Ley 27.768: APROBACION",
@@ -5588,7 +5588,7 @@
   },
   {
    "slug": "ley-27761",
-   "path": "ley-27761",
+   "path": "leyes/2024/ley-27761",
    "id": "Ley 27.761",
    "eli": null,
    "title": "Ley 27.761: PROTOCOLO DE ENMIENDA DEL ACUERDO DE MARRAKECH",
@@ -5609,7 +5609,7 @@
   },
   {
    "slug": "ley-27769",
-   "path": "ley-27769",
+   "path": "leyes/2024/ley-27769",
    "id": "Ley 27.769",
    "eli": null,
    "title": "Ley 27.769: ENMIENDA AL PROTOCOLO DE MONTEVIDEO SOBRE EL COMERCIO DE SERVICIOS DEL MERCOSUR - APROBACION",
@@ -5630,7 +5630,7 @@
   },
   {
    "slug": "ley-27767",
-   "path": "ley-27767",
+   "path": "leyes/2024/ley-27767",
    "id": "Ley 27.767",
    "eli": null,
    "title": "Ley 27.767: PROTOCOLO DE CONTRATACIONES PUBLICAS DEL MERCOSUR",
@@ -5651,7 +5651,7 @@
   },
   {
    "slug": "ley-27780",
-   "path": "ley-27780",
+   "path": "leyes/2024/ley-27780",
    "id": "Ley 27.780",
    "eli": null,
    "title": "Ley 27.780: CONVENIO PARA ELIMINACION DOBLE IMPOSICION DE IMPUESTOS Y PREVENCION DE EVASION FISCAL",
@@ -5672,7 +5672,7 @@
   },
   {
    "slug": "ley-27750",
-   "path": "ley-27750",
+   "path": "leyes/2024/ley-27750",
    "id": "Ley 27.750",
    "eli": null,
    "title": "Ley 27.750: TRATADO DE EXTRADICION ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA FEDERATIVA DEL BRASIL",
@@ -5693,7 +5693,7 @@
   },
   {
    "slug": "ley-27752",
-   "path": "ley-27752",
+   "path": "leyes/2024/ley-27752",
    "id": "Ley 27.752",
    "eli": null,
    "title": "Ley 27.752: ENMIENDAS - APRUEBANSE",
@@ -5714,7 +5714,7 @@
   },
   {
    "slug": "ley-27747",
-   "path": "ley-27747",
+   "path": "leyes/2024/ley-27747",
    "id": "Ley 27.747",
    "eli": null,
    "title": "Ley 27.747: ACUERDO DE COOPERACION EN EL SECTOR DE LA DEFENSA ENTRE ITALIA Y ARGENTINA",
@@ -5735,7 +5735,7 @@
   },
   {
    "slug": "ley-27704",
-   "path": "ley-27704",
+   "path": "leyes/2022/ley-27704",
    "id": "Ley 27.704",
    "eli": null,
    "title": "Ley 27.704: TRANSFERENCIA",
@@ -5756,7 +5756,7 @@
   },
   {
    "slug": "ley-27703",
-   "path": "ley-27703",
+   "path": "leyes/2022/ley-27703",
    "id": "Ley 27.703",
    "eli": null,
    "title": "Ley 27.703: TRANSFERENCIA",
@@ -5777,7 +5777,7 @@
   },
   {
    "slug": "ley-27691",
-   "path": "ley-27691",
+   "path": "leyes/2022/ley-27691",
    "id": "Ley 27.691",
    "eli": null,
    "title": "Ley 27.691: LEY 27.047 - MODIFICACION",
@@ -5798,7 +5798,7 @@
   },
   {
    "slug": "ley-27688",
-   "path": "ley-27688",
+   "path": "leyes/2022/ley-27688",
    "id": "Ley 27.688",
    "eli": null,
    "title": "Ley 27.688: ENTRADA DE TROPAS EXTRANJERAS Y SALIDA  DE FUERZAS NACIONALES",
@@ -5819,7 +5819,7 @@
   },
   {
    "slug": "ley-27689",
-   "path": "ley-27689",
+   "path": "leyes/2022/ley-27689",
    "id": "Ley 27.689",
    "eli": null,
    "title": "Ley 27.689: CREACION",
@@ -5840,7 +5840,7 @@
   },
   {
    "slug": "ley-27683",
-   "path": "ley-27683",
+   "path": "leyes/2022/ley-27683",
    "id": "Ley 27.683",
    "eli": null,
    "title": "Ley 27.683: DIA Y SEMANA NACIONAL DEL ARBOL",
@@ -5861,7 +5861,7 @@
   },
   {
    "slug": "ley-27681",
-   "path": "ley-27681",
+   "path": "leyes/2022/ley-27681",
    "id": "Ley 27.681",
    "eli": null,
    "title": "Ley 27.681: DIA NACIONAL DEL PISTERO SOCORRISTA",
@@ -5882,7 +5882,7 @@
   },
   {
    "slug": "ley-27670",
-   "path": "ley-27670",
+   "path": "leyes/2022/ley-27670",
    "id": "Ley 27.670",
    "eli": null,
    "title": "Ley 27.670: ACEPTASE CESION DE JURISDICCION Y DOMINIO",
@@ -5903,7 +5903,7 @@
   },
   {
    "slug": "ley-27663",
-   "path": "ley-27663",
+   "path": "leyes/2021/ley-27663",
    "id": "Ley 27.663",
    "eli": null,
    "title": "Ley 27.663: DECLARACION",
@@ -5924,7 +5924,7 @@
   },
   {
    "slug": "ley-27662",
-   "path": "ley-27662",
+   "path": "leyes/2021/ley-27662",
    "id": "Ley 27.662",
    "eli": null,
    "title": "Ley 27.662: DECLARACION",
@@ -5945,7 +5945,7 @@
   },
   {
    "slug": "ley-27657",
-   "path": "ley-27657",
+   "path": "leyes/2021/ley-27657",
    "id": "Ley 27.657",
    "eli": null,
    "title": "Ley 27.657: LEY 26820 - MODIFICACION",
@@ -5966,7 +5966,7 @@
   },
   {
    "slug": "ley-27658",
-   "path": "ley-27658",
+   "path": "leyes/2021/ley-27658",
    "id": "Ley 27.658",
    "eli": null,
    "title": "Ley 27.658: TRANSFERENCIA",
@@ -5987,7 +5987,7 @@
   },
   {
    "slug": "ley-27665",
-   "path": "ley-27665",
+   "path": "leyes/2021/ley-27665",
    "id": "Ley 27.665",
    "eli": null,
    "title": "Ley 27.665: MONTAÑISMO",
@@ -6008,7 +6008,7 @@
   },
   {
    "slug": "ley-27649",
-   "path": "ley-27649",
+   "path": "leyes/2021/ley-27649",
    "id": "Ley 27.649",
    "eli": null,
    "title": "Ley 27.649: TRANSFERENCIA",
@@ -6029,7 +6029,7 @@
   },
   {
    "slug": "ley-27652",
-   "path": "ley-27652",
+   "path": "leyes/2021/ley-27652",
    "id": "Ley 27.652",
    "eli": null,
    "title": "Ley 27.652: DISPOSICIONES",
@@ -6050,7 +6050,7 @@
   },
   {
    "slug": "ley-27645",
-   "path": "ley-27645",
+   "path": "leyes/2021/ley-27645",
    "id": "Ley 27.645",
    "eli": null,
    "title": "Ley 27.645: AUTORIZASE LA ENTRADA DE TROPAS EXTRANJERAS AL TERRITORIO NACIONAL Y LA SALIDA DE FUERZAS NACIONALES",
@@ -6071,7 +6071,7 @@
   },
   {
    "slug": "ley-27641",
-   "path": "ley-27641",
+   "path": "leyes/2021/ley-27641",
    "id": "Ley 27.641",
    "eli": null,
    "title": "Ley 27.641: SEGURIDAD SOCIAL",
@@ -6092,7 +6092,7 @@
   },
   {
    "slug": "ley-27634",
-   "path": "ley-27634",
+   "path": "leyes/2021/ley-27634",
    "id": "Ley 27.634",
    "eli": null,
    "title": "Ley 27.634: APROBACION",
@@ -6113,7 +6113,7 @@
   },
   {
    "slug": "ley-27628",
-   "path": "ley-27628",
+   "path": "leyes/2021/ley-27628",
    "id": "Ley 27.628",
    "eli": null,
    "title": "Ley 27.628: DIA DEL ELECTRODEPENDIENTE POR CUESTIONES DE SALUD",
@@ -6134,7 +6134,7 @@
   },
   {
    "slug": "ley-27623",
-   "path": "ley-27623",
+   "path": "leyes/2021/ley-27623",
    "id": "Ley 27.623",
    "eli": null,
    "title": "Ley 27.623: TRANSFERENCIA",
@@ -6155,7 +6155,7 @@
   },
   {
    "slug": "ley-27625",
-   "path": "ley-27625",
+   "path": "leyes/2020/ley-27625",
    "id": "Ley 27.625",
    "eli": null,
    "title": "Ley 27.625: TRANSFERENCIA",
@@ -6176,7 +6176,7 @@
   },
   {
    "slug": "ley-27620",
-   "path": "ley-27620",
+   "path": "leyes/2021/ley-27620",
    "id": "Ley 27.620",
    "eli": null,
    "title": "Ley 27.620: DIA NACIONAL DEL 'DESAGRAVIO AL PUEBLO TUCUMANO POR EL CIERRE MASIVO DE INGENIOS AZUCAREROS...",
@@ -6197,7 +6197,7 @@
   },
   {
    "slug": "ley-27607",
-   "path": "ley-27607",
+   "path": "leyes/2020/ley-27607",
    "id": "Ley 27.607",
    "eli": null,
    "title": "Ley 27.607: ACUERDASE AUTORIZACION",
@@ -6218,7 +6218,7 @@
   },
   {
    "slug": "ley-27604",
-   "path": "ley-27604",
+   "path": "leyes/2020/ley-27604",
    "id": "Ley 27.604",
    "eli": null,
    "title": "Ley 27.604: LEY N° 26.815 - MODIFICACION",
@@ -6239,7 +6239,7 @@
   },
   {
    "slug": "ley-27603",
-   "path": "ley-27603",
+   "path": "leyes/2020/ley-27603",
    "id": "Ley 27.603",
    "eli": null,
    "title": "Ley 27.603: LEY N° 24.449 - MODIFICACION",
@@ -6260,7 +6260,7 @@
   },
   {
    "slug": "ley-27593",
-   "path": "ley-27593",
+   "path": "leyes/2020/ley-27593",
    "id": "Ley 27.593",
    "eli": null,
    "title": "Ley 27.593: CIUDAD DE AVELLANEDA - CAPITAL NACIONAL DEL FUTBOL",
@@ -6281,7 +6281,7 @@
   },
   {
    "slug": "ley-27597",
-   "path": "ley-27597",
+   "path": "leyes/2020/ley-27597",
    "id": "Ley 27.597",
    "eli": null,
    "title": "Ley 27.597: HOTEL DE LOS INMIGRANTES DE LA CIUDAD DE BELL VILLE",
@@ -6302,7 +6302,7 @@
   },
   {
    "slug": "ley-27596",
-   "path": "ley-27596",
+   "path": "leyes/2020/ley-27596",
    "id": "Ley 27.596",
    "eli": null,
    "title": "Ley 27.596: DIA DE LAS FUTBOLISTAS ARGENTINAS",
@@ -6323,7 +6323,7 @@
   },
   {
    "slug": "ley-27583",
-   "path": "ley-27583",
+   "path": "leyes/2020/ley-27583",
    "id": "Ley 27.583",
    "eli": null,
    "title": "Ley 27.583: APROBACION",
@@ -6344,7 +6344,7 @@
   },
   {
    "slug": "ley-27582",
-   "path": "ley-27582",
+   "path": "leyes/2020/ley-27582",
    "id": "Ley 27.582",
    "eli": null,
    "title": "Ley 27.582: APROBACION",
@@ -6365,7 +6365,7 @@
   },
   {
    "slug": "ley-27588",
-   "path": "ley-27588",
+   "path": "leyes/2020/ley-27588",
    "id": "Ley 27.588",
    "eli": null,
    "title": "Ley 27.588: LEY 11723 - MODIFICACION",
@@ -6386,7 +6386,7 @@
   },
   {
    "slug": "ley-27587",
-   "path": "ley-27587",
+   "path": "leyes/2020/ley-27587",
    "id": "Ley 27.587",
    "eli": null,
    "title": "Ley 27.587: MODIFICACION",
@@ -6407,7 +6407,7 @@
   },
   {
    "slug": "ley-27584",
-   "path": "ley-27584",
+   "path": "leyes/2020/ley-27584",
    "id": "Ley 27.584",
    "eli": null,
    "title": "Ley 27.584: APROBACION",
@@ -6428,7 +6428,7 @@
   },
   {
    "slug": "ley-27581",
-   "path": "ley-27581",
+   "path": "leyes/2020/ley-27581",
    "id": "Ley 27.581",
    "eli": null,
    "title": "Ley 27.581: APROBACION",
@@ -6449,7 +6449,7 @@
   },
   {
    "slug": "ley-27578",
-   "path": "ley-27578",
+   "path": "leyes/2020/ley-27578",
    "id": "Ley 27.578",
    "eli": null,
    "title": "Ley 27.578: PROVINCIA DE LA PAMPA - TRANSFERENCIA",
@@ -6470,7 +6470,7 @@
   },
   {
    "slug": "ley-27576",
-   "path": "ley-27576",
+   "path": "leyes/2020/ley-27576",
    "id": "Ley 27.576",
    "eli": null,
    "title": "Ley 27.576: LEY 26061 - MODIFICACION",
@@ -6491,7 +6491,7 @@
   },
   {
    "slug": "ley-27575",
-   "path": "ley-27575",
+   "path": "leyes/2020/ley-27575",
    "id": "Ley 27.575",
    "eli": null,
    "title": "Ley 27.575: DIA DE LA PERSONA DONANTE DE ORGANOS",
@@ -6512,7 +6512,7 @@
   },
   {
    "slug": "ley-27572",
-   "path": "ley-27572",
+   "path": "leyes/2020/ley-27572",
    "id": "Ley 27.572",
    "eli": null,
    "title": "Ley 27.572: FONDO FINANCIERO PARA EL DESARROLLO DE LA CUENCA DEL PLATA - APROBACION MODIFICACIONES",
@@ -6533,7 +6533,7 @@
   },
   {
    "slug": "ley-27567",
-   "path": "ley-27567",
+   "path": "leyes/2020/ley-27567",
    "id": "Ley 27.567",
    "eli": null,
    "title": "Ley 27.567: ENTRADA DE TROPAS EXTRANJERAS Y SALIDA DE FUERZAS NACIONALES",
@@ -6554,7 +6554,7 @@
   },
   {
    "slug": "ley-27559",
-   "path": "ley-27559",
+   "path": "leyes/2020/ley-27559",
    "id": "Ley 27.559",
    "eli": null,
    "title": "Ley 27.559: TERRENO - TRANSFIERASE",
@@ -6575,7 +6575,7 @@
   },
   {
    "slug": "ley-27560",
-   "path": "ley-27560",
+   "path": "leyes/2020/ley-27560",
    "id": "Ley 27.560",
    "eli": null,
    "title": "Ley 27.560: INMUEBLE - TRANSFIERESE",
@@ -6596,7 +6596,7 @@
   },
   {
    "slug": "ley-27557",
-   "path": "ley-27557",
+   "path": "leyes/2020/ley-27557",
    "id": "Ley 27.557",
    "eli": null,
    "title": "Ley 27.557: LEY 23.968 - MODIFICACION",
@@ -6617,7 +6617,7 @@
   },
   {
    "slug": "ley-27550",
-   "path": "ley-27550",
+   "path": "leyes/2020/ley-27550",
    "id": "Ley 27.550",
    "eli": null,
    "title": "Ley 27.550: MODIFICACION",
@@ -6638,7 +6638,7 @@
   },
   {
    "slug": "ley-27543",
-   "path": "ley-27543",
+   "path": "leyes/2020/ley-27543",
    "id": "Ley 27.543",
    "eli": null,
    "title": "Ley 27.543: AUTORIZASE LA ENTRADA DE TROPAS EXTRANJERAS AL TERRITORIO NACIONAL Y LA SALIDA DE FUERZAS NACIONALES",
@@ -6659,7 +6659,7 @@
   },
   {
    "slug": "ley-27540",
-   "path": "ley-27540",
+   "path": "leyes/2019/ley-27540",
    "id": "Ley 27.540",
    "eli": null,
    "title": "Ley 27.540: AÑO 2020",
@@ -6680,7 +6680,7 @@
   },
   {
    "slug": "ley-27526",
-   "path": "ley-27526",
+   "path": "leyes/2019/ley-27526",
    "id": "Ley 27.526",
    "eli": null,
    "title": "Ley 27.526: LEY N° 25.863 - MODIFICACION",
@@ -6701,7 +6701,7 @@
   },
   {
    "slug": "ley-27537",
-   "path": "ley-27537",
+   "path": "leyes/2019/ley-27537",
    "id": "Ley 27.537",
    "eli": null,
    "title": "Ley 27.537: 'CHALET HUERGO' Y JARDIN HISTORICO",
@@ -6722,7 +6722,7 @@
   },
   {
    "slug": "ley-27528",
-   "path": "ley-27528",
+   "path": "leyes/2019/ley-27528",
    "id": "Ley 27.528",
    "eli": null,
    "title": "Ley 27.528: PROTOCOLO DE ENMIENDA - ACUERDO LATINOAMERICANO DE COPRODUCCION CINEMATOGRAFICA",
@@ -6743,7 +6743,7 @@
   },
   {
    "slug": "ley-27535",
-   "path": "ley-27535",
+   "path": "leyes/2019/ley-27535",
    "id": "Ley 27.535",
    "eli": null,
    "title": "Ley 27.535: EDUCACION SOBRE EL FOLKLORE",
@@ -6764,7 +6764,7 @@
   },
   {
    "slug": "ley-27538",
-   "path": "ley-27538",
+   "path": "leyes/2019/ley-27538",
    "id": "Ley 27.538",
    "eli": null,
    "title": "Ley 27.538: EDIFICIO PARADOR ARISTON",
@@ -6785,7 +6785,7 @@
   },
   {
    "slug": "ley-27525",
-   "path": "ley-27525",
+   "path": "leyes/2019/ley-27525",
    "id": "Ley 27.525",
    "eli": null,
    "title": "Ley 27.525: APROBACION",
@@ -6806,7 +6806,7 @@
   },
   {
    "slug": "ley-27531",
-   "path": "ley-27531",
+   "path": "leyes/2019/ley-27531",
    "id": "Ley 27.531",
    "eli": null,
    "title": "Ley 27.531: APROBACION",
@@ -6827,7 +6827,7 @@
   },
   {
    "slug": "ley-27527",
-   "path": "ley-27527",
+   "path": "leyes/2019/ley-27527",
    "id": "Ley 27.527",
    "eli": null,
    "title": "Ley 27.527: APROBACION",
@@ -6848,7 +6848,7 @@
   },
   {
    "slug": "ley-27513",
-   "path": "ley-27513",
+   "path": "leyes/2019/ley-27513",
    "id": "Ley 27.513",
    "eli": null,
    "title": "Ley 27.513: DECLARACION",
@@ -6869,7 +6869,7 @@
   },
   {
    "slug": "ley-27515",
-   "path": "ley-27515",
+   "path": "leyes/2019/ley-27515",
    "id": "Ley 27.515",
    "eli": null,
    "title": "Ley 27.515: DECLARACION",
@@ -6890,7 +6890,7 @@
   },
   {
    "slug": "ley-27518",
-   "path": "ley-27518",
+   "path": "leyes/2019/ley-27518",
    "id": "Ley 27.518",
    "eli": null,
    "title": "Ley 27.518: DECLARACION",
@@ -6911,7 +6911,7 @@
   },
   {
    "slug": "ley-27509",
-   "path": "ley-27509",
+   "path": "leyes/2019/ley-27509",
    "id": "Ley 27.509",
    "eli": null,
    "title": "Ley 27.509: RATIFICACION",
@@ -6932,7 +6932,7 @@
   },
   {
    "slug": "ley-27505",
-   "path": "ley-27505",
+   "path": "leyes/2019/ley-27505",
    "id": "Ley 27.505",
    "eli": null,
    "title": "Ley 27.505: CEREMONIA ESCOLAR DE PROMESA DE LEALTAD A LA CONSTITUCION NACIONAL",
@@ -6953,7 +6953,7 @@
   },
   {
    "slug": "ley-27489",
-   "path": "ley-27489",
+   "path": "leyes/2018/ley-27489",
    "id": "Ley 27.489",
    "eli": null,
    "title": "Ley 27.489: CREACION",
@@ -6974,7 +6974,7 @@
   },
   {
    "slug": "ley-27495",
-   "path": "ley-27495",
+   "path": "leyes/2018/ley-27495",
    "id": "Ley 27.495",
    "eli": null,
    "title": "Ley 27.495: MISIONES -  PROVINCIA DE CULTURA HACEDORA",
@@ -6995,7 +6995,7 @@
   },
   {
    "slug": "ley-27484",
-   "path": "ley-27484",
+   "path": "leyes/2018/ley-27484",
    "id": "Ley 27.484",
    "eli": null,
    "title": "Ley 27.484: ENTRADA DE TROPAS EXTRANJERAS AL TERRITORIO NACIONAL Y SALIDA DE FUERZAS NACIONALES",
@@ -7016,7 +7016,7 @@
   },
   {
    "slug": "ley-27485",
-   "path": "ley-27485",
+   "path": "leyes/2018/ley-27485",
    "id": "Ley 27.485",
    "eli": null,
    "title": "Ley 27.485: AUTORIZACION",
@@ -7037,7 +7037,7 @@
   },
   {
    "slug": "ley-27476",
-   "path": "ley-27476",
+   "path": "leyes/2018/ley-27476",
    "id": "Ley 27.476",
    "eli": null,
    "title": "Ley 27.476: APROBACION",
@@ -7058,7 +7058,7 @@
   },
   {
    "slug": "ley-27472",
-   "path": "ley-27472",
+   "path": "leyes/2018/ley-27472",
    "id": "Ley 27.472",
    "eli": null,
    "title": "Ley 27.472: APROBACION",
@@ -7079,7 +7079,7 @@
   },
   {
    "slug": "ley-27474",
-   "path": "ley-27474",
+   "path": "leyes/2018/ley-27474",
    "id": "Ley 27.474",
    "eli": null,
    "title": "Ley 27.474: APROBACION",
@@ -7100,7 +7100,7 @@
   },
   {
    "slug": "ley-27479",
-   "path": "ley-27479",
+   "path": "leyes/2018/ley-27479",
    "id": "Ley 27.479",
    "eli": null,
    "title": "Ley 27.479: TRANSFERENCIA",
@@ -7121,7 +7121,7 @@
   },
   {
    "slug": "ley-27475",
-   "path": "ley-27475",
+   "path": "leyes/2018/ley-27475",
    "id": "Ley 27.475",
    "eli": null,
    "title": "Ley 27.475: APROBACION",
@@ -7142,7 +7142,7 @@
   },
   {
    "slug": "ley-27481",
-   "path": "ley-27481",
+   "path": "leyes/2018/ley-27481",
    "id": "Ley 27.481",
    "eli": null,
    "title": "Ley 27.481: RESERVA NACIONAL IBERA",
@@ -7163,7 +7163,7 @@
   },
   {
    "slug": "ley-27473",
-   "path": "ley-27473",
+   "path": "leyes/2018/ley-27473",
    "id": "Ley 27.473",
    "eli": null,
    "title": "Ley 27.473: APROBACION",
@@ -7184,7 +7184,7 @@
   },
   {
    "slug": "ley-27457",
-   "path": "ley-27457",
+   "path": "leyes/2018/ley-27457",
    "id": "Ley 27.457",
    "eli": null,
    "title": "Ley 27.457: DIA NACIONAL DEL TENIS PARA CIEGOS",
@@ -7205,7 +7205,7 @@
   },
   {
    "slug": "ley-27463",
-   "path": "ley-27463",
+   "path": "leyes/2018/ley-27463",
    "id": "Ley 27.463",
    "eli": null,
    "title": "Ley 27.463: CAPITAL NACIONAL DEL VULCANISMO",
@@ -7226,7 +7226,7 @@
   },
   {
    "slug": "ley-27464",
-   "path": "ley-27464",
+   "path": "leyes/2018/ley-27464",
    "id": "Ley 27.464",
    "eli": null,
    "title": "Ley 27.464: CAPITAL NACIONAL DEL CARNAVAL ARTESANAL",
@@ -7247,7 +7247,7 @@
   },
   {
    "slug": "ley-27458",
-   "path": "ley-27458",
+   "path": "leyes/2018/ley-27458",
    "id": "Ley 27.458",
    "eli": null,
    "title": "Ley 27.458: GROOMING",
@@ -7268,7 +7268,7 @@
   },
   {
    "slug": "ley-27462",
-   "path": "ley-27462",
+   "path": "leyes/2018/ley-27462",
    "id": "Ley 27.462",
    "eli": null,
    "title": "Ley 27.462: CAPITAL NACIONAL DEL GOLF",
@@ -7289,7 +7289,7 @@
   },
   {
    "slug": "ley-27460",
-   "path": "ley-27460",
+   "path": "leyes/2018/ley-27460",
    "id": "Ley 27.460",
    "eli": null,
    "title": "Ley 27.460: DIA NACIONAL DEL FUTBOLISTA",
@@ -7310,7 +7310,7 @@
   },
   {
    "slug": "ley-27456",
-   "path": "ley-27456",
+   "path": "leyes/2018/ley-27456",
    "id": "Ley 27.456",
    "eli": null,
    "title": "Ley 27.456: CREACION",
@@ -7331,7 +7331,7 @@
   },
   {
    "slug": "ley-27455",
-   "path": "ley-27455",
+   "path": "leyes/2018/ley-27455",
    "id": "Ley 27.455",
    "eli": null,
    "title": "Ley 27.455: MODIFICACION",
@@ -7352,7 +7352,7 @@
   },
   {
    "slug": "ley-27450",
-   "path": "ley-27450",
+   "path": "leyes/2018/ley-27450",
    "id": "Ley 27.450",
    "eli": null,
    "title": "Ley 27.450: APROBACION",
@@ -7373,7 +7373,7 @@
   },
   {
    "slug": "ley-27448",
-   "path": "ley-27448",
+   "path": "leyes/2018/ley-27448",
    "id": "Ley 27.448",
    "eli": null,
    "title": "Ley 27.448: CONVENIO ADUANERO RELATIVO AL TRANSPORTE INTERNACIONAL DE MERCANCIAS AL AMPARO DE LOS CUADERNOS TIR",
@@ -7394,7 +7394,7 @@
   },
   {
    "slug": "ley-27441",
-   "path": "ley-27441",
+   "path": "leyes/2018/ley-27441",
    "id": "Ley 27.441",
    "eli": null,
    "title": "Ley 27.441: PROTOCOLO DE ENMIENDA - APRUEBASE",
@@ -7415,7 +7415,7 @@
   },
   {
    "slug": "ley-27436",
-   "path": "ley-27436",
+   "path": "leyes/2018/ley-27436",
    "id": "Ley 27.436",
    "eli": null,
    "title": "Ley 27.436: MODIFICACION",
@@ -7436,7 +7436,7 @@
   },
   {
    "slug": "ley-27435",
-   "path": "ley-27435",
+   "path": "leyes/2018/ley-27435",
    "id": "Ley 27.435",
    "eli": null,
    "title": "Ley 27.435: CESION JURISDICCION AMBIENTAL",
@@ -7457,7 +7457,7 @@
   },
   {
    "slug": "ley-27427",
-   "path": "ley-27427",
+   "path": "leyes/2017/ley-27427",
    "id": "Ley 27.427",
    "eli": null,
    "title": "Ley 27.427: AUTORIZACION",
@@ -7478,7 +7478,7 @@
   },
   {
    "slug": "ley-27420",
-   "path": "ley-27420",
+   "path": "leyes/2017/ley-27420",
    "id": "Ley 27.420",
    "eli": null,
    "title": "Ley 27.420: ADOPTASE INSTRUMENTO DE ORIENTACION Y MOVILIDAD",
@@ -7499,7 +7499,7 @@
   },
   {
    "slug": "ley-27416",
-   "path": "ley-27416",
+   "path": "leyes/2017/ley-27416",
    "id": "Ley 27.416",
    "eli": null,
    "title": "Ley 27.416: DECLARACION",
@@ -7520,7 +7520,7 @@
   },
   {
    "slug": "ley-27421",
-   "path": "ley-27421",
+   "path": "leyes/2017/ley-27421",
    "id": "Ley 27.421",
    "eli": null,
    "title": "Ley 27.421: FIESTA DE LA TRADICION JACHALLERA",
@@ -7541,7 +7541,7 @@
   },
   {
    "slug": "ley-27417",
-   "path": "ley-27417",
+   "path": "leyes/2017/ley-27417",
    "id": "Ley 27.417",
    "eli": null,
    "title": "Ley 27.417: DIA DE LA MEMORIA Y SOLIDARIDAD CON LAS VICTIMAS DEL ATENTADO CONTRA LA EMBAJADA DE ISRAEL",
@@ -7562,7 +7562,7 @@
   },
   {
    "slug": "ley-27410",
-   "path": "ley-27410",
+   "path": "leyes/2017/ley-27410",
    "id": "Ley 27.410",
    "eli": null,
    "title": "Ley 27.410: CONCIENTIZACION SOBRE LA VIOLENCIA DE GENERO",
@@ -7583,7 +7583,7 @@
   },
   {
    "slug": "ley-27408",
-   "path": "ley-27408",
+   "path": "leyes/2017/ley-27408",
    "id": "Ley 27.408",
    "eli": null,
    "title": "Ley 27.408: APROBACION",
@@ -7604,7 +7604,7 @@
   },
   {
    "slug": "ley-27402",
-   "path": "ley-27402",
+   "path": "leyes/2017/ley-27402",
    "id": "Ley 27.402",
    "eli": null,
    "title": "Ley 27.402: APROBACION",
@@ -7625,7 +7625,7 @@
   },
   {
    "slug": "ley-27406",
-   "path": "ley-27406",
+   "path": "leyes/2017/ley-27406",
    "id": "Ley 27.406",
    "eli": null,
    "title": "Ley 27.406: APROBACION",
@@ -7646,7 +7646,7 @@
   },
   {
    "slug": "ley-27405",
-   "path": "ley-27405",
+   "path": "leyes/2017/ley-27405",
    "id": "Ley 27.405",
    "eli": null,
    "title": "Ley 27.405: APROBACION",
@@ -7667,7 +7667,7 @@
   },
   {
    "slug": "ley-27407",
-   "path": "ley-27407",
+   "path": "leyes/2017/ley-27407",
    "id": "Ley 27.407",
    "eli": null,
    "title": "Ley 27.407: APROBACION",
@@ -7688,7 +7688,7 @@
   },
   {
    "slug": "ley-27403",
-   "path": "ley-27403",
+   "path": "leyes/2017/ley-27403",
    "id": "Ley 27.403",
    "eli": null,
    "title": "Ley 27.403: APROBACION",
@@ -7709,7 +7709,7 @@
   },
   {
    "slug": "ley-27404",
-   "path": "ley-27404",
+   "path": "leyes/2017/ley-27404",
    "id": "Ley 27.404",
    "eli": null,
    "title": "Ley 27.404: APROBACION",
@@ -7730,7 +7730,7 @@
   },
   {
    "slug": "ley-27409",
-   "path": "ley-27409",
+   "path": "leyes/2017/ley-27409",
    "id": "Ley 27.409",
    "eli": null,
    "title": "Ley 27.409: APROBACION",
@@ -7751,7 +7751,7 @@
   },
   {
    "slug": "ley-27400",
-   "path": "ley-27400",
+   "path": "leyes/2017/ley-27400",
    "id": "Ley 27.400",
    "eli": null,
    "title": "Ley 27.400: LEY 26160 - PRORROGA",
@@ -7772,7 +7772,7 @@
   },
   {
    "slug": "ley-27389",
-   "path": "ley-27389",
+   "path": "leyes/2017/ley-27389",
    "id": "Ley 27.389",
    "eli": null,
    "title": "Ley 27.389: RUTA NACIONAL N°40 LIBERTADOR GRAL. DON JOSE DE SAN MARTIN",
@@ -7793,7 +7793,7 @@
   },
   {
    "slug": "ley-27388",
-   "path": "ley-27388",
+   "path": "leyes/2017/ley-27388",
    "id": "Ley 27.388",
    "eli": null,
    "title": "Ley 27.388: CAPITAL NACIONAL DEL BUCEO Y LAS ACTIVIDADES SUBACUATICAS",
@@ -7814,7 +7814,7 @@
   },
   {
    "slug": "ley-27385",
-   "path": "ley-27385",
+   "path": "leyes/2017/ley-27385",
    "id": "Ley 27.385",
    "eli": null,
    "title": "Ley 27.385: REQUISITO DE EDAD - DEJASE SIN EFECTO",
@@ -7835,7 +7835,7 @@
   },
   {
    "slug": "ley-27383",
-   "path": "ley-27383",
+   "path": "leyes/2017/ley-27383",
    "id": "Ley 27.383",
    "eli": null,
    "title": "Ley 27.383: CAPITAL NACIONAL DEL ASADO CON CUERO",
@@ -7856,7 +7856,7 @@
   },
   {
    "slug": "ley-27390",
-   "path": "ley-27390",
+   "path": "leyes/2017/ley-27390",
    "id": "Ley 27.390",
    "eli": null,
    "title": "Ley 27.390: LA FIESTA DE LA NAVIDAD CORDILLERANA",
@@ -7877,7 +7877,7 @@
   },
   {
    "slug": "ley-27386",
-   "path": "ley-27386",
+   "path": "leyes/2017/ley-27386",
    "id": "Ley 27.386",
    "eli": null,
    "title": "Ley 27.386: SISTEMA GLOBAL DE PREFERENCIAS COMERCIALES",
@@ -7898,7 +7898,7 @@
   },
   {
    "slug": "ley-27395",
-   "path": "ley-27395",
+   "path": "leyes/2017/ley-27395",
    "id": "Ley 27.395",
    "eli": null,
    "title": "Ley 27.395: LA FIESTA DEL CHIVITO, LA DANZA Y LA CANCION",
@@ -7919,7 +7919,7 @@
   },
   {
    "slug": "ley-27391",
-   "path": "ley-27391",
+   "path": "leyes/2017/ley-27391",
    "id": "Ley 27.391",
    "eli": null,
    "title": "Ley 27.391: LA FIESTA DEL PEHUEN",
@@ -7940,7 +7940,7 @@
   },
   {
    "slug": "ley-27398",
-   "path": "ley-27398",
+   "path": "leyes/2017/ley-27398",
    "id": "Ley 27.398",
    "eli": null,
    "title": "Ley 27.398: SEDE DE LA INTENDENCIA DEL PARQUE NACIONAL LANIN",
@@ -7961,7 +7961,7 @@
   },
   {
    "slug": "ley-27382",
-   "path": "ley-27382",
+   "path": "leyes/2017/ley-27382",
    "id": "Ley 27.382",
    "eli": null,
    "title": "Ley 27.382: FIESTA DEL CABALLO",
@@ -7982,7 +7982,7 @@
   },
   {
    "slug": "ley-27377",
-   "path": "ley-27377",
+   "path": "leyes/2017/ley-27377",
    "id": "Ley 27.377",
    "eli": null,
    "title": "Ley 27.377: TEMPLOS DE LA CIUDAD DE ESPERANZA",
@@ -8003,7 +8003,7 @@
   },
   {
    "slug": "ley-27379",
-   "path": "ley-27379",
+   "path": "leyes/2017/ley-27379",
    "id": "Ley 27.379",
    "eli": null,
    "title": "Ley 27.379: CAPILLA DE LA ASUNCION DE LA VIRGEN DEL TRANSITO",
@@ -8024,7 +8024,7 @@
   },
   {
    "slug": "ley-27378",
-   "path": "ley-27378",
+   "path": "leyes/2017/ley-27378",
    "id": "Ley 27.378",
    "eli": null,
    "title": "Ley 27.378: CIUDAD DE RIO TERCERO - CAPITAL NACIONAL DEL DEPORTISTA",
@@ -8045,7 +8045,7 @@
   },
   {
    "slug": "ley-27374",
-   "path": "ley-27374",
+   "path": "leyes/2017/ley-27374",
    "id": "Ley 27.374",
    "eli": null,
    "title": "Ley 27.374: LEY N° 27.354 - MODIFICACION",
@@ -8066,7 +8066,7 @@
   },
   {
    "slug": "ley-27369",
-   "path": "ley-27369",
+   "path": "leyes/2017/ley-27369",
    "id": "Ley 27.369",
    "eli": null,
    "title": "Ley 27.369: DECIMA REPOSICION DE LOS RECURSOS DEL FONDO INTERNACIONAL DE DESARROLLO AGRICOLA",
@@ -8087,7 +8087,7 @@
   },
   {
    "slug": "ley-27367",
-   "path": "ley-27367",
+   "path": "leyes/2017/ley-27367",
    "id": "Ley 27.367",
    "eli": null,
    "title": "Ley 27.367: PARTIDO DE GENERAL LAS HERAS - CAPITAL NACIONAL DEL DEPORTE DE PATO.",
@@ -8108,7 +8108,7 @@
   },
   {
    "slug": "ley-27368",
-   "path": "ley-27368",
+   "path": "leyes/2017/ley-27368",
    "id": "Ley 27.368",
    "eli": null,
    "title": "Ley 27.368: 'EL PATO' -  DEPORTE NACIONAL",
@@ -8129,7 +8129,7 @@
   },
   {
    "slug": "ley-27365",
-   "path": "ley-27365",
+   "path": "leyes/2017/ley-27365",
    "id": "Ley 27.365",
    "eli": null,
    "title": "Ley 27.365: CIUDAD DE POTRERO DE LOS FUNES - CAPITAL NACIONAL DEL AJEDREZ",
@@ -8150,7 +8150,7 @@
   },
   {
    "slug": "ley-27357",
-   "path": "ley-27357",
+   "path": "leyes/2017/ley-27357",
    "id": "Ley 27.357",
    "eli": null,
    "title": "Ley 27.357: CONVENIO RELATIVO A GARANTIAS INTERNACIONALES SOBRE ELEMENTOS DE EQUIPO MOVIL - APRUEBASE",
@@ -8171,7 +8171,7 @@
   },
   {
    "slug": "ley-27358",
-   "path": "ley-27358",
+   "path": "leyes/2017/ley-27358",
    "id": "Ley 27.358",
    "eli": null,
    "title": "Ley 27.358: APROBACION",
@@ -8192,7 +8192,7 @@
   },
   {
    "slug": "ley-27353",
-   "path": "ley-27353",
+   "path": "leyes/2017/ley-27353",
    "id": "Ley 27.353",
    "eli": null,
    "title": "Ley 27.353: LEY N° 26.815 - INCORPORACION ARTICULO 22 BIS",
@@ -8213,7 +8213,7 @@
   },
   {
    "slug": "ley-27352",
-   "path": "ley-27352",
+   "path": "leyes/2017/ley-27352",
    "id": "Ley 27.352",
    "eli": null,
    "title": "Ley 27.352: MODIFICACION",
@@ -8234,7 +8234,7 @@
   },
   {
    "slug": "ley-27347",
-   "path": "ley-27347",
+   "path": "leyes/2016/ley-27347",
    "id": "Ley 27.347",
    "eli": null,
    "title": "Ley 27.347: MODIFICACION",
@@ -8255,7 +8255,7 @@
   },
   {
    "slug": "ley-27333",
-   "path": "ley-27333",
+   "path": "leyes/2016/ley-27333",
    "id": "Ley 27.333",
    "eli": null,
    "title": "Ley 27.333: DIA NACIONAL DE LA CONCIENTIZACION DEL LINFOMA",
@@ -8276,7 +8276,7 @@
   },
   {
    "slug": "ley-27338",
-   "path": "ley-27338",
+   "path": "leyes/2016/ley-27338",
    "id": "Ley 27.338",
    "eli": null,
    "title": "Ley 27.338: FIESTA DEL TAMBERO Y SU FAMILIA",
@@ -8297,7 +8297,7 @@
   },
   {
    "slug": "ley-27336",
-   "path": "ley-27336",
+   "path": "leyes/2016/ley-27336",
    "id": "Ley 27.336",
    "eli": null,
    "title": "Ley 27.336: 'LA PALUDICA' - TRANSFIERESE A TITULO GRATUITO A LA MUNICIPALIDAD DE SALTA",
@@ -8318,7 +8318,7 @@
   },
   {
    "slug": "ley-27334",
-   "path": "ley-27334",
+   "path": "leyes/2016/ley-27334",
    "id": "Ley 27.334",
    "eli": null,
    "title": "Ley 27.334: ACUERDO ENTRE LA REPUBLICA ARGENTINA Y LOS ESTADOS UNIDOS MEXICANOS - APROBACION",
@@ -8339,7 +8339,7 @@
   },
   {
    "slug": "ley-27322",
-   "path": "ley-27322",
+   "path": "leyes/2016/ley-27322",
    "id": "Ley 27.322",
    "eli": null,
    "title": "Ley 27.322: LEY N° 20.744 - MODIFICACION",
@@ -8360,7 +8360,7 @@
   },
   {
    "slug": "ley-27326",
-   "path": "ley-27326",
+   "path": "leyes/2016/ley-27326",
    "id": "Ley 27.326",
    "eli": null,
    "title": "Ley 27.326: DIA NACIONAL DE LA ANIMACION ARGENTINA",
@@ -8381,7 +8381,7 @@
   },
   {
    "slug": "ley-27323",
-   "path": "ley-27323",
+   "path": "leyes/2016/ley-27323",
    "id": "Ley 27.323",
    "eli": null,
    "title": "Ley 27.323: LEY N° 20.744 - MODIFICACION",
@@ -8402,7 +8402,7 @@
   },
   {
    "slug": "ley-27325",
-   "path": "ley-27325",
+   "path": "leyes/2016/ley-27325",
    "id": "Ley 27.325",
    "eli": null,
    "title": "Ley 27.325: LEY N° 20.744 - MODIFICACION",
@@ -8423,7 +8423,7 @@
   },
   {
    "slug": "ley-27324",
-   "path": "ley-27324",
+   "path": "leyes/2016/ley-27324",
    "id": "Ley 27.324",
    "eli": null,
    "title": "Ley 27.324: ACTIVIDADES TURISTICAS - PROMOCION",
@@ -8444,7 +8444,7 @@
   },
   {
    "slug": "ley-27321",
-   "path": "ley-27321",
+   "path": "leyes/2016/ley-27321",
    "id": "Ley 27.321",
    "eli": null,
    "title": "Ley 27.321: LEY N° 20.744 - MODIFICACION",
@@ -8465,7 +8465,7 @@
   },
   {
    "slug": "ley-27317",
-   "path": "ley-27317",
+   "path": "leyes/2016/ley-27317",
    "id": "Ley 27.317",
    "eli": null,
    "title": "Ley 27.317: EDIFICIO DONDE FUNCIONA LA ESCUELA NORMAL 'DOCTOR JUAN GREGORIO PUJOL'",
@@ -8486,7 +8486,7 @@
   },
   {
    "slug": "ley-27316",
-   "path": "ley-27316",
+   "path": "leyes/2016/ley-27316",
    "id": "Ley 27.316",
    "eli": null,
    "title": "Ley 27.316: EDIFICIO DONDE FUNCIONA LA ESCUELA NORMAL SUPERIOR N° 1, 'CLARA JEANNETTE ARMSTRONG'",
@@ -8507,7 +8507,7 @@
   },
   {
    "slug": "ley-27314",
-   "path": "ley-27314",
+   "path": "leyes/2016/ley-27314",
    "id": "Ley 27.314",
    "eli": null,
    "title": "Ley 27.314: EDIFICIO DE LA CASONA DEL ALTO MOLINO, INMUEBLE DONDE FUNCIONA EL MERCADO ARTESANAL",
@@ -8528,7 +8528,7 @@
   },
   {
    "slug": "ley-27313",
-   "path": "ley-27313",
+   "path": "leyes/2016/ley-27313",
    "id": "Ley 27.313",
    "eli": null,
    "title": "Ley 27.313: CASA DE DON AVELINO ROLON, UBICADA EN LA 'QUINTA SANTA RITA'",
@@ -8549,7 +8549,7 @@
   },
   {
    "slug": "ley-27310",
-   "path": "ley-27310",
+   "path": "leyes/2016/ley-27310",
    "id": "Ley 27.310",
    "eli": null,
    "title": "Ley 27.310: PREDIO Y EDIFICIO, CHALET GARCIA FERNANDEZ DEL INGENIO BELLA VISTA",
@@ -8570,7 +8570,7 @@
   },
   {
    "slug": "ley-27312",
-   "path": "ley-27312",
+   "path": "leyes/2016/ley-27312",
    "id": "Ley 27.312",
    "eli": null,
    "title": "Ley 27.312: PREDIO Y EDIFICIO DONDE FUNCIONA EL HOTEL TERMAS",
@@ -8591,7 +8591,7 @@
   },
   {
    "slug": "ley-27309",
-   "path": "ley-27309",
+   "path": "leyes/2016/ley-27309",
    "id": "Ley 27.309",
    "eli": null,
    "title": "Ley 27.309: DIA NACIONAL DEL CANTOR ORILLERO",
@@ -8612,7 +8612,7 @@
   },
   {
    "slug": "ley-27315",
-   "path": "ley-27315",
+   "path": "leyes/2016/ley-27315",
    "id": "Ley 27.315",
    "eli": null,
    "title": "Ley 27.315: PRIMER PUEBLO PATRIO A LA CIUDAD DE CURUZU CUATIA, PROVINCIA DE CORRIENTES,",
@@ -8633,7 +8633,7 @@
   },
   {
    "slug": "ley-27311",
-   "path": "ley-27311",
+   "path": "leyes/2016/ley-27311",
    "id": "Ley 27.311",
    "eli": null,
    "title": "Ley 27.311: CIUDAD DE LAS ARTES Y LAS IDEAS, AL MUNICIPIO DE ALMIRANTE BROWN",
@@ -8654,7 +8654,7 @@
   },
   {
    "slug": "ley-27318",
-   "path": "ley-27318",
+   "path": "leyes/2016/ley-27318",
    "id": "Ley 27.318",
    "eli": null,
    "title": "Ley 27.318: ENMIENDA - APROBACION",
@@ -8675,7 +8675,7 @@
   },
   {
    "slug": "ley-27295",
-   "path": "ley-27295",
+   "path": "leyes/2016/ley-27295",
    "id": "Ley 27.295",
    "eli": null,
    "title": "Ley 27.295: PREDIO Y EDIFICIO IGLESIA DE LA INMACULADA CONCEPCION DE GRANEROS",
@@ -8696,7 +8696,7 @@
   },
   {
    "slug": "ley-27292",
-   "path": "ley-27292",
+   "path": "leyes/2016/ley-27292",
    "id": "Ley 27.292",
    "eli": null,
    "title": "Ley 27.292: ANTIGUO EDIFICIO DEL COLEGIO SAN MIGUEL - PADRE ALEJANDRO STEFENELLI",
@@ -8717,7 +8717,7 @@
   },
   {
    "slug": "ley-27294",
-   "path": "ley-27294",
+   "path": "leyes/2016/ley-27294",
    "id": "Ley 27.294",
    "eli": null,
    "title": "Ley 27.294: ESCUELA N° 4.136 'JULIO ARGENTINO CORNEJO'",
@@ -8738,7 +8738,7 @@
   },
   {
    "slug": "ley-27298",
-   "path": "ley-27298",
+   "path": "leyes/2016/ley-27298",
    "id": "Ley 27.298",
    "eli": null,
    "title": "Ley 27.298: EDIFICIO DONDE FUNCIONA EL RECTORADO DE LA UNIVERSIDAD NACIONAL DEL CENTRO DE LA PROVINCIA DE BS AS",
@@ -8759,7 +8759,7 @@
   },
   {
    "slug": "ley-27293",
-   "path": "ley-27293",
+   "path": "leyes/2016/ley-27293",
    "id": "Ley 27.293",
    "eli": null,
    "title": "Ley 27.293: EDIFICIO DONDE FUNCIONA EL COLEGIO NACIONAL 'MONSEÑOR DOCTOR PABLO CABRERA'",
@@ -8780,7 +8780,7 @@
   },
   {
    "slug": "ley-27297",
-   "path": "ley-27297",
+   "path": "leyes/2016/ley-27297",
    "id": "Ley 27.297",
    "eli": null,
    "title": "Ley 27.297: CAPILLA DE NUESTRA SEÑORA DE LA CANDELARIA",
@@ -8801,7 +8801,7 @@
   },
   {
    "slug": "ley-27290",
-   "path": "ley-27290",
+   "path": "leyes/2016/ley-27290",
    "id": "Ley 27.290",
    "eli": null,
    "title": "Ley 27.290: LEY N° 19.550 - MODIFICACION",
@@ -8822,7 +8822,7 @@
   },
   {
    "slug": "ley-27291",
-   "path": "ley-27291",
+   "path": "leyes/2016/ley-27291",
    "id": "Ley 27.291",
    "eli": null,
    "title": "Ley 27.291: DIA DEL TRABAJADOR DE LAS TELECOMUNICACIONES",
@@ -8843,7 +8843,7 @@
   },
   {
    "slug": "ley-27301",
-   "path": "ley-27301",
+   "path": "leyes/2016/ley-27301",
    "id": "Ley 27.301",
    "eli": null,
    "title": "Ley 27.301: DIA NACIONAL DE LA RESPONSABILIDAD SOCIAL",
@@ -8864,7 +8864,7 @@
   },
   {
    "slug": "ley-27300",
-   "path": "ley-27300",
+   "path": "leyes/2016/ley-27300",
    "id": "Ley 27.300",
    "eli": null,
    "title": "Ley 27.300: KM 0 DEL FEDERALISMO",
@@ -8885,7 +8885,7 @@
   },
   {
    "slug": "ley-27284",
-   "path": "ley-27284",
+   "path": "leyes/2016/ley-27284",
    "id": "Ley 27.284",
    "eli": null,
    "title": "Ley 27.284: ACUERDO - RATIFICASE",
@@ -8906,7 +8906,7 @@
   },
   {
    "slug": "ley-27281",
-   "path": "ley-27281",
+   "path": "leyes/2016/ley-27281",
    "id": "Ley 27.281",
    "eli": null,
    "title": "Ley 27.281: ENTRADA DE TROPAS EXTRANJERAS AL TERRITORIO NACIONAL Y LA SALIDA FUERA DE EL DE FUERZAS NACIONALES",
@@ -8927,7 +8927,7 @@
   },
   {
    "slug": "ley-27280",
-   "path": "ley-27280",
+   "path": "leyes/2016/ley-27280",
    "id": "Ley 27.280",
    "eli": null,
    "title": "Ley 27.280: MISION DE ESTABILIZACION DE LAS NACIONES UNIDAS - AUTORIZACION",
@@ -8948,7 +8948,7 @@
   },
   {
    "slug": "ley-27278",
-   "path": "ley-27278",
+   "path": "leyes/2016/ley-27278",
    "id": "Ley 27.278",
    "eli": null,
    "title": "Ley 27.278: DIA NACIONAL DE LA CONVIVENCIA Y PLURALIDAD DE LAS EXPRESIONES POLITICAS",
@@ -8969,7 +8969,7 @@
   },
   {
    "slug": "ley-27274",
-   "path": "ley-27274",
+   "path": "leyes/2016/ley-27274",
    "id": "Ley 27.274",
    "eli": null,
    "title": "Ley 27.274: ELIMINACION DE LA DOBLE  IMPOSICION EN RELACION A LOS IMPUESTOS SOBRE LA RENTA Y SOBRE EL PATRIMONIO",
@@ -8990,7 +8990,7 @@
   },
   {
    "slug": "ley-27268",
-   "path": "ley-27268",
+   "path": "leyes/2016/ley-27268",
    "id": "Ley 27.268",
    "eli": null,
    "title": "Ley 27.268: CASA DONDE VIVIERA EL ESCRITOR JORGE LUIS BORGES",
@@ -9011,7 +9011,7 @@
   },
   {
    "slug": "ley-27265",
-   "path": "ley-27265",
+   "path": "leyes/2016/ley-27265",
    "id": "Ley 27.265",
    "eli": null,
    "title": "Ley 27.265: LEY N° 24.240 - MODIFICACION",
@@ -9032,7 +9032,7 @@
   },
   {
    "slug": "ley-27266",
-   "path": "ley-27266",
+   "path": "leyes/2016/ley-27266",
    "id": "Ley 27.266",
    "eli": null,
    "title": "Ley 27.266: LEY N° 24.240 - MODIFICACION",
@@ -9053,7 +9053,7 @@
   },
   {
    "slug": "ley-27259",
-   "path": "ley-27259",
+   "path": "leyes/2016/ley-27259",
    "id": "Ley 27.259",
    "eli": null,
    "title": "Ley 27.259: 'CAPITAL NACIONAL DEL TAMAL'",
@@ -9074,7 +9074,7 @@
   },
   {
    "slug": "ley-27254",
-   "path": "ley-27254",
+   "path": "leyes/2016/ley-27254",
    "id": "Ley 27.254",
    "eli": null,
    "title": "Ley 27.254: LEY Nº 24824 - MODIFICACION",
@@ -9095,7 +9095,7 @@
   },
   {
    "slug": "ley-27256",
-   "path": "ley-27256",
+   "path": "leyes/2016/ley-27256",
    "id": "Ley 27.256",
    "eli": null,
    "title": "Ley 27.256: ESCUELA PROVINCIAL N° 1 'HERNANDO DE MAGALLANES'",
@@ -9116,7 +9116,7 @@
   },
   {
    "slug": "ley-27255",
-   "path": "ley-27255",
+   "path": "leyes/2016/ley-27255",
    "id": "Ley 27.255",
    "eli": null,
    "title": "Ley 27.255: CAPITAL NACIONAL DEL FUTBOL INFANTIL",
@@ -9137,7 +9137,7 @@
   },
   {
    "slug": "ley-27257",
-   "path": "ley-27257",
+   "path": "leyes/2016/ley-27257",
    "id": "Ley 27.257",
    "eli": null,
    "title": "Ley 27.257: CAPITAL NACIONAL DE PELOTA A PALETA",
@@ -9158,7 +9158,7 @@
   },
   {
    "slug": "ley-27248",
-   "path": "ley-27248",
+   "path": "leyes/2016/ley-27248",
    "id": "Ley 27.248",
    "eli": null,
    "title": "Ley 27.248: PRESIDENTE - AUTORIZACION",
@@ -9179,7 +9179,7 @@
   },
   {
    "slug": "ley-27232",
-   "path": "ley-27232",
+   "path": "leyes/2015/ley-27232",
    "id": "Ley 27.232",
    "eli": null,
    "title": "Ley 27.232: ESTABLECESE",
@@ -9200,7 +9200,7 @@
   },
   {
    "slug": "ley-27244",
-   "path": "ley-27244",
+   "path": "leyes/2015/ley-27244",
    "id": "Ley 27.244",
    "eli": null,
    "title": "Ley 27.244: TRANSFIERASE A TITULO GRATUITO",
@@ -9221,7 +9221,7 @@
   },
   {
    "slug": "ley-27236",
-   "path": "ley-27236",
+   "path": "leyes/2015/ley-27236",
    "id": "Ley 27.236",
    "eli": null,
    "title": "Ley 27.236: PROTOCOLO MODIFICATORIO AL CONVENIO SOBRE TRASLADO DE PERSONAS CONDENADAS",
@@ -9242,7 +9242,7 @@
   },
   {
    "slug": "ley-27238",
-   "path": "ley-27238",
+   "path": "leyes/2015/ley-27238",
    "id": "Ley 27.238",
    "eli": null,
    "title": "Ley 27.238: TRASLADO DE NACIONALES CONDENADOS Y CUMPLIMIENTO DE SENTENCIAS PENALES",
@@ -9263,7 +9263,7 @@
   },
   {
    "slug": "ley-27235",
-   "path": "ley-27235",
+   "path": "leyes/2015/ley-27235",
    "id": "Ley 27.235",
    "eli": null,
    "title": "Ley 27.235: ORDEN MERCOSUR DE DETENCION Y PROCEDIMIENTOS DE ENTREGA",
@@ -9284,7 +9284,7 @@
   },
   {
    "slug": "ley-27247",
-   "path": "ley-27247",
+   "path": "leyes/2015/ley-27247",
    "id": "Ley 27.247",
    "eli": null,
    "title": "Ley 27.247: ENTENDIMIENTO EN MATERIA DE MEDIO AMBIENTE Y DESARROLLO SUSTENTABLE",
@@ -9305,7 +9305,7 @@
   },
   {
    "slug": "ley-27228",
-   "path": "ley-27228",
+   "path": "leyes/2015/ley-27228",
    "id": "Ley 27.228",
    "eli": null,
    "title": "Ley 27.228: ESTATUTOS - APRUEBANSE MODIFICACIONES",
@@ -9326,7 +9326,7 @@
   },
   {
    "slug": "ley-27216",
-   "path": "ley-27216",
+   "path": "leyes/2015/ley-27216",
    "id": "Ley 27.216",
    "eli": null,
    "title": "Ley 27.216: DIA DE LA ICTIOLOGIA NACIONAL",
@@ -9347,7 +9347,7 @@
   },
   {
    "slug": "ley-27219",
-   "path": "ley-27219",
+   "path": "leyes/2015/ley-27219",
    "id": "Ley 27.219",
    "eli": null,
    "title": "Ley 27.219: CASA MUSEO EL PARAISO",
@@ -9368,7 +9368,7 @@
   },
   {
    "slug": "ley-27240",
-   "path": "ley-27240",
+   "path": "leyes/2015/ley-27240",
    "id": "Ley 27.240",
    "eli": null,
    "title": "Ley 27.240: ACUERDO DE COOPERACION TECNICA - APROBACION",
@@ -9389,7 +9389,7 @@
   },
   {
    "slug": "ley-27243",
-   "path": "ley-27243",
+   "path": "leyes/2015/ley-27243",
    "id": "Ley 27.243",
    "eli": null,
    "title": "Ley 27.243: ACUERDO DE COOPERACION CIENTIFICA Y TECNOLOGICA - APROBACION",
@@ -9410,7 +9410,7 @@
   },
   {
    "slug": "ley-27242",
-   "path": "ley-27242",
+   "path": "leyes/2015/ley-27242",
    "id": "Ley 27.242",
    "eli": null,
    "title": "Ley 27.242: ACUERDO SOBRE COOPERACION TECNICA - APROBACION",
@@ -9431,7 +9431,7 @@
   },
   {
    "slug": "ley-27217",
-   "path": "ley-27217",
+   "path": "leyes/2015/ley-27217",
    "id": "Ley 27.217",
    "eli": null,
    "title": "Ley 27.217: CREACION",
@@ -9452,7 +9452,7 @@
   },
   {
    "slug": "ley-27207",
-   "path": "ley-27207",
+   "path": "leyes/2015/ley-27207",
    "id": "Ley 27.207",
    "eli": null,
    "title": "Ley 27.207: PRINCIPIOS BASICOS DE LOS PROCESOS DE REESTRUCTURACION DE LA DEUDA SOBERANA",
@@ -9473,7 +9473,7 @@
   },
   {
    "slug": "ley-27206",
-   "path": "ley-27206",
+   "path": "leyes/2015/ley-27206",
    "id": "Ley 27.206",
    "eli": null,
    "title": "Ley 27.206: LEY N° 11.179 - SU MODIFICACION",
@@ -9494,7 +9494,7 @@
   },
   {
    "slug": "ley-27188",
-   "path": "ley-27188",
+   "path": "leyes/2015/ley-27188",
    "id": "Ley 27.188",
    "eli": null,
    "title": "Ley 27.188: ACUERDO SEDE - APROBACION",
@@ -9515,7 +9515,7 @@
   },
   {
    "slug": "ley-27180",
-   "path": "ley-27180",
+   "path": "leyes/2015/ley-27180",
    "id": "Ley 27.180",
    "eli": null,
    "title": "Ley 27.180: CUENTA DE INVERSION - APROBACION",
@@ -9536,7 +9536,7 @@
   },
   {
    "slug": "ley-27190",
-   "path": "ley-27190",
+   "path": "leyes/2015/ley-27190",
    "id": "Ley 27.190",
    "eli": null,
    "title": "Ley 27.190: CAPITAL NACIONAL DE HIDROCARBUROS NO CONVENCIONALES",
@@ -9557,7 +9557,7 @@
   },
   {
    "slug": "ley-27184",
-   "path": "ley-27184",
+   "path": "leyes/2015/ley-27184",
    "id": "Ley 27.184",
    "eli": null,
    "title": "Ley 27.184: ENTIDAD BINACIONAL YACYRETA - APRUEBASE ACUERDO POR CANJE DE NOTAS",
@@ -9578,7 +9578,7 @@
   },
   {
    "slug": "ley-27185",
-   "path": "ley-27185",
+   "path": "leyes/2015/ley-27185",
    "id": "Ley 27.185",
    "eli": null,
    "title": "Ley 27.185: ACUERDO SOBRE COOPERACION EN MATERIA VETERINARIA - APROBACION",
@@ -9599,7 +9599,7 @@
   },
   {
    "slug": "ley-27176",
-   "path": "ley-27176",
+   "path": "leyes/2015/ley-27176",
    "id": "Ley 27.176",
    "eli": null,
    "title": "Ley 27.176: DIA NACIONAL DE LA LUCHA CONTRA LA VIOLENCIA DE GENERO EN LOS MEDIOS DE COMUNICACION",
@@ -9620,7 +9620,7 @@
   },
   {
    "slug": "ley-27178",
-   "path": "ley-27178",
+   "path": "leyes/2015/ley-27178",
    "id": "Ley 27.178",
    "eli": null,
    "title": "Ley 27.178: ACUERDO - APROBACION",
@@ -9641,7 +9641,7 @@
   },
   {
    "slug": "ley-27172",
-   "path": "ley-27172",
+   "path": "leyes/2015/ley-27172",
    "id": "Ley 27.172",
    "eli": null,
    "title": "Ley 27.172: FIESTA NACIONAL DEL TAREFERO",
@@ -9662,7 +9662,7 @@
   },
   {
    "slug": "ley-27171",
-   "path": "ley-27171",
+   "path": "leyes/2015/ley-27171",
    "id": "Ley 27.171",
    "eli": null,
    "title": "Ley 27.171: ACTIVIDAD DEPORTIVA",
@@ -9683,7 +9683,7 @@
   },
   {
    "slug": "ley-27170",
-   "path": "ley-27170",
+   "path": "leyes/2015/ley-27170",
    "id": "Ley 27.170",
    "eli": null,
    "title": "Ley 27.170: LEY N° 24.522 - MODIFICACION",
@@ -9704,7 +9704,7 @@
   },
   {
    "slug": "ley-27165",
-   "path": "ley-27165",
+   "path": "leyes/2015/ley-27165",
    "id": "Ley 27.165",
    "eli": null,
    "title": "Ley 27.165: LEY N° 26.962 - SU MODIFICACION",
@@ -9725,7 +9725,7 @@
   },
   {
    "slug": "ley-27164",
-   "path": "ley-27164",
+   "path": "leyes/2015/ley-27164",
    "id": "Ley 27.164",
    "eli": null,
    "title": "Ley 27.164: PROTOCOLO COMPLEMENTARIO AL TRATADO DE MAIPU DE INTEGRACION Y COOPERACION - APROBACION",
@@ -9746,7 +9746,7 @@
   },
   {
    "slug": "ley-27166",
-   "path": "ley-27166",
+   "path": "leyes/2015/ley-27166",
    "id": "Ley 27.166",
    "eli": null,
    "title": "Ley 27.166: ACUERDO CONSTITUTIVO DEL CENTRO DEL SUR - APROBACION",
@@ -9767,7 +9767,7 @@
   },
   {
    "slug": "ley-27162",
-   "path": "ley-27162",
+   "path": "leyes/2015/ley-27162",
    "id": "Ley 27.162",
    "eli": null,
    "title": "Ley 27.162: CONVENIO IBEROAMERICANO SOBRE EL USO DE LA VIDEOCONFERENCIA -APROBACION",
@@ -9788,7 +9788,7 @@
   },
   {
    "slug": "ley-27158",
-   "path": "ley-27158",
+   "path": "leyes/2015/ley-27158",
    "id": "Ley 27.158",
    "eli": null,
    "title": "Ley 27.158: PROVINCIA DE ENTRE RIOS - CAPITAL NACIONAL DE LOS CIRCUITOS TERMALES",
@@ -9809,7 +9809,7 @@
   },
   {
    "slug": "ley-27144",
-   "path": "ley-27144",
+   "path": "leyes/2015/ley-27144",
    "id": "Ley 27.144",
    "eli": null,
    "title": "Ley 27.144: CUENTA DE INVERSION - APRUEBASE",
@@ -9830,7 +9830,7 @@
   },
   {
    "slug": "ley-27152",
-   "path": "ley-27152",
+   "path": "leyes/2015/ley-27152",
    "id": "Ley 27.152",
    "eli": null,
    "title": "Ley 27.152: JUNTA DE GOBERNADORES - APRUEBANSE RESOLUCIONES",
@@ -9851,7 +9851,7 @@
   },
   {
    "slug": "ley-27143",
-   "path": "ley-27143",
+   "path": "leyes/2015/ley-27143",
    "id": "Ley 27.143",
    "eli": null,
    "title": "Ley 27.143: LEYES 24.043, 24.411 Y 26.564 - MODIFICACION",
@@ -9872,7 +9872,7 @@
   },
   {
    "slug": "ley-27141",
-   "path": "ley-27141",
+   "path": "leyes/2015/ley-27141",
    "id": "Ley 27.141",
    "eli": null,
    "title": "Ley 27.141: DECLARACION DE 'SUJETAS A PRIVATIZACION' DECRETOS 1.398/90 Y 1197/97 - DEROGASE",
@@ -9893,7 +9893,7 @@
   },
   {
    "slug": "ley-27140",
-   "path": "ley-27140",
+   "path": "leyes/2015/ley-27140",
    "id": "Ley 27.140",
    "eli": null,
    "title": "Ley 27.140: FERIA INTERNACIONAL DE LA ALIMENTACION ROSARIO",
@@ -9914,7 +9914,7 @@
   },
   {
    "slug": "ley-27137",
-   "path": "ley-27137",
+   "path": "leyes/2015/ley-27137",
    "id": "Ley 27.137",
    "eli": null,
    "title": "Ley 27.137: ENMIENDA DE DOHA AL PROTOCOLO DE KYOTO - APRUEBASE",
@@ -9935,7 +9935,7 @@
   },
   {
    "slug": "ley-27136",
-   "path": "ley-27136",
+   "path": "leyes/2015/ley-27136",
    "id": "Ley 27.136",
    "eli": null,
    "title": "Ley 27.136: ACUERDO MARCO SOBRE COOPERACION TECNICA - APRUEBASE",
@@ -9956,7 +9956,7 @@
   },
   {
    "slug": "ley-27135",
-   "path": "ley-27135",
+   "path": "leyes/2015/ley-27135",
    "id": "Ley 27.135",
    "eli": null,
    "title": "Ley 27.135: ACUERDO DE COOPERACION TECNICA - APRUEBASE",
@@ -9977,7 +9977,7 @@
   },
   {
    "slug": "ley-27138",
-   "path": "ley-27138",
+   "path": "leyes/2015/ley-27138",
    "id": "Ley 27.138",
    "eli": null,
    "title": "Ley 27.138: CONVENIO INTERNACIONAL PARA LA SIMPLIFICACION Y ARMONIZACION DE LOS REGIMENES ADUANEROS",
@@ -9998,7 +9998,7 @@
   },
   {
    "slug": "ley-27128",
-   "path": "ley-27128",
+   "path": "leyes/2015/ley-27128",
    "id": "Ley 27.128",
    "eli": null,
    "title": "Ley 27.128: FIESTA DEL POMELO - LOCALIDAD FORMOSEÑA DE LAGUNA BLANCA",
@@ -10019,7 +10019,7 @@
   },
   {
    "slug": "ley-27124",
-   "path": "ley-27124",
+   "path": "leyes/2015/ley-27124",
    "id": "Ley 27.124",
    "eli": null,
    "title": "Ley 27.124: 'TUNEL INTERNACIONAL PASO DE AGUA NEGRA'",
@@ -10040,7 +10040,7 @@
   },
   {
    "slug": "ley-27092",
-   "path": "ley-27092",
+   "path": "leyes/2014/ley-27092",
    "id": "Ley 27.092",
    "eli": null,
    "title": "Ley 27.092: DIA NACIONAL DE LA NO VIOLENCIA",
@@ -10061,7 +10061,7 @@
   },
   {
    "slug": "ley-27083",
-   "path": "ley-27083",
+   "path": "leyes/2014/ley-27083",
    "id": "Ley 27.083",
    "eli": null,
    "title": "Ley 27.083: CONVENIO CONSTITUTIVO DEL BANCO CENTROAMERICANO DE INTEGRACION ECONOMICA -APRUEBANSE MODIFICACIONES.",
@@ -10082,7 +10082,7 @@
   },
   {
    "slug": "ley-27089",
-   "path": "ley-27089",
+   "path": "leyes/2014/ley-27089",
    "id": "Ley 27.089",
    "eli": null,
    "title": "Ley 27.089: SAN CARLOS DE BARILOCHE - CAPITAL NACIONAL DEL CHOCOLATE",
@@ -10103,7 +10103,7 @@
   },
   {
    "slug": "ley-27090",
-   "path": "ley-27090",
+   "path": "leyes/2014/ley-27090",
    "id": "Ley 27.090",
    "eli": null,
    "title": "Ley 27.090: PASO INTERNACIONAL SAN FRANCISCO",
@@ -10124,7 +10124,7 @@
   },
   {
    "slug": "ley-27087",
-   "path": "ley-27087",
+   "path": "leyes/2014/ley-27087",
    "id": "Ley 27.087",
    "eli": null,
    "title": "Ley 27.087: COOPERACION ENTRE LA GENDARMERIA NACIONAL ARGENTINA Y LA POLICIA DE INVESTIGACIONES DE CHILE",
@@ -10145,7 +10145,7 @@
   },
   {
    "slug": "ley-27119",
-   "path": "ley-27119",
+   "path": "leyes/2014/ley-27119",
    "id": "Ley 27.119",
    "eli": null,
    "title": "Ley 27.119: CAPITAL NACIONAL DE LA TRUCHA STEELHEAD",
@@ -10166,7 +10166,7 @@
   },
   {
    "slug": "ley-27084",
-   "path": "ley-27084",
+   "path": "leyes/2014/ley-27084",
    "id": "Ley 27.084",
    "eli": null,
    "title": "Ley 27.084: ANTIGUO PUENTE CARRETERO",
@@ -10187,7 +10187,7 @@
   },
   {
    "slug": "ley-27112",
-   "path": "ley-27112",
+   "path": "leyes/2014/ley-27112",
    "id": "Ley 27.112",
    "eli": null,
    "title": "Ley 27.112: PASO DE LOS PATOS -  PROVINCIA DE SAN JUAN",
@@ -10208,7 +10208,7 @@
   },
   {
    "slug": "ley-27110",
-   "path": "ley-27110",
+   "path": "leyes/2014/ley-27110",
    "id": "Ley 27.110",
    "eli": null,
    "title": "Ley 27.110: MUNICIPIO DE GENERAL SAN MARTIN - CAPITAL NACIONAL DE LA PEQUEÑA Y MEDIANA EMPRESA INDUSTRIAL",
@@ -10229,7 +10229,7 @@
   },
   {
    "slug": "ley-27107",
-   "path": "ley-27107",
+   "path": "leyes/2014/ley-27107",
    "id": "Ley 27.107",
    "eli": null,
    "title": "Ley 27.107: MAR DEL PLATA - CAPITAL NACIONAL DEL SURF",
@@ -10250,7 +10250,7 @@
   },
   {
    "slug": "ley-27108",
-   "path": "ley-27108",
+   "path": "leyes/2014/ley-27108",
    "id": "Ley 27.108",
    "eli": null,
    "title": "Ley 27.108: DIA DEL EMPRESARIO NACIONAL",
@@ -10271,7 +10271,7 @@
   },
   {
    "slug": "ley-27104",
-   "path": "ley-27104",
+   "path": "leyes/2014/ley-27104",
    "id": "Ley 27.104",
    "eli": null,
    "title": "Ley 27.104: DIA NACIONAL DEL TAREFERO",
@@ -10292,7 +10292,7 @@
   },
   {
    "slug": "ley-27116",
-   "path": "ley-27116",
+   "path": "leyes/2014/ley-27116",
    "id": "Ley 27.116",
    "eli": null,
    "title": "Ley 27.116: GENERAL ANDRES GUACURARI",
@@ -10313,7 +10313,7 @@
   },
   {
    "slug": "ley-27121",
-   "path": "ley-27121",
+   "path": "leyes/2014/ley-27121",
    "id": "Ley 27.121",
    "eli": null,
    "title": "Ley 27.121: CUENTAS DE INVERSION EJERCICIOS 2009 Y 2010 - APROBACION",
@@ -10334,7 +10334,7 @@
   },
   {
    "slug": "ley-27100",
-   "path": "ley-27100",
+   "path": "leyes/2014/ley-27100",
    "id": "Ley 27.100",
    "eli": null,
    "title": "Ley 27.100: DIA NACIONAL DEL HUMORISTA",
@@ -10355,7 +10355,7 @@
   },
   {
    "slug": "ley-27117",
-   "path": "ley-27117",
+   "path": "leyes/2014/ley-27117",
    "id": "Ley 27.117",
    "eli": null,
    "title": "Ley 27.117: DIA NACIONAL DEL MATE",
@@ -10376,7 +10376,7 @@
   },
   {
    "slug": "ley-27081",
-   "path": "ley-27081",
+   "path": "leyes/2014/ley-27081",
    "id": "Ley 27.081",
    "eli": null,
    "title": "Ley 27.081: PARQUE NACIONAL PATAGONIA - CREACION",
@@ -10397,7 +10397,7 @@
   },
   {
    "slug": "ley-27088",
-   "path": "ley-27088",
+   "path": "leyes/2014/ley-27088",
    "id": "Ley 27.088",
    "eli": null,
    "title": "Ley 27.088: ACUERDO PARA LA CREACION DE UNA OFICINA REGIONAL - APROBACION",
@@ -10418,7 +10418,7 @@
   },
   {
    "slug": "ley-27111",
-   "path": "ley-27111",
+   "path": "leyes/2014/ley-27111",
    "id": "Ley 27.111",
    "eli": null,
    "title": "Ley 27.111: LEY N° 1919 - MODIFICACION",
@@ -10439,7 +10439,7 @@
   },
   {
    "slug": "ley-27106",
-   "path": "ley-27106",
+   "path": "leyes/2014/ley-27106",
    "id": "Ley 27.106",
    "eli": null,
    "title": "Ley 27.106: DIA NACIONAL DEL MUSICO",
@@ -10460,7 +10460,7 @@
   },
   {
    "slug": "ley-27101",
-   "path": "ley-27101",
+   "path": "leyes/2014/ley-27101",
    "id": "Ley 27.101",
    "eli": null,
    "title": "Ley 27.101: ARBOL HISTORICO NACIONAL - DECLARASE",
@@ -10481,7 +10481,7 @@
   },
   {
    "slug": "ley-27099",
-   "path": "ley-27099",
+   "path": "leyes/2014/ley-27099",
    "id": "Ley 27.099",
    "eli": null,
    "title": "Ley 27.099: CAPITAL NACIONAL DE LA BASCULA",
@@ -10502,7 +10502,7 @@
   },
   {
    "slug": "ley-27094",
-   "path": "ley-27094",
+   "path": "leyes/2014/ley-27094",
    "id": "Ley 27.094",
    "eli": null,
    "title": "Ley 27.094: COMISION BICAMERAL INVESTIGADORA DE INSTRUMENTOS BANCARIOS Y FINANCIEROS - CREACION",
@@ -10523,7 +10523,7 @@
   },
   {
    "slug": "ley-27096",
-   "path": "ley-27096",
+   "path": "leyes/2014/ley-27096",
    "id": "Ley 27.096",
    "eli": null,
    "title": "Ley 27.096: CAPITAL NACIONAL DE LA PRODUCCION Y EL TRABAJO",
@@ -10544,7 +10544,7 @@
   },
   {
    "slug": "ley-27075",
-   "path": "ley-27075",
+   "path": "leyes/2014/ley-27075",
    "id": "Ley 27.075",
    "eli": null,
    "title": "Ley 27.075: DIA NACIONAL DEL JOVEN ARGENTINO DE ORIGEN LIBANES",
@@ -10565,7 +10565,7 @@
   },
   {
    "slug": "ley-27073",
-   "path": "ley-27073",
+   "path": "leyes/2014/ley-27073",
    "id": "Ley 27.073",
    "eli": null,
    "title": "Ley 27.073: LEY N° 20.744 - MODIFICACION",
@@ -10586,7 +10586,7 @@
   },
   {
    "slug": "ley-27070",
-   "path": "ley-27070",
+   "path": "leyes/2014/ley-27070",
    "id": "Ley 27.070",
    "eli": null,
    "title": "Ley 27.070: ESTACION EXPERIMENTAL AGROINDUSTRIAL OBISPO COLOMBRES",
@@ -10607,7 +10607,7 @@
   },
   {
    "slug": "ley-27064",
-   "path": "ley-27064",
+   "path": "leyes/2014/ley-27064",
    "id": "Ley 27.064",
    "eli": null,
    "title": "Ley 27.064: REGULACION Y SUPERVISION DE INSTITUCIONES DE EDUCACION NO INCLUIDAS EN LA ENSEÑANZA OFICIAL",
@@ -10628,7 +10628,7 @@
   },
   {
    "slug": "ley-27062",
-   "path": "ley-27062",
+   "path": "leyes/2014/ley-27062",
    "id": "Ley 27.062",
    "eli": null,
    "title": "Ley 27.062: UNIVERSIDAD NACIONAL DE RAFAELA - CREACION",
@@ -10649,7 +10649,7 @@
   },
   {
    "slug": "ley-27060",
-   "path": "ley-27060",
+   "path": "leyes/2014/ley-27060",
    "id": "Ley 27.060",
    "eli": null,
    "title": "Ley 27.060: CIUDAD DE OBERA - CAPITAL NACIONAL DEL INMIGRANTE",
@@ -10670,7 +10670,7 @@
   },
   {
    "slug": "ley-27055",
-   "path": "ley-27055",
+   "path": "leyes/2014/ley-27055",
    "id": "Ley 27.055",
    "eli": null,
    "title": "Ley 27.055: CAPITAL NACIONAL DEL TREKKING - DECLARACION",
@@ -10691,7 +10691,7 @@
   },
   {
    "slug": "ley-27054",
-   "path": "ley-27054",
+   "path": "leyes/2014/ley-27054",
    "id": "Ley 27.054",
    "eli": null,
    "title": "Ley 27.054: PACTO FEDERAL LEGISLATIVO - APROBACION",
@@ -10712,7 +10712,7 @@
   },
   {
    "slug": "ley-27056",
-   "path": "ley-27056",
+   "path": "leyes/2014/ley-27056",
    "id": "Ley 27.056",
    "eli": null,
    "title": "Ley 27.056: DIA DEL PROVEEDOR MINERO NACIONAL",
@@ -10733,7 +10733,7 @@
   },
   {
    "slug": "ley-27048",
-   "path": "ley-27048",
+   "path": "leyes/2014/ley-27048",
    "id": "Ley 27.048",
    "eli": null,
    "title": "Ley 27.048: 'DIA DEL INMIGRANTE LIBANES'",
@@ -10754,7 +10754,7 @@
   },
   {
    "slug": "ley-27052",
-   "path": "ley-27052",
+   "path": "leyes/2014/ley-27052",
    "id": "Ley 27.052",
    "eli": null,
    "title": "Ley 27.052: 'DIA DE LA CARDIOLOGIA ARGENTINA'",
@@ -10775,7 +10775,7 @@
   },
   {
    "slug": "ley-27074",
-   "path": "ley-27074",
+   "path": "leyes/2014/ley-27074",
    "id": "Ley 27.074",
    "eli": null,
    "title": "Ley 27.074: UNIVERSIDAD NACIONAL DEL ALTO URUGUAY - CREACION",
@@ -10796,7 +10796,7 @@
   },
   {
    "slug": "ley-27050",
-   "path": "ley-27050",
+   "path": "leyes/2014/ley-27050",
    "id": "Ley 27.050",
    "eli": null,
    "title": "Ley 27.050: PUENTE NACIONAL JOSE FELIX URIBURU - CAMBIO DE DENOMINACION",
@@ -10817,7 +10817,7 @@
   },
   {
    "slug": "ley-27058",
-   "path": "ley-27058",
+   "path": "leyes/2014/ley-27058",
    "id": "Ley 27.058",
    "eli": null,
    "title": "Ley 27.058: AUTORIZACION",
@@ -10838,7 +10838,7 @@
   },
   {
    "slug": "ley-27046",
-   "path": "ley-27046",
+   "path": "leyes/2014/ley-27046",
    "id": "Ley 27.046",
    "eli": null,
    "title": "Ley 27.046: LEYENDA OBLIGATORIA",
@@ -10859,7 +10859,7 @@
   },
   {
    "slug": "ley-27045",
-   "path": "ley-27045",
+   "path": "leyes/2014/ley-27045",
    "id": "Ley 27.045",
    "eli": null,
    "title": "Ley 27.045: EDUCACION INICIAL -  MODIFICACION LEY N° 26.206",
@@ -10880,7 +10880,7 @@
   },
   {
    "slug": "ley-27034",
-   "path": "ley-27034",
+   "path": "leyes/2014/ley-27034",
    "id": "Ley 27.034",
    "eli": null,
    "title": "Ley 27.034: ACUERDO ENTRE ARGENTINA Y AZERBAIYAN - APROBACION",
@@ -10901,7 +10901,7 @@
   },
   {
    "slug": "ley-27024",
-   "path": "ley-27024",
+   "path": "leyes/2014/ley-27024",
    "id": "Ley 27.024",
    "eli": null,
    "title": "Ley 27.024: ENMIENDAS - APRUEBANSE",
@@ -10922,7 +10922,7 @@
   },
   {
    "slug": "ley-27014",
-   "path": "ley-27014",
+   "path": "leyes/2014/ley-27014",
    "id": "Ley 27.014",
    "eli": null,
    "title": "Ley 27.014: ACUERDO DE SEDE - APROBACION",
@@ -10943,7 +10943,7 @@
   },
   {
    "slug": "ley-26979",
-   "path": "ley-26979",
+   "path": "leyes/2014/ley-26979",
    "id": "Ley 26.979",
    "eli": null,
    "title": "Ley 26.979: PROTOCOLO MODIFICATORIO SOBRE TRASLADO DE NACIONALES CONDENADOS Y CUMPLIMIENTO DE SENTENCIAS PENALES",
@@ -10964,7 +10964,7 @@
   },
   {
    "slug": "ley-26978",
-   "path": "ley-26978",
+   "path": "leyes/2014/ley-26978",
    "id": "Ley 26.978",
    "eli": null,
    "title": "Ley 26.978: ACUERDO SOBRE SIMPLIFICACION DE LA EXTRADICION - APROBACION",
@@ -10985,7 +10985,7 @@
   },
   {
    "slug": "ley-26976",
-   "path": "ley-26976",
+   "path": "leyes/2014/ley-26976",
    "id": "Ley 26.976",
    "eli": null,
    "title": "Ley 26.976: CONVENIO INTERNACIONAL PARA LA REPRESION DE LOS ACTOS DE TERRORISMO NUCLEAR - APROBACION",
@@ -11006,7 +11006,7 @@
   },
   {
    "slug": "ley-26975",
-   "path": "ley-26975",
+   "path": "leyes/2014/ley-26975",
    "id": "Ley 26.975",
    "eli": null,
    "title": "Ley 26.975: PROTOCOLO SOBRE TRASLADO DE PERSONAS SUJETAS A REGIMENES ESPECIALES - APROBACION",
@@ -11027,7 +11027,7 @@
   },
   {
    "slug": "ley-26949",
-   "path": "ley-26949",
+   "path": "leyes/2014/ley-26949",
    "id": "Ley 26.949",
    "eli": null,
    "title": "Ley 26.949: SEGURIDAD SOCIAL",
@@ -11048,7 +11048,7 @@
   },
   {
    "slug": "ley-26954",
-   "path": "ley-26954",
+   "path": "leyes/2014/ley-26954",
    "id": "Ley 26.954",
    "eli": null,
    "title": "Ley 26.954: SERVICIOS AEREOS ENTRE LA REPUBLICA ARGENTINA Y EL ESTADO DE QATAR",
